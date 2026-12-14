@@ -1,0 +1,302 @@
+{
+ "machine": {
+  "cpu": "Apple M3 Max",
+  "cores": 16,
+  "mem_gb": 48,
+  "os": "macOS-15.7.9-arm64-arm-64bit-Mach-O",
+  "threads": 8
+ },
+ "versions": {
+  "lzcore": "0.1.0",
+  "zstd": "v1.5.7",
+  "xz": "xz (XZ Utils) 5.8.4",
+  "brotli": "brotli 1.2.0"
+ },
+ "date": "2026-11-06",
+ "rows": [
+  {
+   "file": "Android",
+   "raw": 192270829,
+   "tool": "lzcore",
+   "size": 2164171,
+   "enc_s": 21.528,
+   "dec_s": 13.449,
+   "rss_c_mb": 1698,
+   "rss_d_mb": 1383,
+   "ok": true,
+   "sha256": "466ed0fad612584c39fc46876c15e78da119f95e96d5fd5ddf328892141895e1"
+  },
+  {
+   "file": "Android",
+   "raw": 192270829,
+   "tool": "lzcore --max",
+   "size": 2107070,
+   "enc_s": 21.751,
+   "dec_s": 14.412,
+   "rss_c_mb": 3860,
+   "rss_d_mb": 4559,
+   "ok": true,
+   "sha256": "50af5c4c9666d87140df5ddf67e342aa2c0c82674957fe840fabbe9b14ddb854"
+  },
+  {
+   "file": "Android",
+   "raw": 192270829,
+   "tool": "zstd -19 --long=27",
+   "size": 7884276,
+   "enc_s": 37.121,
+   "dec_s": 0.1,
+   "rss_c_mb": 520,
+   "rss_d_mb": 132,
+   "ok": true
+  },
+  {
+   "file": "Android",
+   "raw": 192270829,
+   "tool": "zstd -3",
+   "size": 14985332,
+   "enc_s": 0.041,
+   "dec_s": 0.131,
+   "rss_c_mb": 105,
+   "rss_d_mb": 6,
+   "ok": true
+  },
+  {
+   "file": "Android",
+   "raw": 192270829,
+   "tool": "xz -9e",
+   "size": 7093900,
+   "enc_s": 212.709,
+   "dec_s": 0.49,
+   "rss_c_mb": 864,
+   "rss_d_mb": 255,
+   "ok": true
+  },
+  {
+   "file": "Android",
+   "raw": 192270829,
+   "tool": "brotli -q 11 -w 24",
+   "size": 7764761,
+   "enc_s": 241.897,
+   "dec_s": 0.115,
+   "rss_c_mb": 392,
+   "rss_d_mb": 19,
+   "ok": true
+  },
+  {
+   "file": "Apache",
+   "raw": 5135876,
+   "tool": "lzcore",
+   "size": 63092,
+   "enc_s": 1.248,
+   "dec_s": 1.102,
+   "rss_c_mb": 229,
+   "rss_d_mb": 137,
+   "ok": true,
+   "sha256": "3a1fcc6c12860b4be9a898fb72d254009dd355987388ccb138d2571a3ce89ad9"
+  },
+  {
+   "file": "Apache",
+   "raw": 5135876,
+   "tool": "lzcore --max",
+   "size": 62633,
+   "enc_s": 1.316,
+   "dec_s": 1.156,
+   "rss_c_mb": 718,
+   "rss_d_mb": 595,
+   "ok": true,
+   "sha256": "bf081c722b94ca8b45e51d47a4a8cf653ab7470b4e439df381e739141f31a59a"
+  },
+  {
+   "file": "Apache",
+   "raw": 5135876,
+   "tool": "zstd -19 --long=27",
+   "size": 177658,
+   "enc_s": 1.176,
+   "dec_s": 0.009,
+   "rss_c_mb": 93,
+   "rss_d_mb": 6,
+   "ok": true
+  },
+  {
+   "file": "Apache",
+   "raw": 5135876,
+   "tool": "zstd -3",
+   "size": 270121,
+   "enc_s": 0.01,
+   "dec_s": 0.008,
+   "rss_c_mb": 9,
+   "rss_d_mb": 4,
+   "ok": true
+  },
+  {
+   "file": "Apache",
+   "raw": 5135876,
+   "tool": "xz -9e",
+   "size": 157268,
+   "enc_s": 1.955,
+   "dec_s": 0.02,
+   "rss_c_mb": 79,
+   "rss_d_mb": 11,
+   "ok": true
+  },
+  {
+   "file": "Apache",
+   "raw": 5135876,
+   "tool": "brotli -q 11 -w 24",
+   "size": 166650,
+   "enc_s": 4.254,
+   "dec_s": 0.01,
+   "rss_c_mb": 90,
+   "rss_d_mb": 7,
+   "ok": true
+  },
+  {
+   "file": "BGL",
+   "raw": 743185031,
+   "tool": "lzcore",
+   "size": 10890340,
+   "enc_s": 37.956,
+   "dec_s": 28.35,
+   "rss_c_mb": 2933,
+   "rss_d_mb": 2466,
+   "ok": true,
+   "sha256": "feb6c2feaa7e530a964343626893465ac13350d760dc5ffa183e1c4a5ad1c5ff"
+  },
+  {
+   "file": "BGL",
+   "raw": 743185031,
+   "tool": "lzcore --max",
+   "size": 10830177,
+   "enc_s": 38.128,
+   "dec_s": 29.148,
+   "rss_c_mb": 6658,
+   "rss_d_mb": 6520,
+   "ok": true,
+   "sha256": "117c2f022b7133b1fbc537a3344039b2e2b6d3354054c022038c1d74eb37c4d2"
+  },
+  {
+   "file": "BGL",
+   "raw": 743185031,
+   "tool": "zstd -19 --long=27",
+   "size": 33518629,
+   "enc_s": 56.978,
+   "dec_s": 0.494,
+   "rss_c_mb": 1512,
+   "rss_d_mb": 132,
+   "ok": true
+  },
+  {
+   "file": "BGL",
+   "raw": 743185031,
+   "tool": "zstd -3",
+   "size": 70159137,
+   "enc_s": 0.145,
+   "dec_s": 0.485,
+   "rss_c_mb": 109,
+   "rss_d_mb": 6,
+   "ok": true
+  },
+  {
+   "file": "BGL",
+   "raw": 743185031,
+   "tool": "xz -9e",
+   "size": 28404052,
+   "enc_s": 169.694,
+   "dec_s": 1.048,
+   "rss_c_mb": 3380,
+   "rss_d_mb": 993,
+   "ok": true
+  },
+  {
+   "file": "BGL",
+   "raw": 743185031,
+   "tool": "brotli -q 11 -w 24",
+   "size": 33532837,
+   "enc_s": 925.09,
+   "dec_s": 0.501,
+   "rss_c_mb": 506,
+   "rss_d_mb": 20,
+   "ok": true
+  },
+  {
+   "file": "Hadoop",
+   "raw": 48595597,
+   "tool": "lzcore",
+   "size": 296864,
+   "enc_s": 5.843,
+   "dec_s": 5.417,
+   "rss_c_mb": 560,
+   "rss_d_mb": 472,
+   "ok": true,
+   "sha256": "ce80b8db1c76f486370466d70a65a0b46ee3e92d3290020371e60b6280d2ed47"
+  },
+  {
+   "file": "Hadoop",
+   "raw": 48595597,
+   "tool": "lzcore --max",
+   "size": 294236,
+   "enc_s": 6.017,
+   "dec_s": 5.815,
+   "rss_c_mb": 1998,
+   "rss_d_mb": 1831,
+   "ok": true,
+   "sha256": "fb1f3721104cb60fd34cf9adc887250a95bf2d2003dd97c728d92b751ff460cc"
+  },
+  {
+   "file": "Hadoop",
+   "raw": 48595597,
+   "tool": "zstd -19 --long=27",
+   "size": 1114466,
+   "enc_s": 13.081,
+   "dec_s": 0.022,
+   "rss_c_mb": 166,
+   "rss_d_mb": 50,
+   "ok": true
+  },
+  {
+   "file": "Hadoop",
+   "raw": 48595597,
+   "tool": "zstd -3",
+   "size": 1828764,
+   "enc_s": 0.017,
+   "dec_s": 0.024,
+   "rss_c_mb": 57,
+   "rss_d_mb": 6,
+   "ok": true
+  },
+  {
+   "file": "Hadoop",
+   "raw": 48595597,
+   "tool": "xz -9e",
+   "size": 964172,
+   "enc_s": 21.307,
+   "dec_s": 0.101,
+   "rss_c_mb": 523,
+   "rss_d_mb": 95,
+   "ok": true
+  },
+  {
+   "file": "Hadoop",
+   "raw": 48595597,
+   "tool": "brotli -q 11 -w 24",
+   "size": 1040416,
+   "enc_s": 44.784,
+   "dec_s": 0.03,
+   "rss_c_mb": 349,
+   "rss_d_mb": 18,
+   "ok": true
+  },
+  {
+   "file": "HDFS",
+   "raw": 1577982906,
+   "tool": "lzcore",
+   "size": 42928695,
+   "enc_s": 73.825,
+   "dec_s": 67.307,
+   "rss_c_mb": 3609,
+   "rss_d_mb": 2528,
+   "ok": true,
+   "sha256": "7239f5318286dbf6feab67f93ae147fd0dc0d241f7aaa0544c3053ad673dc26a"
+  }
+ ]
+}

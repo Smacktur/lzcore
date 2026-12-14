@@ -1,0 +1,91 @@
+{
+ "note": "Compression ratio = original size / compressed size, as printed in the papers. Dataset: Loghub 1.0 full (Zenodo 8196385), one archive per file unless stated.",
+ "sources": {
+  "LogPrism": {
+   "title": "LogPrism: Unifying Structure and Variable Encoding for Effective Log Compression",
+   "authors": "Yang Liu, Kaiming Zhang, Zhuangbin Chen, Zibin Zheng",
+   "venue": "arXiv preprint 2601.17482v2",
+   "year": 2026,
+   "table": "Table VI (single-archive mode)",
+   "url": "https://arxiv.org/abs/2601.17482"
+  },
+  "LogShrink": {
+   "title": "LogShrink: Effective Log Compression by Leveraging Commonality and Variability of Log Data",
+   "authors": "Xiaoyun Li, Hongyu Zhang, Van-Hoang Le, Pengfei Chen",
+   "venue": "ICSE 2024",
+   "year": 2024,
+   "table": "Table 5",
+   "url": "https://arxiv.org/abs/2309.09479"
+  }
+ },
+ "tools": [
+  {
+   "tool": "Denum",
+   "mode": "whole file",
+   "source": "LogPrism",
+   "remark": "Denum (Yu et al., \"Unlocking the Power of Numbers: Log Compression via Numeric Token Parsing\", ASE 2024, arXiv 2408.05760) run by the LogPrism authors in single-archive mode",
+   "ratio": {
+    "Android": 46.191,
+    "Apache": 58.562,
+    "BGL": 44.284,
+    "Hadoop": 92.899,
+    "HDFS": 32.919,
+    "HealthApp": 47.279,
+    "HPC": 45.542,
+    "Linux": 30.688,
+    "Mac": 43.633,
+    "OpenSSH": 106.984,
+    "OpenStack": 21.898,
+    "Proxifier": 27.141,
+    "Spark": 65.125,
+    "Zookeeper": 135.846,
+    "Thunderbird": 70.161
+   }
+  },
+  {
+   "tool": "LogPrism",
+   "mode": "whole file",
+   "source": "LogPrism",
+   "ratio": {
+    "Android": 52.429,
+    "Apache": 64.269,
+    "BGL": 47.429,
+    "Hadoop": 90.59,
+    "HDFS": 32.198,
+    "HealthApp": 53.574,
+    "HPC": 46.35,
+    "Linux": 38.216,
+    "Mac": 50.266,
+    "OpenSSH": 120.116,
+    "OpenStack": 23.394,
+    "Proxifier": 29.739,
+    "Spark": 56.196,
+    "Zookeeper": 142.29,
+    "Thunderbird": 85.097
+   }
+  },
+  {
+   "tool": "7za (LZMA, 7-Zip defaults)",
+   "mode": "whole file",
+   "source": "LogShrink",
+   "remark": "baseline column; rerun 7-Zip with defaults to check that a prepared file matches the paper",
+   "ratio": {
+    "Android": 18.857,
+    "Apache": 25.186,
+    "BGL": 17.637,
+    "Hadoop": 36.095,
+    "HDFS": 13.559,
+    "HealthApp": 13.431,
+    "HPC": 15.076,
+    "Linux": 16.677,
+    "Mac": 22.159,
+    "OpenSSH": 18.918,
+    "OpenStack": 14.437,
+    "Proxifier": 18.982,
+    "Spark": 19.908,
+    "Zookeeper": 27.667,
+    "Thunderbird": 27.309
+   }
+  }
+ ]
+}

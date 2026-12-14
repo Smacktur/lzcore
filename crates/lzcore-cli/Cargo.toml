@@ -1,0 +1,25 @@
+[package]
+name = "lzcore-cli"
+description = "Command line tool for lzcore: compress logs, search the compressed archive"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+readme = "../../README.md"
+keywords = ["compression", "logs", "cli", "grep"]
+categories = ["compression", "command-line-utilities"]
+
+[[bin]]
+name = "lzcore"
+path = "src/main.rs"
+doc = false
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+lzcore = { path = "../lzcore", version = "0.1.0" }
+lzcore-logs = { path = "../lzcore-logs", version = "0.1.0" }
+
+[lints]
+workspace = true

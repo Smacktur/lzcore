@@ -1,0 +1,29 @@
+name: fuzz
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  fuzz:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        target: [decompress, roundtrip]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@nightly
+      - run: cargo install cargo-fuzz --locked
+      - name: seed corpus
+        run: mkdir -p fuzz/corpus/decompress && cp tests/vectors/*.lzc fuzz/corpus/decompress/
+      - run: cargo fuzz run ${{ matrix.target }} -- -max_total_time=1200 -rss_limit_mb=6144
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: fuzz-${{ matrix.target }}
+          path: fuzz/artifacts

@@ -1,0 +1,15 @@
+[package]
+name = "lzcore"
+description = "Context-mixing compressor for line-oriented machine text, with a block archive format that can be searched"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+readme = "../../README.md"
+keywords = ["compression", "logs", "context-mixing", "archive"]
+categories = ["compression", "encoding"]
+
+[lints]
+workspace = true

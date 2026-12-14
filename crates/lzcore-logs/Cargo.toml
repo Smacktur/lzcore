@@ -1,0 +1,18 @@
+[package]
+name = "lzcore-logs"
+description = "Log line parser, line timestamps and grep over lzcore archives"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+readme = "../../README.md"
+keywords = ["compression", "logs", "grep", "search"]
+categories = ["compression", "parser-implementations"]
+
+[dependencies]
+lzcore = { path = "../lzcore", version = "0.1.0" }
+
+[lints]
+workspace = true

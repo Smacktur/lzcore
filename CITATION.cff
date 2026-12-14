@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use lzcore in research, please cite it as below."
+title: "lzcore: log compression with search over the compressed archive"
+type: software
+authors:
+  - alias: Smacktur
+repository-code: "https://github.com/Smacktur/lzcore"
+license:
+  - MIT
+  - Apache-2.0
+version: 0.1.0

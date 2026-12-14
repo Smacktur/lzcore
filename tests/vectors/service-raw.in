@@ -1,0 +1,1000 @@
+2023-11-14 22:13:20,283 WARN [worker-0] Receiving block blk_3096 src: /10.0.0.6:50010 dest: /10.0.0.6:50010
+2023-11-14 22:13:20,618 WARN [worker-3] {"user": "u40", "path": "/api/v1/items/8192", "status": 200}
+2023-11-14 22:13:20,923 WARN [worker-10] PacketResponder 0 for block blk_819420088 terminating
+2023-11-14 22:13:21,159 ERROR [worker-8] {"user": "u159", "path": "/api/v1/items/1807", "status": 500}
+2023-11-14 22:13:23,895 INFO [worker-2] Receiving block blk_3414584811 src: /10.0.2.8:50010 dest: /10.0.2.8:50010
+2023-11-14 22:13:25,858 WARN [worker-11] {"user": "u21", "path": "/api/v1/items/1281", "status": 400}
+2023-11-14 22:13:27,278 WARN [worker-0] PacketResponder 0 for block blk_777179056 terminating
+2023-11-14 22:13:27,165 INFO [worker-7] Receiving block blk_2735732556 src: /10.0.3.19:50010 dest: /10.0.3.19:50010
+2023-11-14 22:13:27,651 INFO [worker-5] PacketResponder 0 for block blk_10351210 terminating
+2023-11-14 22:13:28,531 INFO [worker-10] Served block blk_3672606336 to /10.0.1.14 in 828 ms
+2023-11-14 22:13:29,705 INFO [worker-5] Served block blk_3135903105 to /10.0.2.28 in 848 ms
+2023-11-14 22:13:31,517 INFO [worker-1] Served block blk_3039424959 to /10.0.3.21 in 335 ms
+2023-11-14 22:13:33,818 WARN [worker-7] Receiving block blk_1178981159 src: /10.0.0.30:50010 dest: /10.0.0.30:50010
+2023-11-14 22:13:35,690 INFO [worker-8] Receiving block blk_243641351 src: /10.0.1.5:50010 dest: /10.0.1.5:50010
+2023-11-14 22:13:37,456 INFO [worker-5] Receiving block blk_4194997840 src: /10.0.3.10:50010 dest: /10.0.3.10:50010
+2023-11-14 22:13:38,598 WARN [worker-1] PacketResponder 0 for block blk_294717124 terminating
+2023-11-14 22:13:38,658 WARN [worker-9] Receiving block blk_2403482585 src: /10.0.3.27:50010 dest: /10.0.3.27:50010
+2023-11-14 22:13:39,188 WARN [worker-3] Receiving block blk_4173705318 src: /10.0.2.1:50010 dest: /10.0.2.1:50010
+2023-11-14 22:13:40,105 INFO [worker-4] {"user": "u128", "path": "/api/v1/items/9", "status": 300}
+2023-11-14 22:13:42,958 WARN [worker-2] Served block blk_1701710054 to /10.0.2.14 in 880 ms
+2023-11-14 22:13:44,842 INFO [worker-8] Served block blk_1512789637 to /10.0.0.23 in 346 ms
+2023-11-14 22:13:44,138 WARN [worker-14] {"user": "u115", "path": "/api/v1/items/8973", "status": 200}
+2023-11-14 22:13:44,362 INFO [worker-14] Receiving block blk_3234791128 src: /10.0.3.4:50010 dest: /10.0.3.4:50010
+2023-11-14 22:13:44,133 WARN [worker-4] Receiving block blk_839758823 src: /10.0.3.31:50010 dest: /10.0.3.31:50010
+2023-11-14 22:13:44,226 INFO [worker-8] {"user": "u2", "path": "/api/v1/items/520", "status": 400}
+2023-11-14 22:13:44,320 INFO [worker-7] Receiving block blk_831515234 src: /10.0.3.21:50010 dest: /10.0.3.21:50010
+2023-11-14 22:13:45,670 INFO [worker-11] Served block blk_2183187337 to /10.0.1.28 in 262 ms
+2023-11-14 22:13:47,261 INFO [worker-7] Receiving block blk_3917648902 src: /10.0.3.5:50010 dest: /10.0.3.5:50010
+2023-11-14 22:13:47,962 INFO [worker-2] {"user": "u40", "path": "/api/v1/items/8194", "status": 500}
+2023-11-14 22:13:47,862 INFO [worker-6] {"user": "u196", "path": "/api/v1/items/1028", "status": 400}
+2023-11-14 22:13:47,560 INFO [worker-1] {"user": "u121", "path": "/api/v1/items/8449", "status": 300}
+2023-11-14 22:13:49,076 INFO [worker-7] PacketResponder 3 for block blk_3328048688 terminating
+2023-11-14 22:13:49,400 INFO [worker-1] {"user": "u157", "path": "/api/v1/items/1292", "status": 200}
+2023-11-14 22:13:49,963 WARN [worker-5] Served block blk_2309065781 to /10.0.1.21 in 268 ms
+2023-11-14 22:13:50,921 INFO [worker-6] Served block blk_1625527222 to /10.0.3.29 in 796 ms
+2023-11-14 22:13:51,799 ERROR [worker-7] PacketResponder 2 for block blk_2345750434 terminating
+2023-11-14 22:13:52,846 INFO [worker-4] Receiving block blk_1434854947 src: /10.0.2.22:50010 dest: /10.0.2.22:50010
+2023-11-14 22:13:53,315 INFO [worker-6] Receiving block blk_2492441039 src: /10.0.1.22:50010 dest: /10.0.1.22:50010
+2023-11-14 22:13:54,224 ERROR [worker-8] {"user": "u241", "path": "/api/v1/items/8454", "status": 200}
+2023-11-14 22:13:55,511 INFO [worker-3] {"user": "u228", "path": "/api/v1/items/9223", "status": 400}
+2023-11-14 22:13:56,418 WARN [worker-1] PacketResponder 2 for block blk_2161977745 terminating
+2023-11-14 22:13:58,733 WARN [worker-14] PacketResponder 0 for block blk_714842652 terminating
+2023-11-14 22:14:00,037 INFO [worker-7] Receiving block blk_3335361662 src: /10.0.1.2:50010 dest: /10.0.1.2:50010
+2023-11-14 22:14:02,447 INFO [worker-2] PacketResponder 1 for block blk_1339172022 terminating
+2023-11-14 22:14:03,679 ERROR [worker-9] Served block blk_669309865 to /10.0.3.18 in 806 ms
+2023-11-14 22:14:04,960 INFO [worker-10] PacketResponder 1 for block blk_1871867070 terminating
+2023-11-14 22:14:04,552 INFO [worker-11] {"user": "u205", "path": "/api/v1/items/1287", "status": 500}
+2023-11-14 22:14:05,664 ERROR [worker-3] Receiving block blk_1959602659 src: /10.0.1.23:50010 dest: /10.0.1.23:50010
+2023-11-14 22:14:05,963 WARN [worker-1] {"user": "u206", "path": "/api/v1/items/1542", "status": 200}
+2023-11-14 22:14:06,901 INFO [worker-5] Served block blk_1730861098 to /10.0.1.14 in 342 ms
+2023-11-14 22:14:07,663 WARN [worker-1] Served block blk_161502982 to /10.0.3.4 in 258 ms
+2023-11-14 22:14:08,160 INFO [worker-6] {"user": "u224", "path": "/api/v1/items/8202", "status": 200}
+2023-11-14 22:14:10,057 INFO [worker-2] Receiving block blk_1221046280 src: /10.0.1.26:50010 dest: /10.0.1.26:50010
+2023-11-14 22:14:11,858 WARN [worker-4] {"user": "u84", "path": "/api/v1/items/1029", "status": 200}
+2023-11-14 22:14:13,279 ERROR [worker-13] PacketResponder 0 for block blk_886092787 terminating
+2023-11-14 22:14:14,752 INFO [worker-10] Receiving block blk_3746226273 src: /10.0.1.27:50010 dest: /10.0.1.27:50010
+2023-11-14 22:14:16,731 INFO [worker-1] Served block blk_3039389610 to /10.0.0.30 in 331 ms
+2023-11-14 22:14:16,602 INFO [worker-14] {"user": "u23", "path": "/api/v1/items/1805", "status": 500}
+2023-11-14 22:14:18,165 INFO [worker-11] Receiving block blk_67784999 src: /10.0.2.10:50010 dest: /10.0.2.10:50010
+2023-11-14 22:14:20,232 INFO [worker-2] Served block blk_1457952381 to /10.0.2.21 in 820 ms
+2023-11-14 22:14:21,021 INFO [worker-10] {"user": "u178", "path": "/api/v1/items/8714", "status": 300}
+2023-11-14 22:14:22,257 INFO [worker-1] Served block blk_2443507261 to /10.0.3.23 in 295 ms
+2023-11-14 22:14:23,606 INFO [worker-1] Receiving block blk_4123691441 src: /10.0.3.1:50010 dest: /10.0.3.1:50010
+2023-11-14 22:14:25,056 INFO [worker-8] Served block blk_1915534481 to /10.0.2.18 in 357 ms
+2023-11-14 22:14:26,045 INFO [worker-6] PacketResponder 0 for block blk_534178564 terminating
+2023-11-14 22:14:28,464 ERROR [worker-15] PacketResponder 3 for block blk_4162373505 terminating
+2023-11-14 22:14:29,737 INFO [worker-2] Served block blk_1432825273 to /10.0.0.3 in 825 ms
+2023-11-14 22:14:29,200 INFO [worker-3] PacketResponder 3 for block blk_4262930762 terminating
+2023-11-14 22:14:30,001 INFO [worker-2] Receiving block blk_1544204889 src: /10.0.2.23:50010 dest: /10.0.2.23:50010
+2023-11-14 22:14:31,684 ERROR [worker-1] Served block blk_1533962130 to /10.0.0.28 in 883 ms
+2023-11-14 22:14:32,124 ERROR [worker-11] PacketResponder 1 for block blk_1612110669 terminating
+2023-11-14 22:14:34,837 INFO [worker-15] Served block blk_2402109675 to /10.0.3.0 in 362 ms
+2023-11-14 22:14:36,322 INFO [worker-14] Receiving block blk_1363612814 src: /10.0.0.2:50010 dest: /10.0.0.2:50010
+2023-11-14 22:14:37,539 ERROR [worker-9] Receiving block blk_873330197 src: /10.0.2.9:50010 dest: /10.0.2.9:50010
+2023-11-14 22:14:39,639 ERROR [worker-12] PacketResponder 2 for block blk_2329244850 terminating
+2023-11-14 22:14:40,764 ERROR [worker-1] Receiving block blk_881194488 src: /10.0.1.0:50010 dest: /10.0.1.0:50010
+2023-11-14 22:14:41,775 INFO [worker-1] Receiving block blk_3813665262 src: /10.0.2.30:50010 dest: /10.0.2.30:50010
+2023-11-14 22:14:43,506 INFO [worker-13] Served block blk_2762041706 to /10.0.0.23 in 267 ms
+2023-11-14 22:14:45,955 INFO [worker-12] Receiving block blk_3712469503 src: /10.0.0.21:50010 dest: /10.0.0.21:50010
+2023-11-14 22:14:47,522 INFO [worker-15] Served block blk_2317477271 to /10.0.0.31 in 271 ms
+2023-11-14 22:14:47,795 INFO [worker-13] {"user": "u229", "path": "/api/v1/items/9484", "status": 500}
+2023-11-14 22:14:48,704 ERROR [worker-8] Served block blk_4251420644 to /10.0.3.22 in 828 ms
+2023-11-14 22:14:50,023 WARN [worker-12] Receiving block blk_4085449775 src: /10.0.1.17:50010 dest: /10.0.1.17:50010
+2023-11-14 22:14:50,549 ERROR [worker-10] {"user": "u235", "path": "/api/v1/items/8966", "status": 500}
+2023-11-14 22:14:51,464 ERROR [worker-1] Receiving block blk_3532415610 src: /10.0.3.22:50010 dest: /10.0.3.22:50010
+2023-11-14 22:14:52,918 WARN [worker-3] Served block blk_161839453 to /10.0.1.15 in 299 ms
+2023-11-14 22:14:54,389 ERROR [worker-1] {"user": "u71", "path": "/api/v1/items/1800", "status": 200}
+2023-11-14 22:14:54,414 ERROR [worker-13] Receiving block blk_2512409141 src: /10.0.3.19:50010 dest: /10.0.3.19:50010
+2023-11-14 22:14:55,928 WARN [worker-10] Receiving block blk_3117368685 src: /10.0.2.24:50010 dest: /10.0.2.24:50010
+2023-11-14 22:14:57,709 ERROR [worker-2] {"user": "u118", "path": "/api/v1/items/9730", "status": 200}
+2023-11-14 22:14:58,046 INFO [worker-4] Served block blk_1722631510 to /10.0.1.18 in 362 ms
+2023-11-14 22:15:00,621 INFO [worker-7] Receiving block blk_4157471917 src: /10.0.0.20:50010 dest: /10.0.0.20:50010
+2023-11-14 22:15:01,773 WARN [worker-0] {"user": "u229", "path": "/api/v1/items/9473", "status": 200}
+2023-11-14 22:15:01,466 INFO [worker-8] Served block blk_241912094 to /10.0.2.12 in 858 ms
+2023-11-14 22:15:01,486 INFO [worker-14] Served block blk_1084287027 to /10.0.1.28 in 263 ms
+2023-11-14 22:15:01,844 ERROR [worker-12] {"user": "u5", "path": "/api/v1/items/1293", "status": 500}
+2023-11-14 22:15:03,826 INFO [worker-3] {"user": "u199", "path": "/api/v1/items/1807", "status": 200}
+2023-11-14 22:15:05,642 INFO [worker-1] Receiving block blk_1816957198 src: /10.0.1.18:50010 dest: /10.0.1.18:50010
+2023-11-14 22:15:07,768 WARN [worker-7] {"user": "u108", "path": "/api/v1/items/9216", "status": 400}
+2023-11-14 22:15:08,683 WARN [worker-11] {"user": "u215", "path": "/api/v1/items/1797", "status": 400}
+2023-11-14 22:15:09,499 ERROR [worker-12] Served block blk_3609300458 to /10.0.3.22 in 268 ms
+2023-11-14 22:15:09,076 INFO [worker-0] Receiving block blk_1577486736 src: /10.0.1.27:50010 dest: /10.0.1.27:50010
+2023-11-14 22:15:11,351 INFO [worker-7] PacketResponder 3 for block blk_3654708939 terminating
+2023-11-14 22:15:13,388 WARN [worker-4] {"user": "u228", "path": "/api/v1/items/9228", "status": 500}
+2023-11-14 22:15:15,369 ERROR [worker-5] {"user": "u233", "path": "/api/v1/items/8454", "status": 300}
+2023-11-14 22:15:15,128 WARN [worker-13] {"user": "u50", "path": "/api/v1/items/8718", "status": 400}
+2023-11-14 22:15:16,874 ERROR [worker-15] Served block blk_392339061 to /10.0.2.10 in 788 ms
+2023-11-14 22:15:16,462 INFO [worker-5] Served block blk_4075431961 to /10.0.3.13 in 849 ms
+2023-11-14 22:15:18,769 ERROR [worker-2] Receiving block blk_1405972189 src: /10.0.3.28:50010 dest: /10.0.3.28:50010
+2023-11-14 22:15:19,590 INFO [worker-11] {"user": "u202", "path": "/api/v1/items/522", "status": 400}
+2023-11-14 22:15:19,814 ERROR [worker-7] PacketResponder 3 for block blk_3843851619 terminating
+2023-11-14 22:15:20,015 INFO [worker-13] PacketResponder 2 for block blk_2329624738 terminating
+2023-11-14 22:15:22,433 WARN [worker-10] Receiving block blk_3699660085 src: /10.0.3.13:50010 dest: /10.0.3.13:50010
+2023-11-14 22:15:24,798 WARN [worker-8] Receiving block blk_1044909612 src: /10.0.2.27:50010 dest: /10.0.2.27:50010
+2023-11-14 22:15:24,818 WARN [worker-8] {"user": "u202", "path": "/api/v1/items/524", "status": 300}
+2023-11-14 22:15:24,631 INFO [worker-1] {"user": "u89", "path": "/api/v1/items/269", "status": 300}
+2023-11-14 22:15:24,354 ERROR [worker-6] PacketResponder 0 for block blk_660413465 terminating
+2023-11-14 22:15:26,859 ERROR [worker-13] PacketResponder 1 for block blk_1993617877 terminating
+2023-11-14 22:15:26,926 INFO [worker-1] PacketResponder 1 for block blk_2081468425 terminating
+2023-11-14 22:15:28,038 WARN [worker-3] PacketResponder 0 for block blk_232620655 terminating
+2023-11-14 22:15:29,456 INFO [worker-7] Served block blk_1496109471 to /10.0.3.4 in 358 ms
+2023-11-14 22:15:29,079 ERROR [worker-13] Receiving block blk_1443725094 src: /10.0.3.20:50010 dest: /10.0.3.20:50010
+2023-11-14 22:15:30,929 ERROR [worker-15] Receiving block blk_2043462383 src: /10.0.0.26:50010 dest: /10.0.0.26:50010
+2023-11-14 22:15:30,825 INFO [worker-0] {"user": "u176", "path": "/api/v1/items/8196", "status": 300}
+2023-11-14 22:15:30,551 INFO [worker-6] PacketResponder 3 for block blk_4141091516 terminating
+2023-11-14 22:15:32,920 INFO [worker-10] Receiving block blk_336348764 src: /10.0.3.0:50010 dest: /10.0.3.0:50010
+2023-11-14 22:15:34,718 WARN [worker-11] {"user": "u147", "path": "/api/v1/items/778", "status": 500}
+2023-11-14 22:15:36,152 INFO [worker-7] Receiving block blk_1778794346 src: /10.0.0.3:50010 dest: /10.0.0.3:50010
+2023-11-14 22:15:38,464 ERROR [worker-7] PacketResponder 3 for block blk_3713639857 terminating
+2023-11-14 22:15:39,372 INFO [worker-4] Receiving block blk_3766628674 src: /10.0.0.29:50010 dest: /10.0.0.29:50010
+2023-11-14 22:15:40,989 ERROR [worker-15] PacketResponder 2 for block blk_3214554293 terminating
+2023-11-14 22:15:42,797 INFO [worker-5] Receiving block blk_3439774994 src: /10.0.3.2:50010 dest: /10.0.3.2:50010
+2023-11-14 22:15:43,467 INFO [worker-13] Receiving block blk_4224297 src: /10.0.2.16:50010 dest: /10.0.2.16:50010
+2023-11-14 22:15:43,575 INFO [worker-4] Receiving block blk_3079598574 src: /10.0.2.28:50010 dest: /10.0.2.28:50010
+2023-11-14 22:15:44,002 INFO [worker-12] PacketResponder 1 for block blk_1864296034 terminating
+2023-11-14 22:15:44,087 INFO [worker-4] Served block blk_1638505687 to /10.0.2.14 in 332 ms
+2023-11-14 22:15:45,082 INFO [worker-9] {"user": "u217", "path": "/api/v1/items/258", "status": 500}
+2023-11-14 22:15:46,915 INFO [worker-13] Served block blk_4193205851 to /10.0.0.5 in 889 ms
+2023-11-14 22:15:48,762 INFO [worker-14] Receiving block blk_42392282 src: /10.0.0.6:50010 dest: /10.0.0.6:50010
+2023-11-14 22:15:48,195 INFO [worker-14] {"user": "u35", "path": "/api/v1/items/8972", "status": 200}
+2023-11-14 22:15:48,790 INFO [worker-13] Served block blk_2704271781 to /10.0.0.31 in 383 ms
+2023-11-14 22:15:50,631 INFO [worker-12] Served block blk_191067195 to /10.0.2.10 in 795 ms
+2023-11-14 22:15:52,522 INFO [worker-11] Served block blk_31895790 to /10.0.0.24 in 821 ms
+2023-11-14 22:15:54,794 ERROR [worker-15] Receiving block blk_4027054544 src: /10.0.3.16:50010 dest: /10.0.3.16:50010
+2023-11-14 22:15:56,845 INFO [worker-11] Receiving block blk_1560422776 src: /10.0.3.26:50010 dest: /10.0.3.26:50010
+2023-11-14 22:15:56,979 ERROR [worker-4] PacketResponder 1 for block blk_1121461960 terminating
+2023-11-14 22:15:58,601 INFO [worker-1] {"user": "u24", "path": "/api/v1/items/6", "status": 400}
+2023-11-14 22:15:59,169 ERROR [worker-8] Receiving block blk_1657710909 src: /10.0.3.10:50010 dest: /10.0.3.10:50010
+2023-11-14 22:16:00,134 ERROR [worker-13] Receiving block blk_2286101234 src: /10.0.0.28:50010 dest: /10.0.0.28:50010
+2023-11-14 22:16:00,383 WARN [worker-7] Served block blk_3265713120 to /10.0.2.6 in 310 ms
+2023-11-14 22:16:02,298 WARN [worker-6] {"user": "u97", "path": "/api/v1/items/8462", "status": 500}
+2023-11-14 22:16:04,121 INFO [worker-13] {"user": "u207", "path": "/api/v1/items/1798", "status": 300}
+2023-11-14 22:16:04,499 ERROR [worker-1] Served block blk_2854789353 to /10.0.1.16 in 325 ms
+2023-11-14 22:16:04,568 WARN [worker-10] {"user": "u214", "path": "/api/v1/items/1549", "status": 400}
+2023-11-14 22:16:04,222 INFO [worker-4] {"user": "u23", "path": "/api/v1/items/1793", "status": 200}
+2023-11-14 22:16:06,216 INFO [worker-14] Served block blk_3386953042 to /10.0.0.11 in 774 ms
+2023-11-14 22:16:06,280 INFO [worker-8] Served block blk_2511325312 to /10.0.1.14 in 382 ms
+2023-11-14 22:16:07,122 INFO [worker-6] Receiving block blk_2340838505 src: /10.0.0.27:50010 dest: /10.0.0.27:50010
+2023-11-14 22:16:07,811 INFO [worker-2] Served block blk_2036740562 to /10.0.1.14 in 817 ms
+2023-11-14 22:16:09,089 ERROR [worker-5] Served block blk_2510521028 to /10.0.0.9 in 284 ms
+2023-11-14 22:16:10,993 WARN [worker-7] {"user": "u184", "path": "/api/v1/items/8202", "status": 200}
+2023-11-14 22:16:12,555 INFO [worker-12] PacketResponder 1 for block blk_1704293402 terminating
+2023-11-14 22:16:12,401 INFO [worker-13] Receiving block blk_717858265 src: /10.0.3.21:50010 dest: /10.0.3.21:50010
+2023-11-14 22:16:13,158 WARN [worker-12] Served block blk_2934942002 to /10.0.3.11 in 893 ms
+2023-11-14 22:16:13,008 WARN [worker-7] Receiving block blk_1212637408 src: /10.0.3.15:50010 dest: /10.0.3.15:50010
+2023-11-14 22:16:15,031 INFO [worker-0] {"user": "u65", "path": "/api/v1/items/269", "status": 400}
+2023-11-14 22:16:15,035 INFO [worker-5] Served block blk_2532211334 to /10.0.3.8 in 883 ms
+2023-11-14 22:16:15,548 WARN [worker-5] Receiving block blk_1149362689 src: /10.0.2.28:50010 dest: /10.0.2.28:50010
+2023-11-14 22:16:17,552 INFO [worker-13] Served block blk_2087562616 to /10.0.2.31 in 877 ms
+2023-11-14 22:16:19,493 WARN [worker-14] Receiving block blk_3917496000 src: /10.0.1.4:50010 dest: /10.0.1.4:50010
+2023-11-14 22:16:20,695 INFO [worker-12] Receiving block blk_2613616052 src: /10.0.0.11:50010 dest: /10.0.0.11:50010
+2023-11-14 22:16:20,206 INFO [worker-5] {"user": "u144", "path": "/api/v1/items/2", "status": 300}
+2023-11-14 22:16:22,902 INFO [worker-15] PacketResponder 0 for block blk_408620778 terminating
+2023-11-14 22:16:24,894 ERROR [worker-10] Served block blk_2951451380 to /10.0.1.8 in 860 ms
+2023-11-14 22:16:25,917 INFO [worker-15] Served block blk_1274001690 to /10.0.3.10 in 893 ms
+2023-11-14 22:16:26,499 ERROR [worker-9] PacketResponder 3 for block blk_3705535199 terminating
+2023-11-14 22:16:26,813 WARN [worker-4] Served block blk_216894147 to /10.0.0.12 in 876 ms
+2023-11-14 22:16:26,612 INFO [worker-4] {"user": "u174", "path": "/api/v1/items/9740", "status": 200}
+2023-11-14 22:16:28,968 WARN [worker-14] {"user": "u228", "path": "/api/v1/items/9231", "status": 400}
+2023-11-14 22:16:30,142 INFO [worker-5] Receiving block blk_59014039 src: /10.0.1.3:50010 dest: /10.0.1.3:50010
+2023-11-14 22:16:32,325 INFO [worker-6] PacketResponder 1 for block blk_1817729104 terminating
+2023-11-14 22:16:33,597 INFO [worker-4] PacketResponder 0 for block blk_597099195 terminating
+2023-11-14 22:16:35,966 INFO [worker-4] Receiving block blk_427968389 src: /10.0.3.23:50010 dest: /10.0.3.23:50010
+2023-11-14 22:16:37,736 INFO [worker-12] Receiving block blk_612588386 src: /10.0.2.13:50010 dest: /10.0.2.13:50010
+2023-11-14 22:16:38,756 INFO [worker-6] {"user": "u228", "path": "/api/v1/items/9231", "status": 300}
+2023-11-14 22:16:40,615 INFO [worker-15] Served block blk_3454371761 to /10.0.0.0 in 812 ms
+2023-11-14 22:16:41,406 INFO [worker-9] PacketResponder 2 for block blk_2656513084 terminating
+2023-11-14 22:16:43,944 ERROR [worker-8] {"user": "u100", "path": "/api/v1/items/9225", "status": 400}
+2023-11-14 22:16:44,318 WARN [worker-5] {"user": "u188", "path": "/api/v1/items/9217", "status": 300}
+2023-11-14 22:16:44,049 ERROR [worker-6] {"user": "u246", "path": "/api/v1/items/9736", "status": 200}
+2023-11-14 22:16:44,820 INFO [worker-13] Receiving block blk_645963699 src: /10.0.3.20:50010 dest: /10.0.3.20:50010
+2023-11-14 22:16:45,139 ERROR [worker-15] {"user": "u116", "path": "/api/v1/items/9222", "status": 200}
+2023-11-14 22:16:46,411 INFO [worker-4] Served block blk_1793473654 to /10.0.2.21 in 817 ms
+2023-11-14 22:16:48,239 ERROR [worker-13] {"user": "u46", "path": "/api/v1/items/9730", "status": 200}
+2023-11-14 22:16:50,335 INFO [worker-7] {"user": "u161", "path": "/api/v1/items/8460", "status": 500}
+2023-11-14 22:16:51,033 WARN [worker-1] Receiving block blk_285672798 src: /10.0.1.11:50010 dest: /10.0.1.11:50010
+2023-11-14 22:16:51,730 INFO [worker-15] Served block blk_3441802981 to /10.0.2.19 in 301 ms
+2023-11-14 22:16:51,159 ERROR [worker-14] {"user": "u130", "path": "/api/v1/items/525", "status": 500}
+2023-11-14 22:16:52,215 INFO [worker-6] Served block blk_1462731849 to /10.0.3.23 in 380 ms
+2023-11-14 22:16:54,881 INFO [worker-1] Receiving block blk_151782015 src: /10.0.0.22:50010 dest: /10.0.0.22:50010
+2023-11-14 22:16:55,377 INFO [worker-12] {"user": "u122", "path": "/api/v1/items/8706", "status": 300}
+2023-11-14 22:16:57,440 INFO [worker-4] Receiving block blk_3988978147 src: /10.0.1.11:50010 dest: /10.0.1.11:50010
+2023-11-14 22:16:57,899 ERROR [worker-14] PacketResponder 0 for block blk_412739539 terminating
+2023-11-14 22:16:58,318 WARN [worker-13] Receiving block blk_2337114069 src: /10.0.3.1:50010 dest: /10.0.3.1:50010
+2023-11-14 22:17:00,600 INFO [worker-3] Served block blk_3974629574 to /10.0.2.10 in 832 ms
+2023-11-14 22:17:00,437 INFO [worker-14] {"user": "u221", "path": "/api/v1/items/1292", "status": 300}
+2023-11-14 22:17:01,610 INFO [worker-3] {"user": "u119", "path": "/api/v1/items/9987", "status": 500}
+2023-11-14 22:17:02,908 WARN [worker-5] PacketResponder 0 for block blk_723043606 terminating
+2023-11-14 22:17:02,201 INFO [worker-15] PacketResponder 3 for block blk_3822251920 terminating
+2023-11-14 22:17:02,192 INFO [worker-1] Receiving block blk_1275247979 src: /10.0.2.7:50010 dest: /10.0.2.7:50010
+2023-11-14 22:17:04,740 INFO [worker-15] Receiving block blk_4156575991 src: /10.0.2.9:50010 dest: /10.0.2.9:50010
+2023-11-14 22:17:05,849 ERROR [worker-13] Served block blk_2267470623 to /10.0.0.5 in 310 ms
+2023-11-14 22:17:05,920 INFO [worker-4] {"user": "u223", "path": "/api/v1/items/1800", "status": 300}
+2023-11-14 22:17:07,720 INFO [worker-15] Receiving block blk_2278294424 src: /10.0.3.27:50010 dest: /10.0.3.27:50010
+2023-11-14 22:17:07,254 ERROR [worker-0] {"user": "u190", "path": "/api/v1/items/9737", "status": 500}
+2023-11-14 22:17:09,706 INFO [worker-10] Served block blk_1751829535 to /10.0.3.9 in 854 ms
+2023-11-14 22:17:10,316 INFO [worker-12] Receiving block blk_3679266748 src: /10.0.2.14:50010 dest: /10.0.2.14:50010
+2023-11-14 22:17:11,577 INFO [worker-13] Receiving block blk_990852515 src: /10.0.0.21:50010 dest: /10.0.0.21:50010
+2023-11-14 22:17:11,081 INFO [worker-2] Served block blk_3211422702 to /10.0.2.1 in 851 ms
+2023-11-14 22:17:11,324 ERROR [worker-6] Receiving block blk_952880139 src: /10.0.0.4:50010 dest: /10.0.0.4:50010
+2023-11-14 22:17:12,461 INFO [worker-2] Served block blk_841981461 to /10.0.3.25 in 380 ms
+2023-11-14 22:17:14,347 INFO [worker-8] {"user": "u24", "path": "/api/v1/items/8", "status": 500}
+2023-11-14 22:17:14,761 INFO [worker-3] {"user": "u106", "path": "/api/v1/items/8717", "status": 500}
+2023-11-14 22:17:16,063 WARN [worker-9] PacketResponder 2 for block blk_2278730508 terminating
+2023-11-14 22:17:18,800 INFO [worker-11] PacketResponder 0 for block blk_64824233 terminating
+2023-11-14 22:17:19,636 INFO [worker-2] {"user": "u232", "path": "/api/v1/items/8193", "status": 200}
+2023-11-14 22:17:21,550 INFO [worker-7] PacketResponder 0 for block blk_1411403 terminating
+2023-11-14 22:17:22,486 INFO [worker-3] PacketResponder 2 for block blk_2988402242 terminating
+2023-11-14 22:17:22,448 WARN [worker-9] Served block blk_2443459017 to /10.0.1.27 in 289 ms
+2023-11-14 22:17:24,434 ERROR [worker-10] Served block blk_1101918284 to /10.0.2.12 in 367 ms
+2023-11-14 22:17:25,262 INFO [worker-10] Receiving block blk_642596840 src: /10.0.3.9:50010 dest: /10.0.3.9:50010
+2023-11-14 22:17:27,080 INFO [worker-3] Served block blk_2074458045 to /10.0.1.24 in 301 ms
+2023-11-14 22:17:28,907 INFO [worker-5] {"user": "u141", "path": "/api/v1/items/1282", "status": 200}
+2023-11-14 22:17:28,710 INFO [worker-0] Receiving block blk_2155901730 src: /10.0.2.30:50010 dest: /10.0.2.30:50010
+2023-11-14 22:17:30,939 ERROR [worker-15] Served block blk_2263196569 to /10.0.0.13 in 813 ms
+2023-11-14 22:17:31,882 INFO [worker-6] Receiving block blk_3666571461 src: /10.0.3.11:50010 dest: /10.0.3.11:50010
+2023-11-14 22:17:31,853 WARN [worker-10] PacketResponder 2 for block blk_2816042775 terminating
+2023-11-14 22:17:31,157 INFO [worker-2] Receiving block blk_2894782551 src: /10.0.0.14:50010 dest: /10.0.0.14:50010
+2023-11-14 22:17:31,005 INFO [worker-1] {"user": "u116", "path": "/api/v1/items/9222", "status": 300}
+2023-11-14 22:17:31,212 INFO [worker-14] {"user": "u12", "path": "/api/v1/items/1029", "status": 500}
+2023-11-14 22:17:33,885 INFO [worker-14] Receiving block blk_1447046937 src: /10.0.3.20:50010 dest: /10.0.3.20:50010
+2023-11-14 22:17:34,307 INFO [worker-2] Served block blk_2351778884 to /10.0.2.1 in 362 ms
+2023-11-14 22:17:35,454 ERROR [worker-8] PacketResponder 1 for block blk_1516024726 terminating
+2023-11-14 22:17:37,658 WARN [worker-8] {"user": "u139", "path": "/api/v1/items/779", "status": 500}
+2023-11-14 22:17:37,116 INFO [worker-2] PacketResponder 3 for block blk_4292154662 terminating
+2023-11-14 22:17:38,564 ERROR [worker-6] Served block blk_4264494512 to /10.0.2.30 in 376 ms
+2023-11-14 22:17:39,592 INFO [worker-4] PacketResponder 0 for block blk_370449090 terminating
+2023-11-14 22:17:40,345 INFO [worker-10] PacketResponder 1 for block blk_1733630446 terminating
+2023-11-14 22:17:42,199 ERROR [worker-1] {"user": "u131", "path": "/api/v1/items/777", "status": 500}
+2023-11-14 22:17:44,287 INFO [worker-14] {"user": "u85", "path": "/api/v1/items/1292", "status": 200}
+2023-11-14 22:17:44,242 INFO [worker-0] {"user": "u47", "path": "/api/v1/items/9990", "status": 400}
+2023-11-14 22:17:46,487 INFO [worker-5] Receiving block blk_633528086 src: /10.0.3.20:50010 dest: /10.0.3.20:50010
+2023-11-14 22:17:47,433 WARN [worker-8] {"user": "u240", "path": "/api/v1/items/8204", "status": 400}
+2023-11-14 22:17:49,657 INFO [worker-1] PacketResponder 0 for block blk_1037874202 terminating
+2023-11-14 22:17:51,727 INFO [worker-6] PacketResponder 2 for block blk_2715639847 terminating
+2023-11-14 22:17:51,739 ERROR [worker-9] Served block blk_2674776363 to /10.0.3.26 in 878 ms
+2023-11-14 22:17:51,316 INFO [worker-6] {"user": "u76", "path": "/api/v1/items/1037", "status": 300}
+2023-11-14 22:17:52,284 ERROR [worker-15] {"user": "u53", "path": "/api/v1/items/9487", "status": 200}
+2023-11-14 22:17:54,439 ERROR [worker-12] Served block blk_3156250808 to /10.0.0.20 in 260 ms
+2023-11-14 22:17:56,975 INFO [worker-13] {"user": "u215", "path": "/api/v1/items/1795", "status": 400}
+2023-11-14 22:17:58,993 WARN [worker-1] Served block blk_2791749942 to /10.0.3.3 in 821 ms
+2023-11-14 22:17:58,190 INFO [worker-10] PacketResponder 1 for block blk_1687480559 terminating
+2023-11-14 22:17:59,905 INFO [worker-14] Receiving block blk_2303327703 src: /10.0.2.31:50010 dest: /10.0.2.31:50010
+2023-11-14 22:18:00,149 ERROR [worker-8] Receiving block blk_2747275159 src: /10.0.1.27:50010 dest: /10.0.1.27:50010
+2023-11-14 22:18:00,494 ERROR [worker-8] PacketResponder 3 for block blk_3491470282 terminating
+2023-11-14 22:18:02,321 INFO [worker-10] Served block blk_447015786 to /10.0.1.30 in 295 ms
+2023-11-14 22:18:04,339 ERROR [worker-12] PacketResponder 1 for block blk_1159030835 terminating
+2023-11-14 22:18:05,446 INFO [worker-11] PacketResponder 1 for block blk_1486477784 terminating
+2023-11-14 22:18:06,409 ERROR [worker-10] Served block blk_2418451320 to /10.0.2.20 in 309 ms
+2023-11-14 22:18:06,948 WARN [worker-1] PacketResponder 1 for block blk_1910308812 terminating
+2023-11-14 22:18:08,776 INFO [worker-0] Receiving block blk_3061895404 src: /10.0.2.20:50010 dest: /10.0.2.20:50010
+2023-11-14 22:18:08,509 ERROR [worker-13] Served block blk_338574197 to /10.0.0.7 in 369 ms
+2023-11-14 22:18:10,845 INFO [worker-14] PacketResponder 2 for block blk_2513643309 terminating
+2023-11-14 22:18:10,126 INFO [worker-9] {"user": "u235", "path": "/api/v1/items/8972", "status": 200}
+2023-11-14 22:18:11,406 INFO [worker-12] {"user": "u215", "path": "/api/v1/items/1795", "status": 500}
+2023-11-14 22:18:12,221 INFO [worker-1] Receiving block blk_801130507 src: /10.0.1.28:50010 dest: /10.0.1.28:50010
+2023-11-14 22:18:14,822 INFO [worker-13] Served block blk_3076692048 to /10.0.1.22 in 788 ms
+2023-11-14 22:18:16,972 INFO [worker-4] {"user": "u203", "path": "/api/v1/items/768", "status": 500}
+2023-11-14 22:18:18,716 INFO [worker-4] Served block blk_263140663 to /10.0.2.16 in 377 ms
+2023-11-14 22:18:20,921 INFO [worker-8] {"user": "u147", "path": "/api/v1/items/769", "status": 400}
+2023-11-14 22:18:21,754 ERROR [worker-6] Served block blk_1936415501 to /10.0.2.22 in 858 ms
+2023-11-14 22:18:21,398 WARN [worker-4] Receiving block blk_3994015199 src: /10.0.2.16:50010 dest: /10.0.2.16:50010
+2023-11-14 22:18:22,162 INFO [worker-8] Served block blk_4024713802 to /10.0.3.10 in 802 ms
+2023-11-14 22:18:23,189 ERROR [worker-3] Served block blk_421874286 to /10.0.2.5 in 298 ms
+2023-11-14 22:18:25,929 ERROR [worker-6] Receiving block blk_612813684 src: /10.0.1.10:50010 dest: /10.0.1.10:50010
+2023-11-14 22:18:25,218 WARN [worker-14] {"user": "u118", "path": "/api/v1/items/9736", "status": 500}
+2023-11-14 22:18:25,007 INFO [worker-4] {"user": "u236", "path": "/api/v1/items/9218", "status": 300}
+2023-11-14 22:18:27,762 INFO [worker-9] PacketResponder 2 for block blk_3172410328 terminating
+2023-11-14 22:18:28,774 ERROR [worker-5] PacketResponder 1 for block blk_1612506898 terminating
+2023-11-14 22:18:30,737 INFO [worker-3] Served block blk_3496181930 to /10.0.0.1 in 796 ms
+2023-11-14 22:18:31,920 INFO [worker-15] Receiving block blk_1627622414 src: /10.0.0.20:50010 dest: /10.0.0.20:50010
+2023-11-14 22:18:32,409 ERROR [worker-10] Receiving block blk_2160461172 src: /10.0.2.11:50010 dest: /10.0.2.11:50010
+2023-11-14 22:18:34,437 INFO [worker-7] {"user": "u101", "path": "/api/v1/items/9474", "status": 400}
+2023-11-14 22:18:34,211 INFO [worker-7] Receiving block blk_1728249878 src: /10.0.3.14:50010 dest: /10.0.3.14:50010
+2023-11-14 22:18:34,653 WARN [worker-1] Receiving block blk_2177402729 src: /10.0.0.8:50010 dest: /10.0.0.8:50010
+2023-11-14 22:18:36,397 INFO [worker-1] Served block blk_40718005 to /10.0.0.17 in 874 ms
+2023-11-14 22:18:36,157 INFO [worker-0] {"user": "u81", "path": "/api/v1/items/256", "status": 500}
+2023-11-14 22:18:38,315 INFO [worker-7] Served block blk_1072687068 to /10.0.0.17 in 895 ms
+2023-11-14 22:18:39,683 WARN [worker-13] Receiving block blk_881641749 src: /10.0.0.14:50010 dest: /10.0.0.14:50010
+2023-11-14 22:18:40,354 ERROR [worker-10] Served block blk_4176441911 to /10.0.1.1 in 891 ms
+2023-11-14 22:18:41,505 INFO [worker-4] PacketResponder 1 for block blk_2060784646 terminating
+2023-11-14 22:18:42,763 WARN [worker-4] {"user": "u218", "path": "/api/v1/items/518", "status": 400}
+2023-11-14 22:18:42,722 INFO [worker-7] Served block blk_309091931 to /10.0.0.4 in 866 ms
+2023-11-14 22:18:44,179 ERROR [worker-12] Receiving block blk_898263002 src: /10.0.2.5:50010 dest: /10.0.2.5:50010
+2023-11-14 22:18:44,614 ERROR [worker-9] {"user": "u4", "path": "/api/v1/items/1032", "status": 500}
+2023-11-14 22:18:45,431 INFO [worker-11] {"user": "u20", "path": "/api/v1/items/1034", "status": 500}
+2023-11-14 22:18:45,602 INFO [worker-7] {"user": "u86", "path": "/api/v1/items/1551", "status": 300}
+2023-11-14 22:18:45,181 INFO [worker-1] Receiving block blk_1695298614 src: /10.0.1.23:50010 dest: /10.0.1.23:50010
+2023-11-14 22:18:46,399 ERROR [worker-9] PacketResponder 1 for block blk_1415476308 terminating
+2023-11-14 22:18:46,242 INFO [worker-8] Served block blk_2011244979 to /10.0.1.24 in 777 ms
+2023-11-14 22:18:48,609 ERROR [worker-10] PacketResponder 2 for block blk_2920845751 terminating
+2023-11-14 22:18:49,969 ERROR [worker-1] Receiving block blk_2596335538 src: /10.0.3.0:50010 dest: /10.0.3.0:50010
+2023-11-14 22:18:49,142 INFO [worker-6] Served block blk_3220043993 to /10.0.1.25 in 879 ms
+2023-11-14 22:18:49,229 ERROR [worker-8] Receiving block blk_3226213882 src: /10.0.1.17:50010 dest: /10.0.1.17:50010
+2023-11-14 22:18:49,143 WARN [worker-14] PacketResponder 1 for block blk_1302014975 terminating
+2023-11-14 22:18:50,607 INFO [worker-6] Served block blk_3869250327 to /10.0.0.10 in 256 ms
+2023-11-14 22:18:50,718 WARN [worker-0] PacketResponder 2 for block blk_2992589159 terminating
+2023-11-14 22:18:50,682 INFO [worker-1] PacketResponder 3 for block blk_3248124919 terminating
+2023-11-14 22:18:50,951 INFO [worker-4] Served block blk_1474922252 to /10.0.0.3 in 844 ms
+2023-11-14 22:18:50,551 INFO [worker-5] {"user": "u155", "path": "/api/v1/items/778", "status": 300}
+2023-11-14 22:18:51,600 INFO [worker-5] Receiving block blk_796987606 src: /10.0.0.21:50010 dest: /10.0.0.21:50010
+2023-11-14 22:18:53,633 WARN [worker-11] PacketResponder 3 for block blk_3864487654 terminating
+2023-11-14 22:18:55,481 INFO [worker-14] PacketResponder 3 for block blk_3445393162 terminating
+2023-11-14 22:18:55,287 INFO [worker-5] Served block blk_2238277571 to /10.0.3.14 in 843 ms
+2023-11-14 22:18:55,144 ERROR [worker-4] Served block blk_283301095 to /10.0.3.24 in 790 ms
+2023-11-14 22:18:56,007 INFO [worker-15] PacketResponder 0 for block blk_332756809 terminating
+2023-11-14 22:18:57,186 INFO [worker-5] Receiving block blk_2106561899 src: /10.0.0.30:50010 dest: /10.0.0.30:50010
+2023-11-14 22:18:57,474 ERROR [worker-14] Receiving block blk_348175194 src: /10.0.1.12:50010 dest: /10.0.1.12:50010
+2023-11-14 22:18:59,960 INFO [worker-3] PacketResponder 1 for block blk_2111296825 terminating
+2023-11-14 22:19:00,384 ERROR [worker-4] Receiving block blk_1132794905 src: /10.0.3.11:50010 dest: /10.0.3.11:50010
+2023-11-14 22:19:01,478 WARN [worker-13] PacketResponder 1 for block blk_1520312806 terminating
+2023-11-14 22:19:01,482 INFO [worker-5] Served block blk_2293163442 to /10.0.1.12 in 375 ms
+2023-11-14 22:19:03,192 INFO [worker-13] PacketResponder 1 for block blk_1712363864 terminating
+2023-11-14 22:19:04,584 ERROR [worker-2] Receiving block blk_3741424960 src: /10.0.1.25:50010 dest: /10.0.1.25:50010
+2023-11-14 22:19:06,450 INFO [worker-15] PacketResponder 2 for block blk_2312909210 terminating
+2023-11-14 22:19:07,486 INFO [worker-13] Receiving block blk_939852759 src: /10.0.1.21:50010 dest: /10.0.1.21:50010
+2023-11-14 22:19:09,980 INFO [worker-4] Receiving block blk_973150892 src: /10.0.0.2:50010 dest: /10.0.0.2:50010
+2023-11-14 22:19:10,716 INFO [worker-5] PacketResponder 1 for block blk_1419110170 terminating
+2023-11-14 22:19:10,450 INFO [worker-12] Served block blk_3718488968 to /10.0.0.18 in 285 ms
+2023-11-14 22:19:11,570 INFO [worker-10] {"user": "u159", "path": "/api/v1/items/1802", "status": 500}
+2023-11-14 22:19:11,511 INFO [worker-1] PacketResponder 2 for block blk_2312802218 terminating
+2023-11-14 22:19:13,218 WARN [worker-11] Receiving block blk_4270335197 src: /10.0.2.28:50010 dest: /10.0.2.28:50010
+2023-11-14 22:19:14,087 INFO [worker-7] Served block blk_1496015570 to /10.0.1.9 in 347 ms
+2023-11-14 22:19:15,444 ERROR [worker-10] Served block blk_2418522167 to /10.0.1.20 in 317 ms
+2023-11-14 22:19:16,014 ERROR [worker-3] Receiving block blk_764404010 src: /10.0.0.22:50010 dest: /10.0.0.22:50010
+2023-11-14 22:19:18,135 INFO [worker-10] Served block blk_3139451876 to /10.0.3.12 in 257 ms
+2023-11-14 22:19:18,184 ERROR [worker-3] Served block blk_3777743485 to /10.0.3.4 in 350 ms
+2023-11-14 22:19:19,119 ERROR [worker-1] PacketResponder 1 for block blk_1398513263 terminating
+2023-11-14 22:19:20,209 ERROR [worker-2] Receiving block blk_2512717593 src: /10.0.0.13:50010 dest: /10.0.0.13:50010
+2023-11-14 22:19:21,664 ERROR [worker-2] PacketResponder 3 for block blk_3969316162 terminating
+2023-11-14 22:19:21,378 WARN [worker-11] PacketResponder 2 for block blk_2849594513 terminating
+2023-11-14 22:19:22,007 INFO [worker-8] {"user": "u255", "path": "/api/v1/items/9993", "status": 400}
+2023-11-14 22:19:22,480 INFO [worker-6] Served block blk_1865181214 to /10.0.2.11 in 355 ms
+2023-11-14 22:19:23,748 WARN [worker-0] Receiving block blk_3649783504 src: /10.0.3.30:50010 dest: /10.0.3.30:50010
+2023-11-14 22:19:23,442 INFO [worker-7] {"user": "u138", "path": "/api/v1/items/519", "status": 500}
+2023-11-14 22:19:24,345 INFO [worker-3] Receiving block blk_1753778458 src: /10.0.2.19:50010 dest: /10.0.2.19:50010
+2023-11-14 22:19:26,093 WARN [worker-12] Receiving block blk_684219720 src: /10.0.0.12:50010 dest: /10.0.0.12:50010
+2023-11-14 22:19:28,117 INFO [worker-11] PacketResponder 0 for block blk_496322754 terminating
+2023-11-14 22:19:30,124 ERROR [worker-11] {"user": "u151", "path": "/api/v1/items/1801", "status": 500}
+2023-11-14 22:19:30,802 INFO [worker-10] PacketResponder 2 for block blk_2413076387 terminating
+2023-11-14 22:19:30,092 INFO [worker-11] {"user": "u187", "path": "/api/v1/items/8965", "status": 200}
+2023-11-14 22:19:32,786 INFO [worker-8] Served block blk_1152040994 to /10.0.3.16 in 342 ms
+2023-11-14 22:19:32,812 INFO [worker-5] PacketResponder 3 for block blk_3705048411 terminating
+2023-11-14 22:19:33,339 ERROR [worker-8] {"user": "u114", "path": "/api/v1/items/8704", "status": 300}
+2023-11-14 22:19:35,289 ERROR [worker-15] PacketResponder 0 for block blk_442418770 terminating
+2023-11-14 22:19:35,885 INFO [worker-14] {"user": "u23", "path": "/api/v1/items/1805", "status": 500}
+2023-11-14 22:19:36,003 WARN [worker-13] {"user": "u51", "path": "/api/v1/items/8965", "status": 400}
+2023-11-14 22:19:36,250 INFO [worker-10] {"user": "u109", "path": "/api/v1/items/9479", "status": 400}
+2023-11-14 22:19:36,700 INFO [worker-2] PacketResponder 3 for block blk_3441235412 terminating
+2023-11-14 22:19:38,359 ERROR [worker-5] Served block blk_2346868547 to /10.0.0.2 in 786 ms
+2023-11-14 22:19:39,151 INFO [worker-15] Receiving block blk_3674270585 src: /10.0.1.10:50010 dest: /10.0.1.10:50010
+2023-11-14 22:19:41,588 WARN [worker-3] {"user": "u217", "path": "/api/v1/items/264", "status": 200}
+2023-11-14 22:19:42,014 ERROR [worker-15] {"user": "u117", "path": "/api/v1/items/9478", "status": 500}
+2023-11-14 22:19:43,466 INFO [worker-7] Receiving block blk_1011412566 src: /10.0.0.26:50010 dest: /10.0.0.26:50010
+2023-11-14 22:19:44,795 INFO [worker-7] {"user": "u136", "path": "/api/v1/items/14", "status": 400}
+2023-11-14 22:19:44,889 ERROR [worker-4] Served block blk_2485197269 to /10.0.3.22 in 264 ms
+2023-11-14 22:19:46,286 INFO [worker-6] Served block blk_3098316359 to /10.0.1.1 in 356 ms
+2023-11-14 22:19:47,268 WARN [worker-7] Served block blk_2254750582 to /10.0.2.22 in 806 ms
+2023-11-14 22:19:47,129 ERROR [worker-7] {"user": "u140", "path": "/api/v1/items/1033", "status": 300}
+2023-11-14 22:19:47,711 INFO [worker-5] Receiving block blk_3587038731 src: /10.0.0.14:50010 dest: /10.0.0.14:50010
+2023-11-14 22:19:49,095 INFO [worker-14] {"user": "u56", "path": "/api/v1/items/8206", "status": 200}
+2023-11-14 22:19:51,699 ERROR [worker-12] Served block blk_305060244 to /10.0.1.7 in 374 ms
+2023-11-14 22:19:53,561 INFO [worker-3] PacketResponder 0 for block blk_353792290 terminating
+2023-11-14 22:19:53,455 INFO [worker-4] Receiving block blk_856653586 src: /10.0.2.23:50010 dest: /10.0.2.23:50010
+2023-11-14 22:19:54,138 WARN [worker-4] Receiving block blk_2488091772 src: /10.0.3.23:50010 dest: /10.0.3.23:50010
+2023-11-14 22:19:56,981 INFO [worker-3] Served block blk_1290173073 to /10.0.1.20 in 819 ms
+2023-11-14 22:19:57,518 WARN [worker-11] PacketResponder 3 for block blk_4057367094 terminating
+2023-11-14 22:19:59,838 WARN [worker-6] Served block blk_1785378309 to /10.0.2.11 in 853 ms
+2023-11-14 22:20:00,603 WARN [worker-2] Served block blk_4201630296 to /10.0.0.6 in 894 ms
+2023-11-14 22:20:02,163 WARN [worker-15] Receiving block blk_3204982545 src: /10.0.0.16:50010 dest: /10.0.0.16:50010
+2023-11-14 22:20:02,803 WARN [worker-5] {"user": "u223", "path": "/api/v1/items/1795", "status": 300}
+2023-11-14 22:20:03,582 INFO [worker-2] Receiving block blk_3095949681 src: /10.0.0.23:50010 dest: /10.0.0.23:50010
+2023-11-14 22:20:03,831 INFO [worker-6] Served block blk_400857772 to /10.0.1.10 in 804 ms
+2023-11-14 22:20:03,948 WARN [worker-3] Served block blk_2656800 to /10.0.3.27 in 324 ms
+2023-11-14 22:20:03,850 INFO [worker-9] Served block blk_229102163 to /10.0.1.15 in 318 ms
+2023-11-14 22:20:05,784 ERROR [worker-4] Served block blk_3757001021 to /10.0.2.24 in 890 ms
+2023-11-14 22:20:06,676 INFO [worker-6] Receiving block blk_3943677629 src: /10.0.3.10:50010 dest: /10.0.3.10:50010
+2023-11-14 22:20:06,730 INFO [worker-6] {"user": "u54", "path": "/api/v1/items/9731", "status": 300}
+2023-11-14 22:20:06,996 INFO [worker-9] Receiving block blk_3913946152 src: /10.0.1.17:50010 dest: /10.0.1.17:50010
+2023-11-14 22:20:06,238 WARN [worker-9] Receiving block blk_516168234 src: /10.0.0.13:50010 dest: /10.0.0.13:50010
+2023-11-14 22:20:06,894 ERROR [worker-11] Receiving block blk_2055331869 src: /10.0.0.20:50010 dest: /10.0.0.20:50010
+2023-11-14 22:20:06,126 INFO [worker-0] PacketResponder 3 for block blk_3726590826 terminating
+2023-11-14 22:20:07,928 WARN [worker-11] Receiving block blk_1980486098 src: /10.0.2.23:50010 dest: /10.0.2.23:50010
+2023-11-14 22:20:08,405 INFO [worker-13] PacketResponder 2 for block blk_2757440188 terminating
+2023-11-14 22:20:10,805 INFO [worker-6] Receiving block blk_1779418635 src: /10.0.2.26:50010 dest: /10.0.2.26:50010
+2023-11-14 22:20:11,001 INFO [worker-8] {"user": "u65", "path": "/api/v1/items/257", "status": 200}
+2023-11-14 22:20:12,601 INFO [worker-5] Served block blk_3102681682 to /10.0.1.20 in 889 ms
+2023-11-14 22:20:13,658 WARN [worker-0] {"user": "u144", "path": "/api/v1/items/13", "status": 400}
+2023-11-14 22:20:13,532 INFO [worker-3] Receiving block blk_2697299439 src: /10.0.1.21:50010 dest: /10.0.1.21:50010
+2023-11-14 22:20:15,846 INFO [worker-11] Receiving block blk_290437470 src: /10.0.2.23:50010 dest: /10.0.2.23:50010
+2023-11-14 22:20:15,363 WARN [worker-2] Receiving block blk_2466275756 src: /10.0.3.13:50010 dest: /10.0.3.13:50010
+2023-11-14 22:20:17,492 INFO [worker-0] Receiving block blk_3482096406 src: /10.0.2.12:50010 dest: /10.0.2.12:50010
+2023-11-14 22:20:17,985 INFO [worker-3] Served block blk_3374926778 to /10.0.0.2 in 330 ms
+2023-11-14 22:20:18,609 ERROR [worker-9] PacketResponder 0 for block blk_777336418 terminating
+2023-11-14 22:20:18,881 INFO [worker-7] PacketResponder 1 for block blk_1305911283 terminating
+2023-11-14 22:20:20,740 INFO [worker-0] PacketResponder 3 for block blk_3285688250 terminating
+2023-11-14 22:20:20,985 INFO [worker-0] {"user": "u210", "path": "/api/v1/items/517", "status": 400}
+2023-11-14 22:20:21,229 ERROR [worker-9] {"user": "u121", "path": "/api/v1/items/8458", "status": 500}
+2023-11-14 22:20:23,843 WARN [worker-0] PacketResponder 3 for block blk_3998368080 terminating
+2023-11-14 22:20:23,372 INFO [worker-7] Served block blk_3114339678 to /10.0.0.21 in 264 ms
+2023-11-14 22:20:25,741 INFO [worker-10] {"user": "u213", "path": "/api/v1/items/1280", "status": 500}
+2023-11-14 22:20:27,243 WARN [worker-2] Receiving block blk_2629889282 src: /10.0.2.1:50010 dest: /10.0.2.1:50010
+2023-11-14 22:20:27,175 INFO [worker-13] {"user": "u248", "path": "/api/v1/items/8197", "status": 300}
+2023-11-14 22:20:28,666 INFO [worker-6] Receiving block blk_155883859 src: /10.0.2.7:50010 dest: /10.0.2.7:50010
+2023-11-14 22:20:30,134 ERROR [worker-10] Served block blk_3597486489 to /10.0.2.28 in 874 ms
+2023-11-14 22:20:31,594 ERROR [worker-15] {"user": "u163", "path": "/api/v1/items/8963", "status": 200}
+2023-11-14 22:20:33,358 WARN [worker-12] {"user": "u101", "path": "/api/v1/items/9480", "status": 200}
+2023-11-14 22:20:35,809 ERROR [worker-2] Receiving block blk_21974639 src: /10.0.1.31:50010 dest: /10.0.1.31:50010
+2023-11-14 22:20:37,203 WARN [worker-12] {"user": "u178", "path": "/api/v1/items/8707", "status": 300}
+2023-11-14 22:20:39,998 WARN [worker-3] Served block blk_2578138479 to /10.0.2.4 in 346 ms
+2023-11-14 22:20:41,115 INFO [worker-13] Served block blk_3617994330 to /10.0.3.13 in 305 ms
+2023-11-14 22:20:42,452 INFO [worker-13] Served block blk_1198213508 to /10.0.0.16 in 858 ms
+2023-11-14 22:20:42,093 WARN [worker-1] Receiving block blk_306341589 src: /10.0.3.3:50010 dest: /10.0.3.3:50010
+2023-11-14 22:20:42,258 WARN [worker-7] PacketResponder 3 for block blk_3696994477 terminating
+2023-11-14 22:20:44,379 ERROR [worker-12] Served block blk_1914723243 to /10.0.1.1 in 258 ms
+2023-11-14 22:20:45,968 WARN [worker-1] Receiving block blk_2051620383 src: /10.0.3.23:50010 dest: /10.0.3.23:50010
+2023-11-14 22:20:47,390 INFO [worker-8] Served block blk_4188137983 to /10.0.1.20 in 271 ms
+2023-11-14 22:20:49,429 ERROR [worker-9] {"user": "u235", "path": "/api/v1/items/8961", "status": 200}
+2023-11-14 22:20:50,228 WARN [worker-13] Served block blk_3467478845 to /10.0.1.0 in 364 ms
+2023-11-14 22:20:51,015 INFO [worker-9] {"user": "u160", "path": "/api/v1/items/8198", "status": 300}
+2023-11-14 22:20:51,998 WARN [worker-0] {"user": "u175", "path": "/api/v1/items/9986", "status": 500}
+2023-11-14 22:20:53,113 WARN [worker-10] Served block blk_3769556876 to /10.0.3.10 in 374 ms
+2023-11-14 22:20:53,758 WARN [worker-0] Receiving block blk_2344925223 src: /10.0.2.14:50010 dest: /10.0.2.14:50010
+2023-11-14 22:20:55,203 WARN [worker-0] Served block blk_2188032208 to /10.0.0.22 in 853 ms
+2023-11-14 22:20:56,682 INFO [worker-5] Receiving block blk_474015703 src: /10.0.0.18:50010 dest: /10.0.0.18:50010
+2023-11-14 22:20:58,771 INFO [worker-11] PacketResponder 3 for block blk_3583010774 terminating
+2023-11-14 22:21:00,199 ERROR [worker-12] PacketResponder 2 for block blk_2706841328 terminating
+2023-11-14 22:21:00,580 INFO [worker-4] PacketResponder 3 for block blk_3650995813 terminating
+2023-11-14 22:21:00,918 WARN [worker-8] Receiving block blk_314918885 src: /10.0.2.7:50010 dest: /10.0.2.7:50010
+2023-11-14 22:21:00,602 INFO [worker-12] {"user": "u197", "path": "/api/v1/items/1287", "status": 500}
+2023-11-14 22:21:02,724 ERROR [worker-9] Served block blk_1311688714 to /10.0.2.15 in 374 ms
+2023-11-14 22:21:03,425 INFO [worker-8] PacketResponder 1 for block blk_1637432004 terminating
+2023-11-14 22:21:04,257 INFO [worker-12] Receiving block blk_553817543 src: /10.0.3.19:50010 dest: /10.0.3.19:50010
+2023-11-14 22:21:04,103 WARN [worker-10] PacketResponder 0 for block blk_265365984 terminating
+2023-11-14 22:21:04,157 INFO [worker-14] {"user": "u255", "path": "/api/v1/items/9997", "status": 400}
+2023-11-14 22:21:06,520 INFO [worker-4] PacketResponder 0 for block blk_987650769 terminating
+2023-11-14 22:21:07,745 INFO [worker-15] Receiving block blk_3943667007 src: /10.0.0.21:50010 dest: /10.0.0.21:50010
+2023-11-14 22:21:08,305 INFO [worker-9] Served block blk_4083875692 to /10.0.0.8 in 855 ms
+2023-11-14 22:21:10,864 ERROR [worker-12] PacketResponder 1 for block blk_1956432541 terminating
+2023-11-14 22:21:10,547 INFO [worker-10] Served block blk_1491805703 to /10.0.3.12 in 857 ms
+2023-11-14 22:21:12,244 ERROR [worker-13] Receiving block blk_369988735 src: /10.0.2.10:50010 dest: /10.0.2.10:50010
+2023-11-14 22:21:14,897 INFO [worker-4] Served block blk_2250936232 to /10.0.2.23 in 340 ms
+2023-11-14 22:21:15,444 ERROR [worker-8] {"user": "u237", "path": "/api/v1/items/9482", "status": 300}
+2023-11-14 22:21:15,140 INFO [worker-7] Receiving block blk_4199520304 src: /10.0.0.16:50010 dest: /10.0.0.16:50010
+2023-11-14 22:21:16,269 ERROR [worker-10] Served block blk_3009525869 to /10.0.3.26 in 781 ms
+2023-11-14 22:21:17,826 INFO [worker-14] Receiving block blk_252564870 src: /10.0.1.5:50010 dest: /10.0.1.5:50010
+2023-11-14 22:21:19,001 INFO [worker-10] {"user": "u64", "path": "/api/v1/items/0", "status": 200}
+2023-11-14 22:21:19,338 WARN [worker-14] Receiving block blk_4097998308 src: /10.0.0.15:50010 dest: /10.0.0.15:50010
+2023-11-14 22:21:20,275 INFO [worker-1] Served block blk_459506189 to /10.0.3.1 in 796 ms
+2023-11-14 22:21:21,332 INFO [worker-9] Receiving block blk_4043958041 src: /10.0.3.2:50010 dest: /10.0.3.2:50010
+2023-11-14 22:21:22,114 ERROR [worker-7] PacketResponder 0 for block blk_1037194076 terminating
+2023-11-14 22:21:24,834 ERROR [worker-10] Served block blk_1709296917 to /10.0.2.24 in 782 ms
+2023-11-14 22:21:26,494 ERROR [worker-11] {"user": "u114", "path": "/api/v1/items/8710", "status": 500}
+2023-11-14 22:21:28,565 INFO [worker-15] PacketResponder 1 for block blk_2052778648 terminating
+2023-11-14 22:21:28,162 INFO [worker-6] Served block blk_270617591 to /10.0.2.19 in 266 ms
+2023-11-14 22:21:28,550 INFO [worker-6] Served block blk_3970823640 to /10.0.0.17 in 367 ms
+2023-11-14 22:21:28,839 ERROR [worker-2] Served block blk_3102675392 to /10.0.3.15 in 888 ms
+2023-11-14 22:21:29,401 INFO [worker-1] PacketResponder 2 for block blk_2388625015 terminating
+2023-11-14 22:21:30,047 INFO [worker-8] Receiving block blk_2051656643 src: /10.0.2.12:50010 dest: /10.0.2.12:50010
+2023-11-14 22:21:32,010 INFO [worker-4] PacketResponder 1 for block blk_1536332042 terminating
+2023-11-14 22:21:34,451 INFO [worker-4] Receiving block blk_4211430114 src: /10.0.1.28:50010 dest: /10.0.1.28:50010
+2023-11-14 22:21:34,128 WARN [worker-12] Receiving block blk_3977076896 src: /10.0.2.9:50010 dest: /10.0.2.9:50010
+2023-11-14 22:21:36,613 WARN [worker-6] PacketResponder 2 for block blk_2769722362 terminating
+2023-11-14 22:21:38,894 ERROR [worker-3] Served block blk_11064971 to /10.0.0.11 in 326 ms
+2023-11-14 22:21:40,287 INFO [worker-3] Receiving block blk_3645318597 src: /10.0.2.18:50010 dest: /10.0.2.18:50010
+2023-11-14 22:21:40,355 INFO [worker-3] PacketResponder 3 for block blk_3571031708 terminating
+2023-11-14 22:21:40,544 ERROR [worker-8] Receiving block blk_4195259827 src: /10.0.2.6:50010 dest: /10.0.2.6:50010
+2023-11-14 22:21:42,189 ERROR [worker-2] Served block blk_2883598539 to /10.0.2.26 in 769 ms
+2023-11-14 22:21:43,457 INFO [worker-12] Served block blk_1071749999 to /10.0.2.31 in 780 ms
+2023-11-14 22:21:44,709 ERROR [worker-10] {"user": "u112", "path": "/api/v1/items/8202", "status": 400}
+2023-11-14 22:21:46,738 WARN [worker-0] PacketResponder 0 for block blk_64597979 terminating
+2023-11-14 22:21:47,453 WARN [worker-8] PacketResponder 1 for block blk_1742192149 terminating
+2023-11-14 22:21:49,208 WARN [worker-14] Receiving block blk_1359267694 src: /10.0.3.26:50010 dest: /10.0.3.26:50010
+2023-11-14 22:21:51,959 ERROR [worker-4] Served block blk_2087262485 to /10.0.0.9 in 840 ms
+2023-11-14 22:21:52,582 INFO [worker-4] PacketResponder 3 for block blk_3244045142 terminating
+2023-11-14 22:21:54,454 ERROR [worker-15] {"user": "u130", "path": "/api/v1/items/522", "status": 500}
+2023-11-14 22:21:56,110 INFO [worker-0] Served block blk_1562508358 to /10.0.0.0 in 271 ms
+2023-11-14 22:21:57,262 INFO [worker-15] {"user": "u7", "path": "/api/v1/items/1807", "status": 500}
+2023-11-14 22:21:57,777 INFO [worker-6] Served block blk_2813111369 to /10.0.2.24 in 357 ms
+2023-11-14 22:21:57,365 INFO [worker-10] PacketResponder 0 for block blk_349612198 terminating
+2023-11-14 22:21:57,675 INFO [worker-0] {"user": "u182", "path": "/api/v1/items/9742", "status": 300}
+2023-11-14 22:21:59,591 INFO [worker-14] Receiving block blk_3020591163 src: /10.0.1.22:50010 dest: /10.0.1.22:50010
+2023-11-14 22:21:59,636 INFO [worker-11] {"user": "u224", "path": "/api/v1/items/8203", "status": 200}
+2023-11-14 22:21:59,797 INFO [worker-14] {"user": "u55", "path": "/api/v1/items/9998", "status": 500}
+2023-11-14 22:22:01,452 INFO [worker-1] Receiving block blk_1775171414 src: /10.0.0.18:50010 dest: /10.0.0.18:50010
+2023-11-14 22:22:01,061 INFO [worker-0] Receiving block blk_3430977947 src: /10.0.3.20:50010 dest: /10.0.3.20:50010
+2023-11-14 22:22:03,386 INFO [worker-7] Receiving block blk_1988796613 src: /10.0.0.22:50010 dest: /10.0.0.22:50010
+2023-11-14 22:22:03,506 INFO [worker-4] {"user": "u95", "path": "/api/v1/items/1799", "status": 500}
+2023-11-14 22:22:04,722 INFO [worker-7] {"user": "u231", "path": "/api/v1/items/9987", "status": 200}
+2023-11-14 22:22:06,917 INFO [worker-7] Receiving block blk_1795634255 src: /10.0.1.21:50010 dest: /10.0.1.21:50010
+2023-11-14 22:22:06,463 WARN [worker-3] {"user": "u55", "path": "/api/v1/items/9993", "status": 400}
+2023-11-14 22:22:06,814 ERROR [worker-7] PacketResponder 3 for block blk_3646204870 terminating
+2023-11-14 22:22:07,637 INFO [worker-5] PacketResponder 2 for block blk_2816088489 terminating
+2023-11-14 22:22:08,932 INFO [worker-3] Receiving block blk_2185879753 src: /10.0.3.8:50010 dest: /10.0.3.8:50010
+2023-11-14 22:22:08,755 INFO [worker-13] PacketResponder 3 for block blk_4153858721 terminating
+2023-11-14 22:22:08,124 ERROR [worker-10] {"user": "u173", "path": "/api/v1/items/9481", "status": 300}
+2023-11-14 22:22:08,893 WARN [worker-1] {"user": "u106", "path": "/api/v1/items/8715", "status": 400}
+2023-11-14 22:22:08,611 INFO [worker-2] Served block blk_3966114759 to /10.0.2.10 in 816 ms
+2023-11-14 22:22:08,550 INFO [worker-5] Served block blk_598733212 to /10.0.3.25 in 383 ms
+2023-11-14 22:22:10,848 WARN [worker-5] Served block blk_111690553 to /10.0.3.0 in 322 ms
+2023-11-14 22:22:10,703 WARN [worker-4] Receiving block blk_3141702964 src: /10.0.3.28:50010 dest: /10.0.3.28:50010
+2023-11-14 22:22:10,552 INFO [worker-3] {"user": "u195", "path": "/api/v1/items/772", "status": 200}
+2023-11-14 22:22:12,531 INFO [worker-5] Receiving block blk_2882148409 src: /10.0.3.4:50010 dest: /10.0.3.4:50010
+2023-11-14 22:22:12,285 INFO [worker-2] {"user": "u5", "path": "/api/v1/items/1294", "status": 200}
+2023-11-14 22:22:12,867 INFO [worker-9] {"user": "u70", "path": "/api/v1/items/1540", "status": 300}
+2023-11-14 22:22:13,888 WARN [worker-12] Receiving block blk_1145825277 src: /10.0.0.10:50010 dest: /10.0.0.10:50010
+2023-11-14 22:22:15,169 ERROR [worker-1] {"user": "u164", "path": "/api/v1/items/9225", "status": 500}
+2023-11-14 22:22:15,846 INFO [worker-10] PacketResponder 3 for block blk_3365779710 terminating
+2023-11-14 22:22:17,997 INFO [worker-9] Served block blk_2640612930 to /10.0.2.23 in 804 ms
+2023-11-14 22:22:17,969 ERROR [worker-7] Served block blk_3035266453 to /10.0.1.16 in 851 ms
+2023-11-14 22:22:19,042 INFO [worker-8] Receiving block blk_1351412578 src: /10.0.3.14:50010 dest: /10.0.3.14:50010
+2023-11-14 22:22:20,589 ERROR [worker-14] {"user": "u242", "path": "/api/v1/items/8718", "status": 400}
+2023-11-14 22:22:22,604 ERROR [worker-1] PacketResponder 3 for block blk_3499379130 terminating
+2023-11-14 22:22:22,775 INFO [worker-13] PacketResponder 2 for block blk_3067194074 terminating
+2023-11-14 22:22:22,396 INFO [worker-10] PacketResponder 3 for block blk_3667781578 terminating
+2023-11-14 22:22:24,848 WARN [worker-4] {"user": "u43", "path": "/api/v1/items/8967", "status": 300}
+2023-11-14 22:22:25,325 INFO [worker-14] Receiving block blk_3721198699 src: /10.0.1.8:50010 dest: /10.0.1.8:50010
+2023-11-14 22:22:27,830 INFO [worker-0] Served block blk_1583373229 to /10.0.3.2 in 770 ms
+2023-11-14 22:22:27,113 WARN [worker-0] Receiving block blk_1434790809 src: /10.0.0.27:50010 dest: /10.0.0.27:50010
+2023-11-14 22:22:29,281 INFO [worker-12] PacketResponder 0 for block blk_584473347 terminating
+2023-11-14 22:22:29,167 INFO [worker-12] Receiving block blk_2987338993 src: /10.0.2.18:50010 dest: /10.0.2.18:50010
+2023-11-14 22:22:29,627 INFO [worker-8] PacketResponder 3 for block blk_3223321125 terminating
+2023-11-14 22:22:31,216 INFO [worker-14] PacketResponder 3 for block blk_4019414443 terminating
+2023-11-14 22:22:32,615 INFO [worker-3] {"user": "u2", "path": "/api/v1/items/523", "status": 400}
+2023-11-14 22:22:32,795 INFO [worker-15] PacketResponder 3 for block blk_3838918825 terminating
+2023-11-14 22:22:32,921 INFO [worker-9] Receiving block blk_2328263433 src: /10.0.2.12:50010 dest: /10.0.2.12:50010
+2023-11-14 22:22:33,453 WARN [worker-2] {"user": "u80", "path": "/api/v1/items/13", "status": 200}
+2023-11-14 22:22:34,738 WARN [worker-5] {"user": "u252", "path": "/api/v1/items/9221", "status": 400}
+2023-11-14 22:22:36,354 ERROR [worker-15] Receiving block blk_2512918675 src: /10.0.1.2:50010 dest: /10.0.1.2:50010
+2023-11-14 22:22:37,849 ERROR [worker-10] {"user": "u23", "path": "/api/v1/items/1800", "status": 500}
+2023-11-14 22:22:38,783 WARN [worker-4] PacketResponder 3 for block blk_3407333278 terminating
+2023-11-14 22:22:39,288 WARN [worker-14] Served block blk_2690837143 to /10.0.3.23 in 791 ms
+2023-11-14 22:22:40,470 INFO [worker-3] Receiving block blk_877162938 src: /10.0.3.4:50010 dest: /10.0.3.4:50010
+2023-11-14 22:22:40,913 WARN [worker-5] Served block blk_3202724719 to /10.0.0.18 in 813 ms
+2023-11-14 22:22:42,648 WARN [worker-3] Receiving block blk_595647444 src: /10.0.2.13:50010 dest: /10.0.2.13:50010
+2023-11-14 22:22:42,933 WARN [worker-10] Served block blk_1935731097 to /10.0.3.15 in 775 ms
+2023-11-14 22:22:43,715 INFO [worker-5] {"user": "u86", "path": "/api/v1/items/1537", "status": 200}
+2023-11-14 22:22:45,284 ERROR [worker-11] {"user": "u209", "path": "/api/v1/items/264", "status": 300}
+2023-11-14 22:22:47,324 ERROR [worker-14] {"user": "u75", "path": "/api/v1/items/776", "status": 400}
+2023-11-14 22:22:49,744 ERROR [worker-12] {"user": "u217", "path": "/api/v1/items/257", "status": 200}
+2023-11-14 22:22:50,858 WARN [worker-5] PacketResponder 1 for block blk_2119682801 terminating
+2023-11-14 22:22:51,077 INFO [worker-6] PacketResponder 3 for block blk_3730086380 terminating
+2023-11-14 22:22:53,009 ERROR [worker-6] {"user": "u39", "path": "/api/v1/items/9994", "status": 300}
+2023-11-14 22:22:53,111 INFO [worker-14] Served block blk_388846192 to /10.0.2.6 in 362 ms
+2023-11-14 22:22:53,219 ERROR [worker-8] {"user": "u159", "path": "/api/v1/items/1807", "status": 200}
+2023-11-14 22:22:53,897 INFO [worker-4] PacketResponder 3 for block blk_4284276975 terminating
+2023-11-14 22:22:54,058 WARN [worker-4] {"user": "u67", "path": "/api/v1/items/770", "status": 500}
+2023-11-14 22:22:56,267 INFO [worker-1] PacketResponder 2 for block blk_3109573225 terminating
+2023-11-14 22:22:57,567 INFO [worker-6] PacketResponder 0 for block blk_882606576 terminating
+2023-11-14 22:22:58,479 ERROR [worker-8] {"user": "u220", "path": "/api/v1/items/1038", "status": 300}
+2023-11-14 22:22:59,734 ERROR [worker-12] Served block blk_2065882466 to /10.0.1.12 in 278 ms
+2023-11-14 22:22:59,429 ERROR [worker-2] {"user": "u140", "path": "/api/v1/items/1024", "status": 300}
+2023-11-14 22:23:01,174 ERROR [worker-2] Served block blk_3621896236 to /10.0.0.25 in 782 ms
+2023-11-14 22:23:01,871 INFO [worker-0] PacketResponder 3 for block blk_3273438942 terminating
+2023-11-14 22:23:01,123 WARN [worker-6] PacketResponder 2 for block blk_2292030519 terminating
+2023-11-14 22:23:03,639 ERROR [worker-13] Served block blk_501299974 to /10.0.2.21 in 777 ms
+2023-11-14 22:23:05,651 INFO [worker-3] PacketResponder 2 for block blk_2853674591 terminating
+2023-11-14 22:23:06,617 INFO [worker-4] Receiving block blk_3687045528 src: /10.0.2.2:50010 dest: /10.0.2.2:50010
+2023-11-14 22:23:08,165 INFO [worker-0] Served block blk_3077566368 to /10.0.2.9 in 895 ms
+2023-11-14 22:23:09,737 INFO [worker-14] Served block blk_2263668337 to /10.0.0.11 in 870 ms
+2023-11-14 22:23:11,457 INFO [worker-10] PacketResponder 2 for block blk_2815746369 terminating
+2023-11-14 22:23:12,851 INFO [worker-13] {"user": "u65", "path": "/api/v1/items/270", "status": 500}
+2023-11-14 22:23:13,339 ERROR [worker-12] Served block blk_4205569903 to /10.0.1.29 in 351 ms
+2023-11-14 22:23:13,257 INFO [worker-9] Served block blk_480386302 to /10.0.0.0 in 272 ms
+2023-11-14 22:23:13,729 ERROR [worker-13] {"user": "u117", "path": "/api/v1/items/9479", "status": 300}
+2023-11-14 22:23:14,737 INFO [worker-14] Receiving block blk_3977106614 src: /10.0.3.7:50010 dest: /10.0.3.7:50010
+2023-11-14 22:23:15,702 INFO [worker-5] PacketResponder 2 for block blk_2279015826 terminating
+2023-11-14 22:23:15,424 ERROR [worker-2] Receiving block blk_3226395582 src: /10.0.2.19:50010 dest: /10.0.2.19:50010
+2023-11-14 22:23:16,500 INFO [worker-14] Served block blk_2506278961 to /10.0.0.7 in 790 ms
+2023-11-14 22:23:18,724 ERROR [worker-7] Served block blk_4025324471 to /10.0.1.29 in 876 ms
+2023-11-14 22:23:18,727 INFO [worker-4] {"user": "u93", "path": "/api/v1/items/1281", "status": 300}
+2023-11-14 22:23:20,861 INFO [worker-7] Receiving block blk_218451284 src: /10.0.3.27:50010 dest: /10.0.3.27:50010
+2023-11-14 22:23:21,259 ERROR [worker-1] Served block blk_283878818 to /10.0.1.20 in 861 ms
+2023-11-14 22:23:22,737 INFO [worker-6] {"user": "u168", "path": "/api/v1/items/8206", "status": 400}
+2023-11-14 22:23:22,895 INFO [worker-1] Served block blk_594178317 to /10.0.1.25 in 851 ms
+2023-11-14 22:23:22,605 INFO [worker-10] {"user": "u151", "path": "/api/v1/items/1801", "status": 200}
+2023-11-14 22:23:23,854 ERROR [worker-14] Served block blk_4196460657 to /10.0.1.26 in 263 ms
+2023-11-14 22:23:24,357 INFO [worker-8] Receiving block blk_700975667 src: /10.0.1.2:50010 dest: /10.0.1.2:50010
+2023-11-14 22:23:26,679 ERROR [worker-0] {"user": "u111", "path": "/api/v1/items/9988", "status": 400}
+2023-11-14 22:23:27,835 INFO [worker-2] Served block blk_2582382582 to /10.0.2.26 in 864 ms
+2023-11-14 22:23:29,414 ERROR [worker-7] Receiving block blk_3104172915 src: /10.0.3.11:50010 dest: /10.0.3.11:50010
+2023-11-14 22:23:30,320 INFO [worker-0] Receiving block blk_843165228 src: /10.0.1.29:50010 dest: /10.0.1.29:50010
+2023-11-14 22:23:31,379 ERROR [worker-9] {"user": "u131", "path": "/api/v1/items/773", "status": 500}
+2023-11-14 22:23:31,115 INFO [worker-14] Receiving block blk_692402035 src: /10.0.0.26:50010 dest: /10.0.0.26:50010
+2023-11-14 22:23:31,970 INFO [worker-6] Receiving block blk_729912563 src: /10.0.3.9:50010 dest: /10.0.3.9:50010
+2023-11-14 22:23:31,756 INFO [worker-9] PacketResponder 0 for block blk_420525059 terminating
+2023-11-14 22:23:31,101 INFO [worker-1] Receiving block blk_2734794470 src: /10.0.1.10:50010 dest: /10.0.1.10:50010
+2023-11-14 22:23:33,679 ERROR [worker-0] PacketResponder 2 for block blk_2421497521 terminating
+2023-11-14 22:23:33,881 INFO [worker-9] Receiving block blk_369379981 src: /10.0.3.25:50010 dest: /10.0.3.25:50010
+2023-11-14 22:23:35,374 ERROR [worker-15] {"user": "u15", "path": "/api/v1/items/1806", "status": 500}
+2023-11-14 22:23:35,187 INFO [worker-6] Served block blk_803534407 to /10.0.2.28 in 807 ms
+2023-11-14 22:23:37,294 ERROR [worker-3] PacketResponder 3 for block blk_3822963000 terminating
+2023-11-14 22:23:37,073 WARN [worker-11] Receiving block blk_411223518 src: /10.0.1.28:50010 dest: /10.0.1.28:50010
+2023-11-14 22:23:37,882 INFO [worker-9] Served block blk_2154464680 to /10.0.2.20 in 852 ms
+2023-11-14 22:23:38,006 INFO [worker-3] PacketResponder 1 for block blk_1297858384 terminating
+2023-11-14 22:23:40,378 WARN [worker-7] {"user": "u65", "path": "/api/v1/items/259", "status": 400}
+2023-11-14 22:23:42,327 INFO [worker-7] PacketResponder 2 for block blk_2958745124 terminating
+2023-11-14 22:23:43,024 ERROR [worker-9] Receiving block blk_2743294150 src: /10.0.1.19:50010 dest: /10.0.1.19:50010
+2023-11-14 22:23:44,722 INFO [worker-3] Receiving block blk_3825744428 src: /10.0.1.11:50010 dest: /10.0.1.11:50010
+2023-11-14 22:23:45,352 INFO [worker-10] Receiving block blk_3402351858 src: /10.0.2.18:50010 dest: /10.0.2.18:50010
+2023-11-14 22:23:46,613 WARN [worker-1] Served block blk_979728433 to /10.0.0.12 in 811 ms
+2023-11-14 22:23:46,532 INFO [worker-10] {"user": "u208", "path": "/api/v1/items/14", "status": 400}
+2023-11-14 22:23:46,352 INFO [worker-15] Served block blk_3995450408 to /10.0.3.17 in 301 ms
+2023-11-14 22:23:47,719 ERROR [worker-4] {"user": "u117", "path": "/api/v1/items/9483", "status": 400}
+2023-11-14 22:23:49,572 INFO [worker-11] Receiving block blk_2856338473 src: /10.0.1.15:50010 dest: /10.0.1.15:50010
+2023-11-14 22:23:51,839 ERROR [worker-5] PacketResponder 1 for block blk_1809037582 terminating
+2023-11-14 22:23:52,293 WARN [worker-1] PacketResponder 3 for block blk_3486932829 terminating
+2023-11-14 22:23:54,784 ERROR [worker-4] Receiving block blk_504017713 src: /10.0.1.31:50010 dest: /10.0.1.31:50010
+2023-11-14 22:23:54,938 WARN [worker-10] {"user": "u106", "path": "/api/v1/items/8708", "status": 200}
+2023-11-14 22:23:56,327 INFO [worker-5] Served block blk_3907276770 to /10.0.1.2 in 802 ms
+2023-11-14 22:23:58,733 WARN [worker-7] {"user": "u16", "path": "/api/v1/items/8", "status": 500}
+2023-11-14 22:23:59,032 INFO [worker-12] Receiving block blk_948015890 src: /10.0.2.25:50010 dest: /10.0.2.25:50010
+2023-11-14 22:23:59,292 INFO [worker-2] PacketResponder 3 for block blk_3688585789 terminating
+2023-11-14 22:23:59,142 INFO [worker-6] Receiving block blk_3376963714 src: /10.0.2.19:50010 dest: /10.0.2.19:50010
+2023-11-14 22:24:01,187 INFO [worker-10] Served block blk_2544259869 to /10.0.1.0 in 306 ms
+2023-11-14 22:24:01,137 INFO [worker-6] {"user": "u34", "path": "/api/v1/items/8711", "status": 200}
+2023-11-14 22:24:03,478 WARN [worker-14] {"user": "u200", "path": "/api/v1/items/2", "status": 400}
+2023-11-14 22:24:03,967 INFO [worker-0] Receiving block blk_2282056876 src: /10.0.0.19:50010 dest: /10.0.0.19:50010
+2023-11-14 22:24:05,646 INFO [worker-6] Served block blk_1168830933 to /10.0.3.23 in 343 ms
+2023-11-14 22:24:07,120 INFO [worker-5] {"user": "u32", "path": "/api/v1/items/8195", "status": 300}
+2023-11-14 22:24:09,924 ERROR [worker-12] Served block blk_1524656521 to /10.0.1.31 in 771 ms
+2023-11-14 22:24:09,423 WARN [worker-13] PacketResponder 2 for block blk_2631061625 terminating
+2023-11-14 22:24:11,197 INFO [worker-0] Receiving block blk_2626584945 src: /10.0.0.10:50010 dest: /10.0.0.10:50010
+2023-11-14 22:24:13,132 INFO [worker-15] Served block blk_346642775 to /10.0.0.16 in 330 ms
+2023-11-14 22:24:13,949 ERROR [worker-6] PacketResponder 0 for block blk_501066927 terminating
+2023-11-14 22:24:14,302 INFO [worker-7] {"user": "u125", "path": "/api/v1/items/9484", "status": 400}
+2023-11-14 22:24:16,314 ERROR [worker-1] Receiving block blk_1250479580 src: /10.0.1.7:50010 dest: /10.0.1.7:50010
+2023-11-14 22:24:16,368 WARN [worker-3] Receiving block blk_3133963083 src: /10.0.3.14:50010 dest: /10.0.3.14:50010
+2023-11-14 22:24:18,958 WARN [worker-15] {"user": "u251", "path": "/api/v1/items/8961", "status": 200}
+2023-11-14 22:24:19,567 INFO [worker-10] PacketResponder 1 for block blk_1888755613 terminating
+2023-11-14 22:24:21,376 INFO [worker-13] {"user": "u121", "path": "/api/v1/items/8457", "status": 200}
+2023-11-14 22:24:22,529 ERROR [worker-6] Receiving block blk_3071057006 src: /10.0.3.4:50010 dest: /10.0.3.4:50010
+2023-11-14 22:24:22,711 INFO [worker-9] PacketResponder 1 for block blk_1746635294 terminating
+2023-11-14 22:24:24,464 ERROR [worker-14] {"user": "u219", "path": "/api/v1/items/774", "status": 500}
+2023-11-14 22:24:26,137 INFO [worker-2] PacketResponder 1 for block blk_1268742611 terminating
+2023-11-14 22:24:27,774 ERROR [worker-4] Receiving block blk_3750521402 src: /10.0.0.21:50010 dest: /10.0.0.21:50010
+2023-11-14 22:24:27,670 INFO [worker-3] PacketResponder 2 for block blk_2610445589 terminating
+2023-11-14 22:24:28,568 WARN [worker-2] Served block blk_2321979355 to /10.0.3.23 in 820 ms
+2023-11-14 22:24:28,806 INFO [worker-11] PacketResponder 2 for block blk_3113447978 terminating
+2023-11-14 22:24:30,777 INFO [worker-8] {"user": "u98", "path": "/api/v1/items/8716", "status": 200}
+2023-11-14 22:24:30,750 INFO [worker-10] {"user": "u83", "path": "/api/v1/items/776", "status": 400}
+2023-11-14 22:24:31,803 WARN [worker-8] {"user": "u166", "path": "/api/v1/items/9730", "status": 500}
+2023-11-14 22:24:31,917 INFO [worker-14] Receiving block blk_1141512311 src: /10.0.1.8:50010 dest: /10.0.1.8:50010
+2023-11-14 22:24:32,807 INFO [worker-0] PacketResponder 0 for block blk_575954882 terminating
+2023-11-14 22:24:33,385 INFO [worker-1] {"user": "u19", "path": "/api/v1/items/773", "status": 500}
+2023-11-14 22:24:34,126 INFO [worker-9] PacketResponder 1 for block blk_1289726536 terminating
+2023-11-14 22:24:34,486 INFO [worker-13] PacketResponder 3 for block blk_4078572912 terminating
+2023-11-14 22:24:34,542 INFO [worker-10] PacketResponder 1 for block blk_1989321042 terminating
+2023-11-14 22:24:36,465 INFO [worker-1] Receiving block blk_3225781668 src: /10.0.3.8:50010 dest: /10.0.3.8:50010
+2023-11-14 22:24:38,326 INFO [worker-5] Receiving block blk_2336561403 src: /10.0.2.29:50010 dest: /10.0.2.29:50010
+2023-11-14 22:24:40,163 WARN [worker-0] Receiving block blk_894169461 src: /10.0.2.29:50010 dest: /10.0.2.29:50010
+2023-11-14 22:24:41,006 INFO [worker-1] {"user": "u108", "path": "/api/v1/items/9231", "status": 500}
+2023-11-14 22:24:41,585 INFO [worker-13] Receiving block blk_2458759756 src: /10.0.1.2:50010 dest: /10.0.1.2:50010
+2023-11-14 22:24:42,347 INFO [worker-10] {"user": "u52", "path": "/api/v1/items/9230", "status": 400}
+2023-11-14 22:24:42,009 ERROR [worker-8] Served block blk_610351507 to /10.0.2.14 in 777 ms
+2023-11-14 22:24:44,981 INFO [worker-14] Served block blk_346787842 to /10.0.3.19 in 348 ms
+2023-11-14 22:24:44,978 WARN [worker-8] {"user": "u108", "path": "/api/v1/items/9228", "status": 400}
+2023-11-14 22:24:46,839 ERROR [worker-9] PacketResponder 3 for block blk_3788894683 terminating
+2023-11-14 22:24:47,127 INFO [worker-11] Served block blk_1701258969 to /10.0.2.23 in 825 ms
+2023-11-14 22:24:48,523 WARN [worker-2] Receiving block blk_3934519352 src: /10.0.1.18:50010 dest: /10.0.1.18:50010
+2023-11-14 22:24:48,561 INFO [worker-11] Receiving block blk_2999647867 src: /10.0.1.17:50010 dest: /10.0.1.17:50010
+2023-11-14 22:24:48,138 WARN [worker-12] {"user": "u190", "path": "/api/v1/items/9730", "status": 500}
+2023-11-14 22:24:50,817 INFO [worker-2] Served block blk_405638913 to /10.0.1.19 in 364 ms
+2023-11-14 22:24:52,827 INFO [worker-8] PacketResponder 2 for block blk_2833078403 terminating
+2023-11-14 22:24:53,073 WARN [worker-2] PacketResponder 1 for block blk_1469119818 terminating
+2023-11-14 22:24:55,591 INFO [worker-1] Served block blk_140861123 to /10.0.1.8 in 810 ms
+2023-11-14 22:24:55,165 INFO [worker-5] Receiving block blk_1103534818 src: /10.0.3.5:50010 dest: /10.0.3.5:50010
+2023-11-14 22:24:56,258 WARN [worker-14] PacketResponder 2 for block blk_2786901139 terminating
+2023-11-14 22:24:56,038 WARN [worker-5] Served block blk_480428515 to /10.0.2.14 in 278 ms
+2023-11-14 22:24:58,098 WARN [worker-10] {"user": "u67", "path": "/api/v1/items/782", "status": 500}
+2023-11-14 22:25:00,078 WARN [worker-8] Receiving block blk_2504638218 src: /10.0.3.23:50010 dest: /10.0.3.23:50010
+2023-11-14 22:25:00,384 ERROR [worker-5] PacketResponder 3 for block blk_4157810077 terminating
+2023-11-14 22:25:00,744 ERROR [worker-7] {"user": "u231", "path": "/api/v1/items/9989", "status": 300}
+2023-11-14 22:25:01,688 WARN [worker-9] Receiving block blk_4131393277 src: /10.0.3.22:50010 dest: /10.0.3.22:50010
+2023-11-14 22:25:03,574 ERROR [worker-3] Served block blk_1155959737 to /10.0.3.0 in 820 ms
+2023-11-14 22:25:04,665 INFO [worker-2] PacketResponder 3 for block blk_4112094098 terminating
+2023-11-14 22:25:06,469 ERROR [worker-5] {"user": "u171", "path": "/api/v1/items/8969", "status": 500}
+2023-11-14 22:25:07,357 INFO [worker-4] PacketResponder 2 for block blk_3079839022 terminating
+2023-11-14 22:25:07,452 INFO [worker-13] PacketResponder 3 for block blk_3553844694 terminating
+2023-11-14 22:25:07,600 INFO [worker-1] Served block blk_1625788664 to /10.0.0.4 in 828 ms
+2023-11-14 22:25:07,056 INFO [worker-10] {"user": "u57", "path": "/api/v1/items/8449", "status": 300}
+2023-11-14 22:25:08,341 INFO [worker-6] PacketResponder 2 for block blk_2153041710 terminating
+2023-11-14 22:25:08,485 INFO [worker-9] Receiving block blk_3767060796 src: /10.0.1.19:50010 dest: /10.0.1.19:50010
+2023-11-14 22:25:10,790 INFO [worker-13] Served block blk_4289693413 to /10.0.0.7 in 380 ms
+2023-11-14 22:25:12,359 ERROR [worker-8] PacketResponder 0 for block blk_366740586 terminating
+2023-11-14 22:25:12,020 INFO [worker-6] {"user": "u70", "path": "/api/v1/items/1544", "status": 400}
+2023-11-14 22:25:13,172 INFO [worker-3] Served block blk_1282252027 to /10.0.2.1 in 876 ms
+2023-11-14 22:25:15,513 WARN [worker-6] {"user": "u152", "path": "/api/v1/items/8", "status": 400}
+2023-11-14 22:25:16,922 INFO [worker-7] Receiving block blk_1233392339 src: /10.0.3.23:50010 dest: /10.0.3.23:50010
+2023-11-14 22:25:18,148 WARN [worker-10] {"user": "u206", "path": "/api/v1/items/1548", "status": 500}
+2023-11-14 22:25:18,966 INFO [worker-15] PacketResponder 3 for block blk_3763435824 terminating
+2023-11-14 22:25:18,936 INFO [worker-6] PacketResponder 2 for block blk_2308537518 terminating
+2023-11-14 22:25:20,921 INFO [worker-9] {"user": "u92", "path": "/api/v1/items/1025", "status": 400}
+2023-11-14 22:25:22,332 INFO [worker-15] Served block blk_3219824995 to /10.0.3.8 in 853 ms
+2023-11-14 22:25:22,050 INFO [worker-4] Served block blk_3186236825 to /10.0.3.10 in 848 ms
+2023-11-14 22:25:23,228 WARN [worker-8] PacketResponder 0 for block blk_10072130 terminating
+2023-11-14 22:25:25,993 WARN [worker-13] Served block blk_3517697554 to /10.0.1.7 in 350 ms
+2023-11-14 22:25:26,858 WARN [worker-9] Receiving block blk_3833628338 src: /10.0.3.7:50010 dest: /10.0.3.7:50010
+2023-11-14 22:25:26,388 WARN [worker-2] {"user": "u250", "path": "/api/v1/items/8704", "status": 200}
+2023-11-14 22:25:26,274 ERROR [worker-14] Served block blk_4175585355 to /10.0.3.15 in 787 ms
+2023-11-14 22:25:27,460 INFO [worker-6] PacketResponder 1 for block blk_1553870028 terminating
+2023-11-14 22:25:29,008 WARN [worker-1] Receiving block blk_3171937721 src: /10.0.1.8:50010 dest: /10.0.1.8:50010
+2023-11-14 22:25:31,626 INFO [worker-14] Served block blk_3463283886 to /10.0.0.30 in 876 ms
+2023-11-14 22:25:31,474 ERROR [worker-11] PacketResponder 2 for block blk_2580828679 terminating
+2023-11-14 22:25:32,036 INFO [worker-7] PacketResponder 3 for block blk_3969019252 terminating
+2023-11-14 22:25:34,498 WARN [worker-2] Receiving block blk_3104244409 src: /10.0.0.12:50010 dest: /10.0.0.12:50010
+2023-11-14 22:25:34,130 INFO [worker-10] PacketResponder 3 for block blk_3244147770 terminating
+2023-11-14 22:25:35,868 WARN [worker-8] PacketResponder 1 for block blk_1440047589 terminating
+2023-11-14 22:25:37,493 WARN [worker-10] {"user": "u178", "path": "/api/v1/items/8717", "status": 500}
+2023-11-14 22:25:39,155 INFO [worker-7] Receiving block blk_1145543004 src: /10.0.2.29:50010 dest: /10.0.2.29:50010
+2023-11-14 22:25:40,206 INFO [worker-15] {"user": "u163", "path": "/api/v1/items/8960", "status": 300}
+2023-11-14 22:25:40,689 ERROR [worker-2] {"user": "u38", "path": "/api/v1/items/9733", "status": 500}
+2023-11-14 22:25:41,895 INFO [worker-4] PacketResponder 0 for block blk_764632935 terminating
+2023-11-14 22:25:42,746 INFO [worker-12] Receiving block blk_814203577 src: /10.0.0.2:50010 dest: /10.0.0.2:50010
+2023-11-14 22:25:43,570 INFO [worker-8] Receiving block blk_1594403452 src: /10.0.2.20:50010 dest: /10.0.2.20:50010
+2023-11-14 22:25:44,679 ERROR [worker-14] {"user": "u157", "path": "/api/v1/items/1282", "status": 400}
+2023-11-14 22:25:45,102 INFO [worker-12] PacketResponder 3 for block blk_4266853908 terminating
+2023-11-14 22:25:46,812 INFO [worker-12] PacketResponder 2 for block blk_2266860079 terminating
+2023-11-14 22:25:46,603 WARN [worker-4] Receiving block blk_2667658849 src: /10.0.3.19:50010 dest: /10.0.3.19:50010
+2023-11-14 22:25:46,372 INFO [worker-4] {"user": "u41", "path": "/api/v1/items/8458", "status": 400}
+2023-11-14 22:25:47,146 INFO [worker-1] Receiving block blk_2601394074 src: /10.0.1.9:50010 dest: /10.0.1.9:50010
+2023-11-14 22:25:48,176 INFO [worker-2] PacketResponder 3 for block blk_4162210355 terminating
+2023-11-14 22:25:50,905 INFO [worker-7] Receiving block blk_3330405811 src: /10.0.3.24:50010 dest: /10.0.3.24:50010
+2023-11-14 22:25:50,951 INFO [worker-8] {"user": "u210", "path": "/api/v1/items/526", "status": 300}
+2023-11-14 22:25:52,055 INFO [worker-7] Receiving block blk_2974468599 src: /10.0.3.27:50010 dest: /10.0.3.27:50010
+2023-11-14 22:25:54,464 ERROR [worker-10] {"user": "u250", "path": "/api/v1/items/8712", "status": 200}
+2023-11-14 22:25:55,054 ERROR [worker-3] Receiving block blk_2504733355 src: /10.0.1.30:50010 dest: /10.0.1.30:50010
+2023-11-14 22:25:56,845 INFO [worker-8] Served block blk_3744306207 to /10.0.3.18 in 364 ms
+2023-11-14 22:25:56,714 ERROR [worker-13] Receiving block blk_3389797226 src: /10.0.2.8:50010 dest: /10.0.2.8:50010
+2023-11-14 22:25:56,159 ERROR [worker-9] {"user": "u203", "path": "/api/v1/items/769", "status": 400}
+2023-11-14 22:25:57,649 ERROR [worker-12] Receiving block blk_139218132 src: /10.0.0.28:50010 dest: /10.0.0.28:50010
+2023-11-14 22:25:58,872 INFO [worker-12] Receiving block blk_3842186305 src: /10.0.1.21:50010 dest: /10.0.1.21:50010
+2023-11-14 22:25:58,738 WARN [worker-11] {"user": "u170", "path": "/api/v1/items/8712", "status": 200}
+2023-11-14 22:25:59,237 INFO [worker-10] Receiving block blk_1971892760 src: /10.0.1.11:50010 dest: /10.0.1.11:50010
+2023-11-14 22:26:00,383 WARN [worker-14] PacketResponder 0 for block blk_353717932 terminating
+2023-11-14 22:26:02,205 INFO [worker-3] Served block blk_1822812739 to /10.0.2.23 in 303 ms
+2023-11-14 22:26:04,697 INFO [worker-6] Served block blk_3949127916 to /10.0.3.19 in 791 ms
+2023-11-14 22:26:06,870 INFO [worker-13] {"user": "u149", "path": "/api/v1/items/1290", "status": 400}
+2023-11-14 22:26:08,813 WARN [worker-4] Receiving block blk_775947548 src: /10.0.0.25:50010 dest: /10.0.0.25:50010
+2023-11-14 22:26:10,692 INFO [worker-4] Served block blk_2162979826 to /10.0.2.25 in 867 ms
+2023-11-14 22:26:12,937 INFO [worker-9] {"user": "u142", "path": "/api/v1/items/1536", "status": 500}
+2023-11-14 22:26:12,724 ERROR [worker-3] Receiving block blk_1900402261 src: /10.0.1.23:50010 dest: /10.0.1.23:50010
+2023-11-14 22:26:13,838 WARN [worker-1] Receiving block blk_3133446586 src: /10.0.2.17:50010 dest: /10.0.2.17:50010
+2023-11-14 22:26:14,811 INFO [worker-5] PacketResponder 0 for block blk_428985403 terminating
+2023-11-14 22:26:16,489 ERROR [worker-14] PacketResponder 2 for block blk_2589736374 terminating
+2023-11-14 22:26:18,770 INFO [worker-6] Served block blk_413587741 to /10.0.1.31 in 310 ms
+2023-11-14 22:26:19,336 INFO [worker-5] {"user": "u147", "path": "/api/v1/items/780", "status": 500}
+2023-11-14 22:26:21,780 INFO [worker-2] Receiving block blk_1041041659 src: /10.0.2.27:50010 dest: /10.0.2.27:50010
+2023-11-14 22:26:23,729 ERROR [worker-5] PacketResponder 2 for block blk_2665409644 terminating
+2023-11-14 22:26:24,368 WARN [worker-9] Served block blk_2103569145 to /10.0.1.23 in 783 ms
+2023-11-14 22:26:26,706 INFO [worker-7] PacketResponder 2 for block blk_2342057647 terminating
+2023-11-14 22:26:27,417 INFO [worker-2] {"user": "u46", "path": "/api/v1/items/9728", "status": 300}
+2023-11-14 22:26:29,659 ERROR [worker-2] PacketResponder 2 for block blk_2236923605 terminating
+2023-11-14 22:26:29,854 ERROR [worker-7] Served block blk_3697713116 to /10.0.1.10 in 820 ms
+2023-11-14 22:26:30,677 INFO [worker-11] PacketResponder 0 for block blk_584529545 terminating
+2023-11-14 22:26:30,503 WARN [worker-0] PacketResponder 0 for block blk_278304227 terminating
+2023-11-14 22:26:32,121 INFO [worker-5] Served block blk_1654724484 to /10.0.0.17 in 264 ms
+2023-11-14 22:26:33,921 INFO [worker-8] PacketResponder 3 for block blk_3315498666 terminating
+2023-11-14 22:26:34,425 INFO [worker-12] {"user": "u40", "path": "/api/v1/items/8198", "status": 200}
+2023-11-14 22:26:35,519 ERROR [worker-3] PacketResponder 0 for block blk_152317619 terminating
+2023-11-14 22:26:35,342 INFO [worker-9] PacketResponder 3 for block blk_3910458113 terminating
+2023-11-14 22:26:35,152 INFO [worker-5] {"user": "u131", "path": "/api/v1/items/769", "status": 200}
+2023-11-14 22:26:37,127 INFO [worker-3] PacketResponder 0 for block blk_253130329 terminating
+2023-11-14 22:26:37,074 ERROR [worker-6] Served block blk_4112741616 to /10.0.2.13 in 283 ms
+2023-11-14 22:26:37,038 WARN [worker-9] PacketResponder 1 for block blk_2006441318 terminating
+2023-11-14 22:26:39,408 WARN [worker-5] PacketResponder 1 for block blk_1876367143 terminating
+2023-11-14 22:26:40,525 INFO [worker-0] Served block blk_4205757614 to /10.0.3.9 in 374 ms
+2023-11-14 22:26:40,931 INFO [worker-7] Receiving block blk_3007878969 src: /10.0.1.18:50010 dest: /10.0.1.18:50010
+2023-11-14 22:26:41,409 ERROR [worker-12] PacketResponder 0 for block blk_849239114 terminating
+2023-11-14 22:26:43,182 INFO [worker-7] {"user": "u194", "path": "/api/v1/items/527", "status": 200}
+2023-11-14 22:26:44,241 INFO [worker-14] Served block blk_2699331648 to /10.0.3.20 in 804 ms
+2023-11-14 22:26:46,895 INFO [worker-1] PacketResponder 0 for block blk_39335449 terminating
+2023-11-14 22:26:47,432 INFO [worker-0] Served block blk_1718344541 to /10.0.1.24 in 862 ms
+2023-11-14 22:26:48,626 INFO [worker-6] PacketResponder 0 for block blk_873777942 terminating
+2023-11-14 22:26:49,034 ERROR [worker-0] PacketResponder 1 for block blk_1540840051 terminating
+2023-11-14 22:26:49,266 INFO [worker-8] Receiving block blk_4266181049 src: /10.0.3.13:50010 dest: /10.0.3.13:50010
+2023-11-14 22:26:49,180 INFO [worker-0] PacketResponder 3 for block blk_4095546706 terminating
+2023-11-14 22:26:49,828 WARN [worker-2] {"user": "u95", "path": "/api/v1/items/1794", "status": 200}
+2023-11-14 22:26:50,187 INFO [worker-12] PacketResponder 1 for block blk_1448870994 terminating
+2023-11-14 22:26:51,964 ERROR [worker-0] PacketResponder 1 for block blk_1498861827 terminating
+2023-11-14 22:26:51,613 WARN [worker-7] {"user": "u112", "path": "/api/v1/items/8198", "status": 200}
+2023-11-14 22:26:51,198 WARN [worker-3] {"user": "u6", "path": "/api/v1/items/1550", "status": 400}
+2023-11-14 22:26:53,928 WARN [worker-11] PacketResponder 1 for block blk_1691482455 terminating
+2023-11-14 22:26:55,577 INFO [worker-5] {"user": "u89", "path": "/api/v1/items/265", "status": 400}
+2023-11-14 22:26:55,636 INFO [worker-14] {"user": "u199", "path": "/api/v1/items/1795", "status": 400}
+2023-11-14 22:26:57,558 WARN [worker-14] {"user": "u66", "path": "/api/v1/items/515", "status": 200}
+2023-11-14 22:26:59,308 WARN [worker-5] Served block blk_3811237581 to /10.0.3.14 in 342 ms
+2023-11-14 22:26:59,178 WARN [worker-10] PacketResponder 3 for block blk_3659113329 terminating
+2023-11-14 22:26:59,977 INFO [worker-14] {"user": "u141", "path": "/api/v1/items/1280", "status": 200}
+2023-11-14 22:27:01,319 ERROR [worker-2] {"user": "u82", "path": "/api/v1/items/512", "status": 400}
+2023-11-14 22:27:03,621 INFO [worker-1] Served block blk_2074575038 to /10.0.1.18 in 316 ms
+2023-11-14 22:27:04,431 INFO [worker-15] {"user": "u96", "path": "/api/v1/items/8200", "status": 400}
+2023-11-14 22:27:04,815 INFO [worker-6] PacketResponder 0 for block blk_232272841 terminating
+2023-11-14 22:27:05,188 WARN [worker-4] Served block blk_2292751340 to /10.0.3.1 in 324 ms
+2023-11-14 22:27:06,394 ERROR [worker-12] Receiving block blk_524842448 src: /10.0.0.12:50010 dest: /10.0.0.12:50010
+2023-11-14 22:27:08,978 WARN [worker-12] {"user": "u9", "path": "/api/v1/items/261", "status": 200}
+2023-11-14 22:27:10,116 INFO [worker-11] Receiving block blk_797709745 src: /10.0.2.27:50010 dest: /10.0.2.27:50010
+2023-11-14 22:27:10,713 WARN [worker-6] Served block blk_291655322 to /10.0.0.10 in 786 ms
+2023-11-14 22:27:11,432 INFO [worker-4] PacketResponder 1 for block blk_1670920119 terminating
+2023-11-14 22:27:11,527 INFO [worker-11] Receiving block blk_1716286451 src: /10.0.0.30:50010 dest: /10.0.0.30:50010
+2023-11-14 22:27:12,063 WARN [worker-12] Served block blk_228975268 to /10.0.0.7 in 303 ms
+2023-11-14 22:27:14,031 INFO [worker-12] PacketResponder 1 for block blk_2039678818 terminating
+2023-11-14 22:27:16,097 INFO [worker-5] {"user": "u52", "path": "/api/v1/items/9217", "status": 200}
+2023-11-14 22:27:17,020 INFO [worker-9] Receiving block blk_3700044401 src: /10.0.2.17:50010 dest: /10.0.2.17:50010
+2023-11-14 22:27:17,640 INFO [worker-1] PacketResponder 2 for block blk_2702956762 terminating
+2023-11-14 22:27:19,786 INFO [worker-2] Served block blk_1760000591 to /10.0.3.19 in 827 ms
+2023-11-14 22:27:20,260 INFO [worker-14] {"user": "u174", "path": "/api/v1/items/9732", "status": 400}
+2023-11-14 22:27:20,031 INFO [worker-15] Receiving block blk_150997101 src: /10.0.0.27:50010 dest: /10.0.0.27:50010
+2023-11-14 22:27:22,119 ERROR [worker-6] PacketResponder 1 for block blk_2090492319 terminating
+2023-11-14 22:27:23,258 WARN [worker-4] Receiving block blk_4031535517 src: /10.0.2.5:50010 dest: /10.0.2.5:50010
+2023-11-14 22:27:24,735 INFO [worker-9] Receiving block blk_67905496 src: /10.0.0.16:50010 dest: /10.0.0.16:50010
+2023-11-14 22:27:25,182 INFO [worker-6] Receiving block blk_1891786234 src: /10.0.3.13:50010 dest: /10.0.3.13:50010
+2023-11-14 22:27:26,752 INFO [worker-14] Receiving block blk_1736672800 src: /10.0.3.24:50010 dest: /10.0.3.24:50010
+2023-11-14 22:27:28,054 ERROR [worker-4] Served block blk_1461807008 to /10.0.0.20 in 267 ms
+2023-11-14 22:27:28,142 INFO [worker-8] {"user": "u208", "path": "/api/v1/items/11", "status": 300}
+2023-11-14 22:27:29,456 INFO [worker-1] Receiving block blk_3792380649 src: /10.0.1.3:50010 dest: /10.0.1.3:50010
+2023-11-14 22:27:30,611 INFO [worker-3] {"user": "u2", "path": "/api/v1/items/522", "status": 400}
+2023-11-14 22:27:30,276 INFO [worker-5] Served block blk_820538736 to /10.0.1.24 in 835 ms
+2023-11-14 22:27:30,199 ERROR [worker-9] Receiving block blk_809690372 src: /10.0.1.7:50010 dest: /10.0.1.7:50010
+2023-11-14 22:27:32,964 ERROR [worker-15] Served block blk_572715984 to /10.0.2.7 in 279 ms
+2023-11-14 22:27:32,073 WARN [worker-10] Receiving block blk_2634510258 src: /10.0.3.20:50010 dest: /10.0.3.20:50010
+2023-11-14 22:27:33,599 ERROR [worker-13] {"user": "u65", "path": "/api/v1/items/267", "status": 400}
+2023-11-14 22:27:35,904 ERROR [worker-10] PacketResponder 3 for block blk_3352354084 terminating
+2023-11-14 22:27:36,619 ERROR [worker-13] PacketResponder 0 for block blk_433963366 terminating
+2023-11-14 22:27:38,429 ERROR [worker-7] PacketResponder 2 for block blk_3034219182 terminating
+2023-11-14 22:27:38,708 WARN [worker-11] Receiving block blk_1510751714 src: /10.0.2.25:50010 dest: /10.0.2.25:50010
+2023-11-14 22:27:38,080 INFO [worker-0] Served block blk_1949143888 to /10.0.2.12 in 364 ms
+2023-11-14 22:27:39,916 INFO [worker-5] Served block blk_1982397760 to /10.0.1.20 in 327 ms
+2023-11-14 22:27:39,447 INFO [worker-5] Receiving block blk_2332690220 src: /10.0.0.26:50010 dest: /10.0.0.26:50010
+2023-11-14 22:27:40,735 INFO [worker-8] PacketResponder 3 for block blk_3633414694 terminating
+2023-11-14 22:27:41,810 INFO [worker-1] Served block blk_1265393900 to /10.0.2.4 in 867 ms
+2023-11-14 22:27:43,447 INFO [worker-9] PacketResponder 1 for block blk_2006828138 terminating
+2023-11-14 22:27:44,506 INFO [worker-6] {"user": "u36", "path": "/api/v1/items/9220", "status": 300}
+2023-11-14 22:27:44,944 ERROR [worker-14] Served block blk_367080675 to /10.0.3.20 in 777 ms
+2023-11-14 22:27:46,863 WARN [worker-6] Receiving block blk_344628328 src: /10.0.1.28:50010 dest: /10.0.1.28:50010
+2023-11-14 22:27:48,365 INFO [worker-11] Receiving block blk_1845686700 src: /10.0.3.22:50010 dest: /10.0.3.22:50010
+2023-11-14 22:27:50,307 INFO [worker-10] Served block blk_2909793991 to /10.0.2.25 in 895 ms
+2023-11-14 22:27:52,982 INFO [worker-11] Receiving block blk_767882764 src: /10.0.3.10:50010 dest: /10.0.3.10:50010
+2023-11-14 22:27:52,848 WARN [worker-2] PacketResponder 3 for block blk_3311110946 terminating
+2023-11-14 22:27:52,611 INFO [worker-12] PacketResponder 2 for block blk_2396109360 terminating
+2023-11-14 22:27:52,044 ERROR [worker-4] Receiving block blk_105040121 src: /10.0.1.8:50010 dest: /10.0.1.8:50010
+2023-11-14 22:27:52,294 ERROR [worker-15] PacketResponder 1 for block blk_1775422385 terminating
+2023-11-14 22:27:52,404 ERROR [worker-7] {"user": "u206", "path": "/api/v1/items/1551", "status": 500}
+2023-11-14 22:27:52,680 INFO [worker-1] PacketResponder 2 for block blk_2744460567 terminating
+2023-11-14 22:27:54,397 INFO [worker-3] {"user": "u34", "path": "/api/v1/items/8711", "status": 400}
+2023-11-14 22:27:55,076 INFO [worker-1] Receiving block blk_2428977633 src: /10.0.1.5:50010 dest: /10.0.1.5:50010
+2023-11-14 22:27:55,350 INFO [worker-11] Receiving block blk_2064173723 src: /10.0.0.10:50010 dest: /10.0.0.10:50010
+2023-11-14 22:27:56,631 INFO [worker-5] PacketResponder 2 for block blk_3117720741 terminating
+2023-11-14 22:27:56,087 INFO [worker-8] PacketResponder 3 for block blk_3906694672 terminating
+2023-11-14 22:27:57,800 INFO [worker-1] PacketResponder 2 for block blk_2921206423 terminating
+2023-11-14 22:27:57,225 INFO [worker-9] {"user": "u26", "path": "/api/v1/items/518", "status": 300}
+2023-11-14 22:27:59,685 INFO [worker-4] Served block blk_3337458187 to /10.0.3.20 in 876 ms
+2023-11-14 22:28:00,099 ERROR [worker-12] {"user": "u51", "path": "/api/v1/items/8970", "status": 200}
+2023-11-14 22:28:00,450 INFO [worker-9] Served block blk_2162258490 to /10.0.0.18 in 779 ms
+2023-11-14 22:28:01,131 INFO [worker-2] Served block blk_904730378 to /10.0.0.17 in 872 ms
+2023-11-14 22:28:02,355 INFO [worker-8] Served block blk_3710002079 to /10.0.0.19 in 273 ms
+2023-11-14 22:28:03,874 ERROR [worker-3] {"user": "u118", "path": "/api/v1/items/9737", "status": 300}
+2023-11-14 22:28:04,186 INFO [worker-14] PacketResponder 1 for block blk_2089824743 terminating
+2023-11-14 22:28:05,489 ERROR [worker-5] Receiving block blk_1989129733 src: /10.0.3.28:50010 dest: /10.0.3.28:50010
+2023-11-14 22:28:05,031 INFO [worker-9] Receiving block blk_1309555894 src: /10.0.0.25:50010 dest: /10.0.0.25:50010
+2023-11-14 22:28:07,526 INFO [worker-1] Served block blk_1550547000 to /10.0.2.25 in 859 ms
+2023-11-14 22:28:08,962 INFO [worker-4] PacketResponder 0 for block blk_547285462 terminating
+2023-11-14 22:28:10,027 INFO [worker-12] Served block blk_1981931655 to /10.0.1.6 in 271 ms
+2023-11-14 22:28:10,824 ERROR [worker-15] Served block blk_573379709 to /10.0.1.25 in 360 ms
+2023-11-14 22:28:11,163 WARN [worker-8] PacketResponder 3 for block blk_3721649829 terminating
+2023-11-14 22:28:11,130 INFO [worker-5] PacketResponder 0 for block blk_1053984984 terminating
+2023-11-14 22:28:11,507 INFO [worker-12] PacketResponder 2 for block blk_2249921902 terminating
+2023-11-14 22:28:12,021 INFO [worker-10] {"user": "u44", "path": "/api/v1/items/9224", "status": 300}
+2023-11-14 22:28:13,089 ERROR [worker-12] {"user": "u159", "path": "/api/v1/items/1795", "status": 500}
+2023-11-14 22:28:15,361 INFO [worker-1] Served block blk_3970334386 to /10.0.1.21 in 307 ms
+2023-11-14 22:28:16,338 WARN [worker-6] {"user": "u18", "path": "/api/v1/items/521", "status": 500}
+2023-11-14 22:28:17,648 WARN [worker-7] {"user": "u160", "path": "/api/v1/items/8204", "status": 300}
+2023-11-14 22:28:19,094 ERROR [worker-3] Receiving block blk_734278244 src: /10.0.2.4:50010 dest: /10.0.2.4:50010
+2023-11-14 22:28:19,411 INFO [worker-15] PacketResponder 3 for block blk_4091205171 terminating
+2023-11-14 22:28:19,720 INFO [worker-1] Served block blk_942305078 to /10.0.0.29 in 339 ms
+2023-11-14 22:28:20,696 INFO [worker-0] Served block blk_2292800053 to /10.0.3.17 in 330 ms
+2023-11-14 22:28:21,151 INFO [worker-4] Receiving block blk_3310102599 src: /10.0.1.5:50010 dest: /10.0.1.5:50010
+2023-11-14 22:28:21,284 ERROR [worker-1] Served block blk_745461775 to /10.0.2.2 in 886 ms
+2023-11-14 22:28:21,881 INFO [worker-5] {"user": "u16", "path": "/api/v1/items/10", "status": 300}
+2023-11-14 22:28:23,334 ERROR [worker-13] Receiving block blk_605003806 src: /10.0.0.23:50010 dest: /10.0.0.23:50010
+2023-11-14 22:28:25,102 INFO [worker-14] Receiving block blk_264968348 src: /10.0.1.23:50010 dest: /10.0.1.23:50010
+2023-11-14 22:28:25,188 WARN [worker-11] {"user": "u122", "path": "/api/v1/items/8710", "status": 500}
+2023-11-14 22:28:27,676 INFO [worker-1] Served block blk_1604367685 to /10.0.1.15 in 261 ms
+2023-11-14 22:28:28,807 INFO [worker-9] Receiving block blk_2424659051 src: /10.0.3.10:50010 dest: /10.0.3.10:50010
+2023-11-14 22:28:29,521 INFO [worker-9] Served block blk_3688937914 to /10.0.3.14 in 773 ms
+2023-11-14 22:28:31,814 ERROR [worker-0] {"user": "u125", "path": "/api/v1/items/9478", "status": 400}
+2023-11-14 22:28:33,702 INFO [worker-15] Served block blk_3655338399 to /10.0.3.8 in 768 ms
+2023-11-14 22:28:34,576 INFO [worker-2] Receiving block blk_1036232110 src: /10.0.3.23:50010 dest: /10.0.3.23:50010
+2023-11-14 22:28:34,767 INFO [worker-2] Receiving block blk_4237016340 src: /10.0.1.21:50010 dest: /10.0.1.21:50010
+2023-11-14 22:28:35,349 ERROR [worker-5] Receiving block blk_2005732951 src: /10.0.0.23:50010 dest: /10.0.0.23:50010
+2023-11-14 22:28:36,349 ERROR [worker-12] Receiving block blk_625423663 src: /10.0.3.3:50010 dest: /10.0.3.3:50010
+2023-11-14 22:28:37,906 INFO [worker-0] Served block blk_98570975 to /10.0.0.9 in 768 ms
+2023-11-14 22:28:39,547 INFO [worker-15] Served block blk_937909824 to /10.0.3.1 in 826 ms
+2023-11-14 22:28:41,589 ERROR [worker-2] Served block blk_3697452751 to /10.0.1.27 in 789 ms
+2023-11-14 22:28:42,950 INFO [worker-10] PacketResponder 2 for block blk_3084176782 terminating
+2023-11-14 22:28:44,325 INFO [worker-4] PacketResponder 2 for block blk_3038252212 terminating
+2023-11-14 22:28:44,191 INFO [worker-13] PacketResponder 0 for block blk_790513736 terminating
+2023-11-14 22:28:45,532 INFO [worker-7] Served block blk_3496527605 to /10.0.1.16 in 838 ms
+2023-11-14 22:28:47,302 INFO [worker-7] PacketResponder 1 for block blk_1700507504 terminating
+2023-11-14 22:28:47,786 INFO [worker-14] Served block blk_4016713823 to /10.0.1.19 in 849 ms
+2023-11-14 22:28:47,928 WARN [worker-11] Receiving block blk_1996599268 src: /10.0.3.29:50010 dest: /10.0.3.29:50010
+2023-11-14 22:28:48,087 INFO [worker-9] Served block blk_175032898 to /10.0.2.10 in 886 ms
+2023-11-14 22:28:48,475 INFO [worker-9] PacketResponder 3 for block blk_4241501105 terminating
+2023-11-14 22:28:48,610 INFO [worker-14] Served block blk_4247190299 to /10.0.1.31 in 311 ms
+2023-11-14 22:28:50,992 INFO [worker-1] Served block blk_2950820541 to /10.0.2.24 in 783 ms
+2023-11-14 22:28:50,180 INFO [worker-5] {"user": "u49", "path": "/api/v1/items/8463", "status": 400}
+2023-11-14 22:28:50,482 INFO [worker-3] {"user": "u175", "path": "/api/v1/items/9996", "status": 300}
+2023-11-14 22:28:50,444 ERROR [worker-2] PacketResponder 1 for block blk_1486734721 terminating
+2023-11-14 22:28:52,570 INFO [worker-10] Served block blk_2049657749 to /10.0.3.27 in 346 ms
+2023-11-14 22:28:54,389 ERROR [worker-7] Served block blk_1462249505 to /10.0.0.27 in 321 ms
+2023-11-14 22:28:56,765 INFO [worker-8] Receiving block blk_738621067 src: /10.0.2.18:50010 dest: /10.0.2.18:50010
+2023-11-14 22:28:56,393 WARN [worker-3] {"user": "u192", "path": "/api/v1/items/14", "status": 200}
+2023-11-14 22:28:56,819 ERROR [worker-6] Receiving block blk_1967331452 src: /10.0.1.18:50010 dest: /10.0.1.18:50010
+2023-11-14 22:28:57,904 ERROR [worker-8] {"user": "u205", "path": "/api/v1/items/1289", "status": 400}
+2023-11-14 22:28:58,050 INFO [worker-4] {"user": "u115", "path": "/api/v1/items/8964", "status": 500}
+2023-11-14 22:29:00,194 ERROR [worker-3] PacketResponder 1 for block blk_2085837765 terminating
+2023-11-14 22:29:02,158 WARN [worker-10] {"user": "u81", "path": "/api/v1/items/265", "status": 300}
+2023-11-14 22:29:03,991 INFO [worker-7] PacketResponder 2 for block blk_2711196170 terminating
+2023-11-14 22:29:05,176 INFO [worker-10] {"user": "u249", "path": "/api/v1/items/8455", "status": 500}
+2023-11-14 22:29:05,185 INFO [worker-12] Served block blk_2238262783 to /10.0.2.12 in 841 ms
+2023-11-14 22:29:06,492 INFO [worker-11] {"user": "u130", "path": "/api/v1/items/524", "status": 500}
+2023-11-14 22:29:08,686 INFO [worker-4] Served block blk_2489776861 to /10.0.3.6 in 823 ms
+2023-11-14 22:29:08,512 INFO [worker-5] Receiving block blk_3901032725 src: /10.0.0.28:50010 dest: /10.0.0.28:50010
+2023-11-14 22:29:08,840 INFO [worker-2] Receiving block blk_3599018153 src: /10.0.3.6:50010 dest: /10.0.3.6:50010
+2023-11-14 22:29:08,671 INFO [worker-6] PacketResponder 0 for block blk_433797837 terminating
+2023-11-14 22:29:09,829 ERROR [worker-9] Served block blk_1127148880 to /10.0.3.27 in 375 ms
+2023-11-14 22:29:09,474 ERROR [worker-14] PacketResponder 1 for block blk_2019457612 terminating
+2023-11-14 22:29:09,377 INFO [worker-1] {"user": "u91", "path": "/api/v1/items/773", "status": 500}
+2023-11-14 22:29:11,012 INFO [worker-4] Receiving block blk_3863559640 src: /10.0.0.20:50010 dest: /10.0.0.20:50010
+2023-11-14 22:29:13,300 INFO [worker-12] Served block blk_1953247987 to /10.0.3.28 in 865 ms
+2023-11-14 22:29:13,547 INFO [worker-9] {"user": "u176", "path": "/api/v1/items/8206", "status": 500}
+2023-11-14 22:29:14,501 INFO [worker-14] {"user": "u21", "path": "/api/v1/items/1283", "status": 500}
+2023-11-14 22:29:14,485 INFO [worker-9] PacketResponder 0 for block blk_593077448 terminating
+2023-11-14 22:29:15,710 INFO [worker-14] Served block blk_1139317065 to /10.0.2.24 in 836 ms
+2023-11-14 22:29:15,458 WARN [worker-14] PacketResponder 1 for block blk_1444046755 terminating
+2023-11-14 22:29:17,563 WARN [worker-5] Served block blk_4235164649 to /10.0.1.30 in 891 ms
+2023-11-14 22:29:17,992 INFO [worker-4] Served block blk_3458211870 to /10.0.0.12 in 257 ms
+2023-11-14 22:29:18,713 WARN [worker-6] Receiving block blk_3507431289 src: /10.0.1.2:50010 dest: /10.0.1.2:50010
+2023-11-14 22:29:19,787 INFO [worker-11] {"user": "u65", "path": "/api/v1/items/262", "status": 200}
+2023-11-14 22:29:19,941 INFO [worker-2] PacketResponder 3 for block blk_3302023852 terminating
+2023-11-14 22:29:20,783 WARN [worker-4] Receiving block blk_2576346417 src: /10.0.3.15:50010 dest: /10.0.3.15:50010
+2023-11-14 22:29:20,697 INFO [worker-2] Served block blk_1819084462 to /10.0.3.14 in 872 ms
+2023-11-14 22:29:21,575 INFO [worker-13] Served block blk_82682045 to /10.0.2.13 in 877 ms
+2023-11-14 22:29:21,666 INFO [worker-2] PacketResponder 1 for block blk_1574907445 terminating
+2023-11-14 22:29:22,835 INFO [worker-15] Receiving block blk_3653764889 src: /10.0.2.31:50010 dest: /10.0.2.31:50010
+2023-11-14 22:29:23,703 WARN [worker-5] Served block blk_4120952945 to /10.0.3.19 in 262 ms
+2023-11-14 22:29:24,865 INFO [worker-11] PacketResponder 1 for block blk_1741823627 terminating
+2023-11-14 22:29:25,076 INFO [worker-15] {"user": "u63", "path": "/api/v1/items/9985", "status": 300}
+2023-11-14 22:29:25,453 WARN [worker-13] Served block blk_1743709353 to /10.0.0.29 in 887 ms
+2023-11-14 22:29:25,269 ERROR [worker-5] Receiving block blk_1929547794 src: /10.0.0.20:50010 dest: /10.0.0.20:50010
+2023-11-14 22:29:27,572 INFO [worker-13] Receiving block blk_3574525706 src: /10.0.1.24:50010 dest: /10.0.1.24:50010
+2023-11-14 22:29:29,246 INFO [worker-14] PacketResponder 3 for block blk_3793674780 terminating
+2023-11-14 22:29:29,904 ERROR [worker-6] {"user": "u94", "path": "/api/v1/items/1548", "status": 300}
+2023-11-14 22:29:30,541 INFO [worker-10] PacketResponder 0 for block blk_987169772 terminating
+2023-11-14 22:29:32,702 INFO [worker-15] Served block blk_2552903 to /10.0.2.22 in 311 ms
+2023-11-14 22:29:32,931 INFO [worker-5] {"user": "u47", "path": "/api/v1/items/9985", "status": 200}
+2023-11-14 22:29:33,364 ERROR [worker-11] PacketResponder 2 for block blk_2891333562 terminating
+2023-11-14 22:29:35,973 WARN [worker-12] Served block blk_1424003852 to /10.0.2.18 in 772 ms
+2023-11-14 22:29:35,985 INFO [worker-14] PacketResponder 3 for block blk_3533200558 terminating
+2023-11-14 22:29:36,903 WARN [worker-13] Served block blk_3521728608 to /10.0.2.11 in 842 ms
+2023-11-14 22:29:38,219 ERROR [worker-3] Receiving block blk_2098123152 src: /10.0.0.13:50010 dest: /10.0.0.13:50010
+2023-11-14 22:29:39,282 INFO [worker-8] {"user": "u76", "path": "/api/v1/items/1036", "status": 400}
+2023-11-14 22:29:41,905 INFO [worker-11] Served block blk_3131593915 to /10.0.0.29 in 322 ms
+2023-11-14 22:29:43,089 ERROR [worker-6] Receiving block blk_3888424050 src: /10.0.1.24:50010 dest: /10.0.1.24:50010
+2023-11-14 22:29:43,282 INFO [worker-9] PacketResponder 3 for block blk_3834886922 terminating
+2023-11-14 22:29:44,019 ERROR [worker-8] Receiving block blk_2034941353 src: /10.0.3.27:50010 dest: /10.0.3.27:50010
+2023-11-14 22:29:46,717 INFO [worker-6] PacketResponder 0 for block blk_722923720 terminating
+2023-11-14 22:29:47,852 INFO [worker-2] Served block blk_2925790576 to /10.0.1.27 in 800 ms
+2023-11-14 22:29:47,119 ERROR [worker-2] PacketResponder 2 for block blk_2929276411 terminating
+2023-11-14 22:29:48,880 INFO [worker-1] {"user": "u250", "path": "/api/v1/items/8708", "status": 500}
+2023-11-14 22:29:48,849 ERROR [worker-13] PacketResponder 2 for block blk_2329248000 terminating
+2023-11-14 22:29:49,816 INFO [worker-5] Served block blk_1080549038 to /10.0.2.18 in 830 ms
+2023-11-14 22:29:51,141 INFO [worker-4] PacketResponder 3 for block blk_3708872766 terminating
+2023-11-14 22:29:52,984 ERROR [worker-8] Served block blk_375626391 to /10.0.3.8 in 796 ms
+2023-11-14 22:29:54,302 INFO [worker-5] PacketResponder 1 for block blk_2098620283 terminating
+2023-11-14 22:29:54,294 ERROR [worker-11] Receiving block blk_4237154970 src: /10.0.0.16:50010 dest: /10.0.0.16:50010
+2023-11-14 22:29:54,783 WARN [worker-14] {"user": "u126", "path": "/api/v1/items/9732", "status": 500}
+2023-11-14 22:29:54,845 INFO [worker-1] {"user": "u123", "path": "/api/v1/items/8970", "status": 400}
+2023-11-14 22:29:55,934 ERROR [worker-8] PacketResponder 2 for block blk_2660828968 terminating
+2023-11-14 22:29:56,614 ERROR [worker-1] Receiving block blk_1908964723 src: /10.0.0.7:50010 dest: /10.0.0.7:50010

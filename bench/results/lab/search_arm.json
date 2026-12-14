@@ -1,0 +1,519 @@
+{
+ "provenance": {
+  "source": "pre-release runs",
+  "date": "2026-11-05",
+  "lzcore_commit": "pre-release build; its archives are byte-identical to lzcore 0.1.0",
+  "note": "lzcore archives at --table-bits 19, 32 MB blocks, grep -t 12. CLP and zstd archive sizes are raw / ratio of that run (size_approx). LogGrep a9478ff, 64 MB blocks."
+ },
+ "machine": {
+  "cpu": "Apple M3 Max",
+  "cores": 16,
+  "mem_gb": 48,
+  "os": "macOS-15.7.9-arm64-arm-64bit-Mach-O",
+  "threads": 12
+ },
+ "runs": 2,
+ "archives": [
+  {
+   "file": "HDFS",
+   "raw": 1577982906,
+   "tool": "lzcore",
+   "size": 41884880
+  },
+  {
+   "file": "HDFS",
+   "raw": 1577982906,
+   "tool": "clp",
+   "size": 76231058,
+   "size_approx": true
+  },
+  {
+   "file": "HDFS",
+   "raw": 1577982906,
+   "tool": "zstd_rg",
+   "size": 98011361,
+   "size_approx": true
+  },
+  {
+   "file": "BGL",
+   "raw": 743185031,
+   "tool": "lzcore",
+   "size": 10827177
+  },
+  {
+   "file": "BGL",
+   "raw": 743185031,
+   "tool": "clp",
+   "size": 56301896,
+   "size_approx": true
+  },
+  {
+   "file": "BGL",
+   "raw": 743185031,
+   "tool": "zstd_rg",
+   "size": 34248158,
+   "size_approx": true
+  },
+  {
+   "file": "Thunderbird1G",
+   "raw": 1073741806,
+   "tool": "lzcore",
+   "size": 4298298
+  },
+  {
+   "file": "Thunderbird1G",
+   "raw": 1073741806,
+   "tool": "clp",
+   "size": 29020049,
+   "size_approx": true
+  },
+  {
+   "file": "Thunderbird1G",
+   "raw": 1073741806,
+   "tool": "zstd_rg",
+   "size": 34087041,
+   "size_approx": true
+  },
+  {
+   "file": "BGL",
+   "raw": 743185031,
+   "tool": "loggrep",
+   "size": 21607893,
+   "enc_s": 13.398,
+   "block_mb": 64,
+   "threads": 4
+  },
+  {
+   "file": "HDFS",
+   "raw": 1577982906,
+   "tool": "loggrep",
+   "size": 83858846,
+   "enc_s": 29.446,
+   "block_mb": 64,
+   "threads": 4
+  },
+  {
+   "file": "Thunderbird1G",
+   "raw": 1073741806,
+   "tool": "loggrep",
+   "size": 17509585,
+   "enc_s": 14.136,
+   "block_mb": 64,
+   "threads": 4
+  }
+ ],
+ "queries": [
+  {
+   "file": "HDFS",
+   "query": "rare id",
+   "pattern": "blk_-64624406329182544 ",
+   "window": [
+    null,
+    null
+   ],
+   "truth": 12,
+   "results": {
+    "lzcore": {
+     "s": 49.9,
+     "lines": 12,
+     "ok": true
+    },
+    "clp": {
+     "s": 0.84,
+     "lines": 12,
+     "ok": true
+    },
+    "zstd_rg": {
+     "s": 0.65,
+     "lines": 12,
+     "ok": true
+    }
+   }
+  },
+  {
+   "file": "HDFS",
+   "query": "word",
+   "pattern": "WARN",
+   "window": [
+    null,
+    null
+   ],
+   "truth": 362793,
+   "results": {
+    "lzcore": {
+     "s": 52.95,
+     "lines": 362793,
+     "ok": true
+    },
+    "clp": {
+     "s": 1.19,
+     "lines": 362793,
+     "ok": true
+    },
+    "zstd_rg": {
+     "s": 0.66,
+     "lines": 362793,
+     "ok": true
+    },
+    "loggrep": {
+     "s": 0.106,
+     "lines": 362793,
+     "ok": true
+    }
+   }
+  },
+  {
+   "file": "HDFS",
+   "query": "1 hour",
+   "pattern": "",
+   "window": [
+    "2008-11-10 10:00:00",
+    "2008-11-10 10:59:59"
+   ],
+   "truth": 815655,
+   "results": {
+    "lzcore": {
+     "s": 17.88,
+     "lines": 815655,
+     "ok": true
+    },
+    "clp": {
+     "s": 0.17,
+     "lines": 0,
+     "ok": false
+    }
+   }
+  },
+  {
+   "file": "HDFS",
+   "query": "id + 1 hour",
+   "pattern": "blk_-64624406329182544 ",
+   "window": [
+    "2008-11-11 04:00:00",
+    "2008-11-11 05:00:00"
+   ],
+   "truth": 12,
+   "results": {
+    "lzcore": {
+     "s": 13.52,
+     "lines": 12,
+     "ok": true
+    },
+    "clp": {
+     "s": 0.17,
+     "lines": 0,
+     "ok": false
+    }
+   }
+  },
+  {
+   "file": "BGL",
+   "query": "rare id",
+   "pattern": "core.24535",
+   "window": [
+    null,
+    null
+   ],
+   "truth": 13,
+   "results": {
+    "lzcore": {
+     "s": 17.32,
+     "lines": 13,
+     "ok": true
+    },
+    "clp": {
+     "s": 1.17,
+     "lines": 13,
+     "ok": true
+    },
+    "zstd_rg": {
+     "s": 0.31,
+     "lines": 13,
+     "ok": true
+    }
+   }
+  },
+  {
+   "file": "BGL",
+   "query": "word",
+   "pattern": "FATAL",
+   "window": [
+    null,
+    null
+   ],
+   "truth": 855501,
+   "results": {
+    "lzcore": {
+     "s": 18.41,
+     "lines": 855501,
+     "ok": true
+    },
+    "clp": {
+     "s": 2.18,
+     "lines": 855501,
+     "ok": true
+    },
+    "zstd_rg": {
+     "s": 0.33,
+     "lines": 855501,
+     "ok": true
+    },
+    "loggrep": {
+     "s": 0.2,
+     "lines": 855501,
+     "ok": true
+    }
+   }
+  },
+  {
+   "file": "BGL",
+   "query": "1 hour",
+   "pattern": "",
+   "window": [
+    "2005-07-03 20:00:00",
+    "2005-07-03 20:59:59"
+   ],
+   "truth": 15,
+   "results": {
+    "lzcore": {
+     "s": 6.03,
+     "lines": 15,
+     "ok": true
+    },
+    "clp": {
+     "s": 0.16,
+     "lines": 0,
+     "ok": false
+    }
+   }
+  },
+  {
+   "file": "BGL",
+   "query": "id + 1 hour",
+   "pattern": "core.24535",
+   "window": [
+    "2005-06-30 00:00:00",
+    "2005-06-30 01:00:00"
+   ],
+   "truth": 1,
+   "results": {
+    "lzcore": {
+     "s": 6.86,
+     "lines": 1,
+     "ok": true
+    },
+    "clp": {
+     "s": 0.18,
+     "lines": 0,
+     "ok": false
+    }
+   }
+  },
+  {
+   "file": "Thunderbird1G",
+   "query": "rare id",
+   "pattern": "ntpd[2259]",
+   "window": [
+    null,
+    null
+   ],
+   "truth": 11656,
+   "results": {
+    "lzcore": {
+     "s": 14.71,
+     "lines": 11656,
+     "ok": true
+    },
+    "clp": {
+     "s": 0.58,
+     "lines": 11656,
+     "ok": true
+    },
+    "zstd_rg": {
+     "s": 0.35,
+     "lines": 11656,
+     "ok": true
+    }
+   }
+  },
+  {
+   "file": "Thunderbird1G",
+   "query": "word",
+   "pattern": "error",
+   "window": [
+    null,
+    null
+   ],
+   "truth": 488282,
+   "results": {
+    "lzcore": {
+     "s": 14.05,
+     "lines": 488282,
+     "ok": true
+    },
+    "clp": {
+     "s": 1.55,
+     "lines": 488282,
+     "ok": true
+    },
+    "zstd_rg": {
+     "s": 0.36,
+     "lines": 488282,
+     "ok": true
+    },
+    "loggrep": {
+     "s": 0.408,
+     "lines": 488282,
+     "ok": true
+    }
+   }
+  },
+  {
+   "file": "Thunderbird1G",
+   "query": "1 hour",
+   "pattern": "",
+   "window": [
+    "2005-11-14 02:00:00",
+    "2005-11-14 02:59:59"
+   ],
+   "truth": 25093,
+   "results": {
+    "lzcore": {
+     "s": 2.69,
+     "lines": 25093,
+     "ok": true
+    },
+    "clp": {
+     "s": 0.18,
+     "lines": 0,
+     "ok": false
+    }
+   }
+  },
+  {
+   "file": "Thunderbird1G",
+   "query": "id + 1 hour",
+   "pattern": "ntpd[2259]",
+   "window": [
+    "2005-11-09 20:00:00",
+    "2005-11-09 21:00:00"
+   ],
+   "truth": 2,
+   "results": {
+    "lzcore": {
+     "s": 6.62,
+     "lines": 2,
+     "ok": true
+    },
+    "clp": {
+     "s": 0.17,
+     "lines": 0,
+     "ok": false
+    }
+   }
+  },
+  {
+   "file": "BGL",
+   "query": "loggrep: ERROR and R00-M1-ND",
+   "pattern": "ERROR and R00-M1-ND",
+   "window": [
+    null,
+    null
+   ],
+   "truth": 73,
+   "results": {
+    "loggrep": {
+     "s": 0.2,
+     "lines": 73,
+     "ok": true
+    }
+   }
+  },
+  {
+   "file": "BGL",
+   "query": "loggrep: 2005-06-29-18.17.30.101164",
+   "pattern": "2005-06-29-18.17.30.101164",
+   "window": [
+    null,
+    null
+   ],
+   "truth": 1,
+   "results": {
+    "loggrep": {
+     "s": 0.799,
+     "lines": 1,
+     "ok": true
+    }
+   }
+  },
+  {
+   "file": "HDFS",
+   "query": "loggrep: error and blk_8846",
+   "pattern": "error and blk_8846",
+   "window": [
+    null,
+    null
+   ],
+   "truth": 3,
+   "results": {
+    "loggrep": {
+     "s": 1.443,
+     "lines": 3,
+     "ok": true
+    }
+   }
+  },
+  {
+   "file": "HDFS",
+   "query": "loggrep: blk_-5042066897524851585",
+   "pattern": "blk_-5042066897524851585",
+   "window": [
+    null,
+    null
+   ],
+   "truth": 28,
+   "results": {
+    "loggrep": {
+     "s": 2.131,
+     "lines": 29,
+     "ok": false
+    }
+   }
+  },
+  {
+   "file": "Thunderbird1G",
+   "query": "loggrep: Doorbell ACK timeout",
+   "pattern": "Doorbell ACK timeout",
+   "window": [
+    null,
+    null
+   ],
+   "truth": 0,
+   "results": {
+    "loggrep": {
+     "s": 0.262,
+     "lines": 0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "file": "Thunderbird1G",
+   "query": "loggrep: sshd(pam_unix)[6018]",
+   "pattern": "sshd(pam_unix)[6018]",
+   "window": [
+    null,
+    null
+   ],
+   "truth": 51,
+   "results": {
+    "loggrep": {
+     "s": 0.304,
+     "lines": 51,
+     "ok": true
+    }
+   }
+  }
+ ],
+ "docker_noop_s": 0.15
+}
