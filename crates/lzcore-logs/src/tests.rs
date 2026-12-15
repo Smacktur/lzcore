@@ -171,9 +171,34 @@ fn grep_matches_a_plain_scan() {
     for p in [&b"WARN"[..], b"ERROR disk", b"absent"] {
         let mut n = Vec::new();
         grep(&c, &Query { pattern: p, from: None, to: None, year: 2025, count: false, estimate: false, fast_count: true }, 2, &mut n).unwrap();
-        let first = String::from_utf8(n).unwrap().lines().next().unwrap().to_string();
-        assert_eq!(first, (scan(p, i64::MIN, i64::MAX).iter().filter(|&&b| b == b'\n').count()).to_string());
+        assert_eq!(String::from_utf8(n).unwrap(), format!("{}\n", scan(p, i64::MIN, i64::MAX).iter().filter(|&&b| b == b'\n').count()));
     }
+}
+
+/// `--fast-count` reads template text only: a pattern inside a variable value (a token with a digit, a JSON value)
+/// is not counted, so the result is a lower bound of `--count`. Lines with the pattern as template text are exact.
+#[test]
+fn fast_count_is_a_lower_bound() {
+    let mut d = Vec::new();
+    for i in 0..3000 {
+        let line = match i % 10 {
+            0 => format!("2025-01-01 10:00:{:02} ERROR [w-{}] request failed", i % 60, i % 7),
+            1 => format!("2025-01-01 10:00:{:02} INFO [w-{}] code=ERROR_{} retried", i % 60, i % 7, i),
+            2 => format!("{{\"time\":\"2025-01-01T10:00:{:02}Z\",\"level\":\"ERROR\",\"n\":{i}}}", i % 60),
+            _ => format!("2025-01-01 10:00:{:02} INFO [w-{}] ok {i}", i % 60, i % 7),
+        };
+        d.extend_from_slice(line.as_bytes());
+        d.push(b'\n');
+    }
+    let c = compress(&d, M, 16, 2, 16 << 10, L);
+    let run = |fast_count: bool| -> u64 {
+        let mut n = Vec::new();
+        let q = Query { pattern: b"ERROR", from: None, to: None, year: 2025, count: !fast_count, estimate: false, fast_count };
+        grep(&c, &q, 2, &mut n).unwrap();
+        String::from_utf8(n).unwrap().trim().parse().unwrap()
+    };
+    assert_eq!(run(false), 900);
+    assert_eq!(run(true), 300);
 }
 
 #[test]
