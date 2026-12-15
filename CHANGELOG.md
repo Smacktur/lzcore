@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Less memory, same archives: a parsed block waits for a worker as its payload only (the raw block is dropped
+  after the parse), column values are kept in one buffer per column instead of one allocation per value, and
+  lines are grouped by template without copying each line's template. Compressing the 192 MB Android log
+  (Loghub) peaks at 768 MiB resident on one thread (was 987 MiB) and 1124 MiB on four (was 1338 MiB);
+  decompressing it at 387 MiB on one thread (was 570 MiB). Archives are byte-identical to 0.1.1.
+
 ## 0.1.1 (2026-12-15)
 
 - `grep --fast-count` prints only the total on stdout; the lines per template and a note go to stderr.

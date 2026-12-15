@@ -290,12 +290,24 @@ fn derive(x: &[u8], f: u8) -> Option<Vec<u8>> {
     Some(if d == 0 { q.to_string() } else { format!("{}.{:0w$}", q / p, q % p, w = d as usize) }.into_bytes())
 }
 
+/// Lines by template, for the lines whose variables pass `keep`: each distinct template once, with its line numbers.
+fn group_by_tpl(parsed: &[(Vec<u8>, Vec<&[u8]>)], keep: impl Fn(&[&[u8]]) -> bool) -> Vec<(Vec<u8>, Vec<usize>)> {
+    let mut at: HashMap<&[u8], usize> = HashMap::new();
+    let mut out: Vec<(Vec<u8>, Vec<usize>)> = Vec::new();
+    for (k, (t, v)) in parsed.iter().enumerate() {
+        if !keep(v) { continue }
+        match at.get(t.as_slice()) {
+            Some(&g) => out[g].1.push(k),
+            None => { at.insert(t, out.len()); out.push((t.clone(), vec![k])) }
+        }
+    }
+    out
+}
+
 /// A slot that equals an earlier slot in every line of its template is not coded: the template gets
 /// a back reference instead.
 fn back_refs(parsed: &mut [(Vec<u8>, Vec<&[u8]>)]) {
-    let mut by_tpl: HashMap<Vec<u8>, Vec<usize>> = HashMap::new();
-    for (k, (t, v)) in parsed.iter().enumerate() { if v.len() > 1 { by_tpl.entry(t.clone()).or_default().push(k) } }
-    for (tpl, idx) in by_tpl {
+    for (tpl, idx) in group_by_tpl(parsed, |v| v.len() > 1) {
         let ns = parsed[idx[0]].1.len();
         // refs[j] = Some(i): slot j copies slot i (i itself is never a reference)
         let mut refs: Vec<Option<usize>> = vec![None; ns];
@@ -405,10 +417,9 @@ pub fn word_slots<'a>(lines: &[&'a [u8]], mut parsed: Vec<(Vec<u8>, Vec<&'a [u8]
     };
     let key = |h: &(Vec<u64>, Vec<u64>), p: usize| -> (usize, u64, u64) { (p, h.0[p], h.1[p + 1]) };
     for _ in 0..WORD_PASSES {
-        let mut by_tpl: HashMap<Vec<u8>, Vec<usize>> = HashMap::new();
-        for (k, (t, _)) in parsed.iter().enumerate() { by_tpl.entry(t.clone()).or_default().push(k) }
+        let by_tpl = group_by_tpl(&parsed, |_| true);
         let mut groups: HashMap<(usize, u64, u64), usize> = HashMap::new();
-        for tpl in by_tpl.keys() {
+        for (tpl, _) in &by_tpl {
             let toks = tpl_tokens(tpl);
             let h = hs(&toks);
             for p in 0..toks.len() {
@@ -450,9 +461,7 @@ pub fn word_slots<'a>(lines: &[&'a [u8]], mut parsed: Vec<(Vec<u8>, Vec<&'a [u8]
 /// Parses every line and merges runs of slots joined by one JOIN byte into one slot, per template,
 /// when the merged values of all lines of that template share a composite shape. Longest run first.
 pub fn merge_composites<'a>(lines: &[&'a [u8]], mut parsed: Vec<(Vec<u8>, Vec<&'a [u8]>)>) -> Vec<(Vec<u8>, Vec<&'a [u8]>)> {
-    let mut by_tpl: HashMap<Vec<u8>, Vec<usize>> = HashMap::new();
-    for (k, (t, _)) in parsed.iter().enumerate() { by_tpl.entry(t.clone()).or_default().push(k) }
-    for (tpl, idx) in by_tpl {
+    for (tpl, idx) in group_by_tpl(&parsed, |_| true) {
         let parts: Vec<&[u8]> = tpl.split(|&b| b == PH).collect();
         let ns = parts.len() - 1;
         let joinable = |k: usize| parts[k].len() == 1 && JOIN.contains(&parts[k][0]); // between slot k-1 and k
@@ -578,16 +587,20 @@ pub fn encode_sections_dict(data: &[u8], parser: &dyn Parser, mut dict: Option<&
         for (&c, v) in tcols[tid].iter().zip(vars) { cols[c].push(v) }
     }
     let alias = one_clock(&mut cols, &ids, &tcols);
-    let mut coded: Vec<(Vec<u8>, Vec<Vec<u8>>)> = cols.iter().map(|c| code_column(c)).collect();
+    let mut coded: Vec<(Vec<u8>, Vals)> = cols.iter().map(|c| code_column(c)).collect();
     shared_not_random(&cols, &mut coded);
-    let mut out = Vec::with_capacity(data.len());
+    let ak: Vec<String> = key_columns(&ids, &tcols, &alias, &coded).into_iter().enumerate().filter_map(|(c, k)| k.map(|k| format!("{c}:{k}"))).collect();
+    let lead = lead_column(&ids, &tcols, &alias, &coded, data.len());
+    // the payload size, nearly: values and template ids with their line ends, templates (or references to them)
+    let size = coded.iter().map(|(k, v)| k.len() + 1 + v.buf.len() + v.len()).sum::<usize>()
+        + ids.len() * 8
+        + if dict.is_some() { templates.len() * 8 } else { templates.iter().map(|t| t.len() + 1).sum() };
+    let mut out = Vec::with_capacity(size);
     let mut sec = vec![(0, "header".to_string())];
     out.extend_from_slice(format!("{} {}", lines.len(), templates.len()).as_bytes());
     let al: Vec<String> = alias.iter().enumerate().filter_map(|(a, g)| g.map(|g| format!("{a}={g}"))).collect();
     if !al.is_empty() { out.push(b' '); out.extend_from_slice(al.join(",").as_bytes()) }
-    let ak: Vec<String> = key_columns(&ids, &tcols, &alias, &coded).into_iter().enumerate().filter_map(|(c, k)| k.map(|k| format!("{c}:{k}"))).collect();
     if !ak.is_empty() { out.extend_from_slice(b" K"); out.extend_from_slice(ak.join(",").as_bytes()) }
-    let lead = lead_column(&ids, &tcols, &alias, &coded, data.len());
     if let Some(c) = lead { out.extend_from_slice(format!(" L{c}").as_bytes()) }
     out.push(b'\n');
     sec.push((out.len(), "templates".into()));
@@ -627,8 +640,10 @@ pub fn encode_sections_dict(data: &[u8], parser: &dyn Parser, mut dict: Option<&
         sec.push((out.len(), label));
         out.extend_from_slice(kind);
         out.push(b'\n');
-        for v in vals { out.extend_from_slice(v); out.push(b'\n') }
+        for v in vals.iter() { out.extend_from_slice(v); out.push(b'\n') }
     }
+    // the block waits for a worker with its payload: no spare capacity
+    out.shrink_to_fit();
     Some((out, sec))
 }
 
@@ -736,7 +751,7 @@ fn order1_cost(ctx: &[u64], sym: &[u64]) -> f64 {
     bits
 }
 
-fn lead_column(ids: &[usize], tcols: &[Vec<usize>], alias: &[Option<usize>], coded: &[(Vec<u8>, Vec<Vec<u8>>)], input: usize) -> Option<usize> {
+fn lead_column(ids: &[usize], tcols: &[Vec<usize>], alias: &[Option<usize>], coded: &[(Vec<u8>, Vals)], input: usize) -> Option<usize> {
     let n = coded.len();
     let mut merged = vec![false; n];
     for a in alias.iter().flatten() { merged[*a] = true }
@@ -781,7 +796,7 @@ pub(crate) fn parse_keys(f: Option<&str>) -> Result<Vec<(usize, usize)>, String>
 /// in that column; with a key column k it is the last value of the same template and the same value of
 /// k in the line (`200 6245` after the same URL). k is an earlier coded column of the same lines, chosen
 /// when it turns clearly more values into exact repeats of their candidate.
-fn key_columns(ids: &[usize], tcols: &[Vec<usize>], alias: &[Option<usize>], coded: &[(Vec<u8>, Vec<Vec<u8>>)]) -> Vec<Option<usize>> {
+fn key_columns(ids: &[usize], tcols: &[Vec<usize>], alias: &[Option<usize>], coded: &[(Vec<u8>, Vals)]) -> Vec<Option<usize>> {
     let n = coded.len();
     let lead = |c: usize| alias[c].unwrap_or(c);
     let h = |v: &[u8]| v.iter().fold(0xcbf2_9ce4_8422_2325u64, |h, &b| (h ^ b as u64).wrapping_mul(0x100_0000_01b3));
@@ -790,9 +805,10 @@ fn key_columns(ids: &[usize], tcols: &[Vec<usize>], alias: &[Option<usize>], cod
     let mut tot = 0;
     for &t in ids { off.push(tot); tot += tcols[t].len() }
     let mut sv = vec![0u64; tot];
-    let mut entries: Vec<Vec<(usize, usize)>> = vec![Vec::new(); n];
-    for (l, &t) in ids.iter().enumerate() { for (s, &c) in tcols[t].iter().enumerate() { entries[lead(c)].push((l, s)) } }
-    for c in 0..n { for (k, &(l, s)) in entries[c].iter().enumerate() { if let Some(v) = coded[c].1.get(k) { sv[off[l] + s] = h(v) } } }
+    // (line, slot) of every value of a column; u32: a block is at most 4 GiB, so it has fewer than 2^32 lines
+    let mut entries: Vec<Vec<(u32, u32)>> = vec![Vec::new(); n];
+    for (l, &t) in ids.iter().enumerate() { for (s, &c) in tcols[t].iter().enumerate() { entries[lead(c)].push((l as u32, s as u32)) } }
+    for c in 0..n { for (k, &(l, s)) in entries[c].iter().enumerate() { if let Some(v) = coded[c].1.get(k) { sv[off[l as usize] + s as usize] = h(v) } } }
     let mut out = vec![None; n];
     for c in 0..n {
         let e = &entries[c];
@@ -802,6 +818,7 @@ fn key_columns(ids: &[usize], tcols: &[Vec<usize>], alias: &[Option<usize>], cod
         let mut hits: HashMap<usize, usize> = HashMap::new();
         let mut b0 = 0;
         for &(l, s) in e {
+            let (l, s) = (l as usize, s as usize);
             let t = ids[l];
             let v = sv[off[l] + s];
             if base.insert(t, v) == Some(v) { b0 += 1 }
@@ -830,24 +847,46 @@ pub(crate) fn parse_aliases(f: Option<&str>) -> Result<Vec<(usize, usize)>, Stri
         .collect()
 }
 
+/// Coded values of a column in one buffer: a block has millions of them, one allocation each would cost more
+/// memory than the values themselves.
+#[derive(Default)]
+struct Vals { buf: Vec<u8>, ends: Vec<usize> }
+
+impl Vals {
+    fn with_capacity(n: usize) -> Self { Vals { buf: Vec::new(), ends: Vec::with_capacity(n) } }
+    fn push(&mut self, v: &[u8]) { self.buf.extend_from_slice(v); self.ends.push(self.buf.len()) }
+    fn push_num(&mut self, d: i64) { num_text_into(d, &mut self.buf); self.ends.push(self.buf.len()) }
+    fn len(&self) -> usize { self.ends.len() }
+    fn get(&self, k: usize) -> Option<&[u8]> {
+        let e = *self.ends.get(k)?;
+        Some(&self.buf[if k == 0 { 0 } else { self.ends[k - 1] }..e])
+    }
+    fn iter(&self) -> impl Iterator<Item = &[u8]> { (0..self.len()).map(|k| self.get(k).unwrap()) }
+}
+
 /// Column kind line and one coded value per entry.
-fn code_column(col: &[&[u8]]) -> (Vec<u8>, Vec<Vec<u8>>) {
+fn code_column(col: &[&[u8]]) -> (Vec<u8>, Vals) {
+    let mut vals = Vals::with_capacity(col.len());
     if let Some(xs) = col.iter().map(|v| as_int(v)).collect::<Option<Vec<i64>>>() {
         if arithmetic(&xs) {
             let mut prev = 0i64;
-            return (b"I".to_vec(), xs.iter().map(|&x| { let d = x.wrapping_sub(prev); prev = x; num_text(d) }).collect());
+            for &x in &xs { vals.push_num(x.wrapping_sub(prev)); prev = x }
+            return (b"I".to_vec(), vals);
         }
         // integers that are names (ports, sizes): as is, magnitude first
-        return (b"N".to_vec(), xs.iter().map(|&x| num_text(x)).collect());
+        for &x in &xs { vals.push_num(x) }
+        return (b"N".to_vec(), vals);
     }
     if let Some(spec) = shape(col.iter().copied()).filter(|sp| arithmetic(&col.iter().map(|v| value(sp, v)).collect::<Vec<_>>())) {
         let mut prev = 0i64;
-        let vals = col.iter().map(|v| { let x = value(&spec, v); let d = x - prev; prev = x; num_text(d) }).collect();
+        for v in col { let x = value(&spec, v); vals.push_num(x - prev); prev = x }
         let mut kind = b"T ".to_vec();
         kind.extend_from_slice(&spec_bytes(&spec));
         return (kind, vals);
     }
-    (s_kind(col), col.iter().map(|v| v.to_vec()).collect())
+    vals.buf.reserve_exact(col.iter().map(|v| v.len()).sum());
+    for v in col { vals.push(v) }
+    (s_kind(col), vals)
 }
 
 /// Byte classes for the alphabet of a string column.
@@ -878,7 +917,7 @@ fn s_kind(col: &[&[u8]]) -> Vec<u8> {
 
 /// A random-id column whose values also occur in another column (a hash repeated as a parent, a uid as a
 /// reference) keeps the context mixer: its match model codes those repeats.
-fn shared_not_random(cols: &[Vec<&[u8]>], coded: &mut [(Vec<u8>, Vec<Vec<u8>>)]) {
+fn shared_not_random(cols: &[Vec<&[u8]>], coded: &mut [(Vec<u8>, Vals)]) {
     for c in 0..coded.len() {
         if !coded[c].0.ends_with(b" r") && !coded[c].0.ends_with(b" q") { continue }
         let own: std::collections::HashSet<&[u8]> = cols[c].iter().copied().collect();
@@ -930,11 +969,20 @@ pub(crate) fn parse_s_kind(k: &[u8]) -> Option<(impl Fn(u8) -> bool, usize, usiz
 /// positive, 'A' + n for negative) followed by the digits. The model then knows the order of
 /// magnitude before it predicts the first digit.
 fn num_text(d: i64) -> Vec<u8> {
-    if d == 0 { return b"0".to_vec() }
-    let digits = d.unsigned_abs().to_string();
-    let mut out = vec![if d > 0 { b'a' } else { b'A' } + digits.len() as u8];
-    out.extend_from_slice(digits.as_bytes());
+    let mut out = Vec::new();
+    num_text_into(d, &mut out);
     out
+}
+
+/// `num_text` appended to `out`.
+fn num_text_into(d: i64, out: &mut Vec<u8>) {
+    if d == 0 { out.push(b'0'); return }
+    let mut m = d.unsigned_abs();
+    let mut digits = [0u8; 20];
+    let mut k = digits.len();
+    while m > 0 { k -= 1; digits[k] = b'0' + (m % 10) as u8; m /= 10 }
+    out.push(if d > 0 { b'a' } else { b'A' } + (digits.len() - k) as u8);
+    out.extend_from_slice(&digits[k..]);
 }
 
 pub(crate) fn parse_num_text(b: &[u8]) -> Result<i64, String> {
@@ -947,19 +995,21 @@ pub(crate) fn parse_num_text(b: &[u8]) -> Result<i64, String> {
 }
 
 /// Inverse of `code_column`.
-fn decode_column(kind: &[u8], coded: impl Iterator<Item = Result<Vec<u8>, String>>) -> Result<Vec<Vec<u8>>, String> {
+fn decode_column<'a>(kind: &[u8], coded: impl Iterator<Item = Result<&'a [u8], String>>) -> Result<Vals, String> {
+    use std::io::Write;
     let num = parse_num_text;
-    let mut vals = Vec::new();
+    let mut vals = Vals::default();
     let mut prev = 0i64;
+    let int = |vals: &mut Vals, x: i64| { write!(vals.buf, "{x}").unwrap(); vals.ends.push(vals.buf.len()) };
     match kind {
-        b"I" => for v in coded { prev = prev.wrapping_add(num(&v?)?); vals.push(prev.to_string().into_bytes()) },
+        b"I" => for v in coded { prev = prev.wrapping_add(num(v?)?); int(&mut vals, prev) },
         k if k == b"S" || k.starts_with(b"S ") => for v in coded { vals.push(v?) },
-        b"N" => for v in coded { vals.push(num(&v?)?.to_string().into_bytes()) },
+        b"N" => for v in coded { int(&mut vals, num(v?)?) },
         k if k.starts_with(b"T ") => {
             let spec = parse_spec(&k[2..])?;
             for v in coded {
-                prev = prev.checked_add(num(&v?)?).ok_or("composite overflow")?;
-                vals.push(render(&spec, prev)?);
+                prev = prev.checked_add(num(v?)?).ok_or("composite overflow")?;
+                vals.push(&render(&spec, prev)?);
             }
         }
         _ => return Err("bad column kind".into()),
@@ -1008,7 +1058,10 @@ pub fn static_parts(t: &[u8]) -> Vec<&[u8]> {
     out
 }
 
-pub fn decode_dict(p: &[u8], dict: &[Vec<u8>]) -> Result<Vec<u8>, String> {
+pub fn decode_dict(p: &[u8], dict: &[Vec<u8>]) -> Result<Vec<u8>, String> { decode_sized(p, dict, p.len() * 2) }
+
+/// `decode_dict` into a buffer of `size` bytes, the length of the block when it is known.
+pub(crate) fn decode_sized(p: &[u8], dict: &[Vec<u8>], size: usize) -> Result<Vec<u8>, String> {
     let mut it = p.split(|&b| b == b'\n');
     let mut next = || it.next().ok_or_else(|| "payload ends early".to_string());
     let hdr = String::from_utf8_lossy(next()?).into_owned();
@@ -1026,12 +1079,12 @@ pub fn decode_dict(p: &[u8], dict: &[Vec<u8>]) -> Result<Vec<u8>, String> {
         .map(|t| col_keys(t).into_iter().map(|k| { let n = cindex.len(); *cindex.entry(k).or_insert(n) }).collect())
         .collect();
     let lead = header_lead(&rest)?;
-    let mut lead_vals: Vec<Vec<u8>> = Vec::new();
+    let mut lead_vals = Vals::default();
     let mut lead_kind = Vec::new();
     if let Some(c) = lead {
         if c >= cindex.len() { return Err("bad lead".into()) }
         lead_kind = next()?.to_vec();
-        for _ in 0..nlines { let v = next()?; if !v.is_empty() { lead_vals.push(v.to_vec()) } }
+        for _ in 0..nlines { let v = next()?; if !v.is_empty() { lead_vals.push(v) } }
     }
     let mut ids = Vec::with_capacity(nlines);
     for _ in 0..nlines {
@@ -1048,24 +1101,22 @@ pub fn decode_dict(p: &[u8], dict: &[Vec<u8>]) -> Result<Vec<u8>, String> {
     }
     let mut total = vec![0usize; counts.len()];
     for c in 0..counts.len() { total[group[c]] += counts[c] }
-    let mut decoded: Vec<std::vec::IntoIter<Vec<u8>>> = vec![Vec::new().into_iter(); counts.len()];
+    // decoded values of every column group with the position of the next one to use
+    let mut decoded: Vec<(Vals, usize)> = (0..counts.len()).map(|_| (Vals::default(), 0)).collect();
     for c in 0..counts.len() {
         if group[c] != c { continue }
         if lead == Some(c) {
             if total[c] != lead_vals.len() { return Err("bad lead".into()) }
-            decoded[c] = decode_column(&lead_kind, std::mem::take(&mut lead_vals).into_iter().map(Ok))?.into_iter();
+            decoded[c].0 = decode_column(&lead_kind, lead_vals.iter().map(Ok))?;
             continue;
         }
         let kind = next()?.to_vec();
-        decoded[c] = decode_column(&kind, (0..total[c]).map(|_| next().map(|v| v.to_vec())))?.into_iter();
+        decoded[c].0 = decode_column(&kind, (0..total[c]).map(|_| next()))?;
     }
-    // values of merged columns are in line order in the first column of the group
-    let mut vals: Vec<Vec<Vec<u8>>> = vec![Vec::new(); counts.len()];
-    for &id in &ids {
-        for &c in &tcols[id] { vals[c].push(decoded[group[c]].next().ok_or("column ends early")?) }
-    }
-    let mut cols: Vec<std::vec::IntoIter<Vec<u8>>> = vals.into_iter().map(|v| v.into_iter()).collect();
-    let mut out = Vec::with_capacity(p.len() * 2);
+    for c in 0..counts.len() { if group[c] == c && decoded[c].0.len() != total[c] { return Err("column ends early".into()) } }
+    drop(lead_vals);
+    // values of merged columns are in line order in the first column of the group, the order the lines use them in
+    let mut out = Vec::with_capacity(size);
     for (k, &id) in ids.iter().enumerate() {
         if k > 0 { out.push(b'\n') }
         let mut slot = tcols[id].iter();
@@ -1077,7 +1128,9 @@ pub fn decode_dict(p: &[u8], dict: &[Vec<u8>]) -> Result<Vec<u8>, String> {
                 PH => {
                     let c = *slot.next().ok_or("slot mismatch")?;
                     let s = out.len();
-                    out.extend_from_slice(&cols[c].next().ok_or("column ends early")?);
+                    let (vals, k) = &mut decoded[group[c]];
+                    out.extend_from_slice(vals.get(*k).ok_or("column ends early")?);
+                    *k += 1;
                     spans.push((s, out.len()));
                 }
                 REF => {
