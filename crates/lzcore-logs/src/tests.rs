@@ -201,6 +201,37 @@ fn fast_count_is_a_lower_bound() {
     assert_eq!(run(true), 300);
 }
 
+/// Long JSON records with the time key past the index's line limit (VictoriaLogs export): the index keeps the
+/// time of every block's edge lines, and a windowed grep still matches a plain scan.
+#[test]
+fn long_json_lines_keep_their_time_in_the_index() {
+    let mut d = Vec::new();
+    for i in 0..4000 {
+        let msg = format!("request {i} handled {}", "payload ".repeat(60 + i % 40));
+        let (h, m, s) = (i / 600, i / 10 % 60, i % 10 * 6);
+        let lvl = if i % 7 == 0 { "error" } else { "info" };
+        d.extend_from_slice(format!("{{\"_msg\":\"{msg}\",\"_stream\":\"{{}}\",\"_time\":\"2025-01-01T{h:02}:{m:02}:{s:02}.5Z\",\"level\":\"{lvl}\"}}\n").as_bytes());
+    }
+    let c = compress(&d, M, 16, 2, 64 << 10, L);
+    let (_, _, infos) = read_index(&c).unwrap();
+    assert!(infos.len() > 10);
+    for b in &infos {
+        assert!(b.first.len() <= 512 && b.last.len() <= 512);
+        assert!(timeparse::line_time(&b.first, 2025).is_some() && timeparse::line_time(&b.last, 2025).is_some());
+    }
+    let (lo, hi) = (timeparse::query_time("2025-01-01 02:00").unwrap().0, timeparse::query_time("2025-01-01 03:00").unwrap().0);
+    let p = &b"\"level\":\"err"[..];
+    let want = d.split(|&b| b == b'\n').filter(|l| {
+        l.windows(p.len()).any(|w| w == p)
+            && timeparse::line_time(l, 2025).is_some_and(|t| t >= lo && t <= hi)
+    }).count();
+    let mut n = Vec::new();
+    let q = Query { pattern: p, from: Some(lo), to: Some(hi), year: 2025, count: true, estimate: false, fast_count: false };
+    grep(&c, &q, 2, &mut n).unwrap();
+    assert!(want > 0);
+    assert_eq!(String::from_utf8(n).unwrap().trim(), want.to_string());
+}
+
 #[test]
 fn corruption_is_detected() {
     let d = logs(1500);

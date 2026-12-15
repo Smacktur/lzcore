@@ -18,7 +18,7 @@
 //! Index body (raw length u64, then coded with the model at tbits <= 16): block count u32, then per block: frame offset u64, input length u64, line count u64, template count
 //! u32 and the sorted dictionary ids as varint gaps, with flag bit 1 the line count of each of those templates (varints,
 //! same order), first and last line of the block (length u32, bytes; at most
-//! LINE_MAX bytes each; empty in a single-block archive).
+//! LINE_MAX bytes each, the start of the line or another excerpt chosen by the parser; empty in a single-block archive).
 
 use std::io::{Read, Write};
 use std::sync::Arc;
@@ -89,11 +89,16 @@ fn payload_ids(p: &[u8]) -> Vec<(u32, u64)> {
     ids
 }
 
-fn edge_lines(b: &[u8]) -> (&[u8], &[u8]) {
+fn edge_lines(b: &[u8], parser: Option<&dyn Parser>) -> (Vec<u8>, Vec<u8>) {
     let body = b.strip_suffix(b"\n").unwrap_or(b);
     let first = &body[..body.iter().position(|&c| c == b'\n').unwrap_or(body.len())];
     let last = &body[body.iter().rposition(|&c| c == b'\n').map_or(0, |k| k + 1)..];
-    (&first[..first.len().min(LINE_MAX)], &last[..last.len().min(LINE_MAX)])
+    let cut = |l: &[u8]| {
+        let mut x = match parser { Some(p) => p.excerpt(l, LINE_MAX), None => l[..l.len().min(LINE_MAX)].to_vec() };
+        x.truncate(LINE_MAX);
+        x
+    };
+    (cut(first), cut(last))
 }
 
 /// Input cut into blocks while it is read: the same cut points as `blocks` on the whole input.
@@ -191,8 +196,8 @@ pub fn compress_stream(r: impl Read, w: impl Write, mask: u32, tbits: u32, threa
         for (i, &(t, _)) in ids.iter().enumerate() { put_varint(&mut entry, (t - if i == 0 { 0 } else { prev + 1 }) as u64); prev = t }
         for &(_, n) in &ids { put_varint(&mut entry, n) }
         // a single-block archive is always decoded whole: no edge lines needed
-        let (f, l) = if multi { edge_lines(&b) } else { (&b""[..], &b""[..]) };
-        for x in [f, l] { entry.extend_from_slice(&(x.len() as u32).to_le_bytes()); entry.extend_from_slice(x) }
+        let (f, l) = if multi { edge_lines(&b, parser) } else { (Vec::new(), Vec::new()) };
+        for x in [f, l] { entry.extend_from_slice(&(x.len() as u32).to_le_bytes()); entry.extend_from_slice(&x) }
         Coded { inc, head, code, entry }
     };
     let mut written = 0u64;
