@@ -28,6 +28,7 @@ pub fn grep(blob: &[u8], q: &Query, threads: usize, out: &mut impl std::io::Writ
             }
         })
         .collect();
+    if q.fast_count && !q.estimate { return fast_count(&a, &infos, &pick, q.pattern, threads, out) }
     let bytes: usize = pick.iter().map(|&k| infos[k].len).sum();
     // blocks decode in waves of `threads`, each wave as long as one block
     let t = threads.max(1).min(pick.len().max(1));
@@ -37,7 +38,6 @@ pub fn grep(blob: &[u8], q: &Query, threads: usize, out: &mut impl std::io::Writ
         pick.len(), infos.len(), bytes as f64 / 1e6, total as f64 / 1e6
     );
     if q.estimate { return Ok(()) }
-    if q.fast_count { return fast_count(&a, &infos, &pick, q.pattern, threads, out) }
     let windowed = q.from.is_some() || q.to.is_some();
     let p = q.pattern;
     let res = par_map(&pick, threads, |&k| -> Result<(usize, Vec<u8>), Error> {
@@ -63,7 +63,8 @@ pub fn grep(blob: &[u8], q: &Query, threads: usize, out: &mut impl std::io::Writ
 
 /// `--fast-count`: lines whose template text contains the pattern, from the start of each block only (header,
 /// templates, lead column, template ids). A pattern that sits inside variable values is not counted; raw blocks are
-/// decoded and counted exactly. Prints the total and the matching templates.
+/// decoded and counted exactly, so the result is a lower bound of `--count`. Prints the total on `out` and the
+/// matching templates on stderr.
 fn fast_count(a: &Archive, infos: &[BlockInfo], pick: &[usize], p: &[u8], threads: usize, out: &mut impl std::io::Write) -> Result<(), Error> {
     if p.is_empty() { return Err("--fast-count needs a pattern".into()) }
     let res = par_map(pick, threads, |&k| -> Result<Vec<(Vec<u8>, u64)>, Error> {
@@ -92,13 +93,15 @@ fn fast_count(a: &Archive, infos: &[BlockInfo], pick: &[usize], p: &[u8], thread
     let total: u64 = by.values().sum();
     let mut v: Vec<(Vec<u8>, u64)> = by.into_iter().collect();
     v.sort_by(|a, b| b.1.cmp(&a.1).then(a.0.cmp(&b.0)));
-    let w = |e: std::io::Error| e.to_string();
-    writeln!(out, "{total}").map_err(w)?;
+    writeln!(out, "{total}").map_err(|e| e.to_string())?;
+    eprintln!(
+        "lzcore grep: at least {total} lines. Counted by template text: lines where the pattern is inside a variable \
+         value (an id, a number, a JSON value) are not counted. --count is exact."
+    );
     for (t, n) in v.iter().take(20) {
         let shown: Vec<u8> = tmpl::static_parts(t).join(&b"<*>"[..]);
-        writeln!(out, "{n}\t{}", String::from_utf8_lossy(&shown).replace(|c: char| c.is_control(), " ")).map_err(w)?;
+        eprintln!("{n}\t{}", String::from_utf8_lossy(&shown).replace(|c: char| c.is_control(), " "));
     }
-    eprintln!("lzcore grep: counted by template text; the pattern inside variable values is not counted (--count is exact)");
     Ok(())
 }
 

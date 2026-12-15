@@ -47,7 +47,8 @@ enum Cmd {
         /// Print the number of matching lines
         #[arg(long, conflicts_with = "fast_count")]
         count: bool,
-        /// Count lines whose template contains the pattern, from the index only
+        /// Count lines whose template contains the pattern, from the index only. A lower bound: matches inside
+        /// variable values (ids, numbers, JSON values) are not counted
         #[arg(long)]
         fast_count: bool,
         /// Print how much would be decoded and stop

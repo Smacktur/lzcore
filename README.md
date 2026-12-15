@@ -48,7 +48,9 @@ HDFS and Spark were held out.
 ## Search
 
 `lzcore grep` reads the index, skips blocks outside the time window, and decodes the rest in parallel.
-`--fast-count` answers from the line counts per template stored in the index, without decoding.
+`--fast-count` answers from the line counts per template stored in the index, without decoding. It counts only
+lines where the pattern is template text, so it is a lower bound: a pattern inside a variable value (an id, a
+number, a JSON value) is not counted. `--count` is exact.
 
 | HDFS, 1.6 GB | lzcore | CLP | LogGrep | zstd + rg |
 |---|---:|---:|---:|---:|
@@ -80,7 +82,7 @@ lzcore compress app.log app.lzc          # or: lzcore c, "-" for stdin or stdout
 lzcore decompress app.lzc app.log        # or: lzcore d
 lzcore grep app.lzc "connection reset"
 lzcore grep app.lzc ERROR --from "2024-03-01 10:00" --to "2024-03-01 11:00"
-lzcore grep app.lzc ERROR --fast-count   # counts from the index, no decoding
+lzcore grep app.lzc ERROR --fast-count   # lower bound from the index, no decoding
 lzcore info app.lzc                      # the index, as JSON lines
 ```
 

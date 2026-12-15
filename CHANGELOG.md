@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 (unreleased)
+
+- `grep --fast-count` prints only the total on stdout; the lines per template and a note go to stderr.
+- `grep --fast-count` is documented as a lower bound: lines where the pattern is inside a variable value (an
+  id, a number, a JSON value) are not counted. A test pins this behaviour.
+
 ## 0.1.0 (2026-12-15)
 
 First public release.
