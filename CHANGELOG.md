@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.1 (unreleased)
+## 0.1.1 (2026-12-15)
 
 - `grep --fast-count` prints only the total on stdout; the lines per template and a note go to stderr.
 - `grep --fast-count` is documented as a lower bound: lines where the pattern is inside a variable value (an
