@@ -156,8 +156,6 @@ pub fn lead_ranks_by_trial(p: Vec<u8>, secs: &[(usize, String)], mask: u32, tbit
     let h = p.iter().position(|&b| b == b'\n').unwrap_or(p.len());
     let Some(t) = String::from_utf8_lossy(&p[..h]).split(' ').position(|f| f.starts_with('L')) else { return p };
     let head: Vec<String> = String::from_utf8_lossy(&p[..h]).split(' ').enumerate().map(|(i, f)| if i == t { format!("{f}r") } else { f.to_string() }).collect();
-    let mut q = head.join(" ").into_bytes();
-    q.extend_from_slice(&p[h..]);
     // the trial skips the template text: "<lines> 0 ..." in its header, then the lead prefix
     let trial = |hd: &[String]| {
         let mut t: Vec<String> = hd.to_vec();
@@ -168,5 +166,8 @@ pub fn lead_ranks_by_trial(p: Vec<u8>, secs: &[(usize, String)], mask: u32, tbit
         compress_seg(&b, mask, tbits, true).len()
     };
     let plain: Vec<String> = String::from_utf8_lossy(&p[..h]).split(' ').map(|f| f.to_string()).collect();
-    if trial(&head) < trial(&plain) { q } else { p }
+    if trial(&head) >= trial(&plain) { return p }
+    let mut q = head.join(" ").into_bytes();
+    q.extend_from_slice(&p[h..]);
+    q
 }

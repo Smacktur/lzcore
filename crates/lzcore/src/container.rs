@@ -134,6 +134,16 @@ impl<W: Write> Counted<W> {
 /// A block on its way to the writer: the dictionary increment that goes before it, then the block itself.
 struct Coded { inc: Option<Vec<u8>>, head: Vec<u8>, code: Vec<u8>, entry: Vec<u8> }
 
+/// What the block header and the index keep of a raw block: length, line count, crc, first and last lines.
+struct Meta { len: u64, nl: u64, crc: u32, edges: (Vec<u8>, Vec<u8>) }
+
+/// A block for a worker: the template payload with its sections, or the raw block when it was not parsed.
+enum Body { Parsed((Vec<u8>, Vec<(usize, String)>)), Raw(Vec<u8>) }
+
+/// A block on its way to a worker: what it keeps of the raw block, its body, the dictionary increment that goes
+/// before it, and the dictionary as it stood after its parse.
+struct Pending { meta: Meta, body: Body, inc: Option<Vec<u8>>, dict: Arc<Vec<Vec<u8>>> }
+
 /// `parser`: None codes every block raw (no templates, no dictionary).
 pub fn compress(data: &[u8], mask: u32, tbits: u32, threads: usize, block: usize, parser: Option<&dyn Parser>) -> Vec<u8> {
     let mut out = Vec::new();
@@ -161,9 +171,21 @@ pub fn compress_stream(r: impl Read, w: impl Write, mask: u32, tbits: u32, threa
     let mut dm: Option<model::Predictor> = None;
     let mut nblocks = 0u32;
     let mut index = Vec::new();
-    let next = || -> Result<Option<(Vec<u8>, Option<(Vec<u8>, Vec<(usize, String)>)>, Option<Vec<u8>>, Arc<Vec<Vec<u8>>>)>, Error> {
+    // what the block header and the index keep of the raw block; worked out next to the parse, after which a parsed
+    // block is dropped: the job carries only its payload
+    let meta = |b: &[u8]| -> Meta {
+        let nl = b.iter().filter(|&&c| c == b'\n').count() as u64 + (!b.ends_with(b"\n")) as u64;
+        // a single-block archive is always decoded whole: no edge lines needed
+        let edges = if multi { edge_lines(b, parser) } else { (Vec::new(), Vec::new()) };
+        Meta { len: b.len() as u64, nl, crc: crc32c(b), edges }
+    };
+    let next = || -> Result<Option<Pending>, Error> {
         let b = match first.take() { Some(b) => b, None => match rd.next()? { Some(b) => b, None => return Ok(None) } };
-        let p = parser.and_then(|ps| tmpl::encode_sections_dict(&b, ps, if use_dict { Some(&mut dict) } else { None }));
+        let (m, p) = std::thread::scope(|sc| {
+            let m = sc.spawn(|| meta(&b));
+            let p = parser.and_then(|ps| tmpl::encode_sections_dict(&b, ps, if use_dict { Some(&mut dict) } else { None }));
+            (m.join().unwrap(), p)
+        });
         let mut inc = None;
         if dict.list.len() > snap.len() {
             let text = join(&dict.list[snap.len()..]);
@@ -173,30 +195,29 @@ pub fn compress_stream(r: impl Read, w: impl Write, mask: u32, tbits: u32, threa
             inc = Some([&((dict.list.len() - snap.len()) as u32).to_le_bytes()[..], &(text.len() as u64).to_le_bytes(), &e.finish()].concat());
             snap = Arc::new(dict.list.clone());
         }
-        Ok(Some((b, p, inc, snap.clone())))
+        let body = match p { Some(p) => Body::Parsed(p), None => Body::Raw(b) };
+        Ok(Some(Pending { meta: m, body, inc, dict: snap.clone() }))
     };
-    let work = |(b, p, inc, d): (Vec<u8>, Option<(Vec<u8>, Vec<(usize, String)>)>, Option<Vec<u8>>, Arc<Vec<Vec<u8>>>)| -> Coded {
-        let (m, pl, code, ids) = match p {
-            Some((p, s)) => {
+    let work = |Pending { meta, body, inc, dict }: Pending| -> Coded {
+        let (m, pl, code, ids) = match body {
+            Body::Parsed((p, s)) => {
                 let ids = if use_dict { payload_ids(&p) } else { Vec::new() };
                 let p = lead_ranks_by_trial(p, &s, mask, tbits);
-                let c = compress_seg_dict(&p, mask, tbits, true, use_dict.then_some(d));
+                let c = compress_seg_dict(&p, mask, tbits, true, use_dict.then_some(dict));
                 (1u8, p.len(), c, ids)
             }
-            None => (0u8, b.len(), compress_seg(&b, mask, tbits, false), Vec::new()),
+            Body::Raw(b) => (0u8, b.len(), compress_seg(&b, mask, tbits, false), Vec::new()),
         };
-        let head = [&[m][..], &(b.len() as u64).to_le_bytes(), &(pl as u64).to_le_bytes(), &crc32c(&b).to_le_bytes()].concat();
+        let head = [&[m][..], &meta.len.to_le_bytes(), &(pl as u64).to_le_bytes(), &meta.crc.to_le_bytes()].concat();
         // index entry without the frame offset, which is known only when the block is written
         let mut entry = Vec::new();
-        let nl = b.iter().filter(|&&c| c == b'\n').count() as u64 + (!b.ends_with(b"\n")) as u64;
-        entry.extend_from_slice(&(b.len() as u64).to_le_bytes());
-        entry.extend_from_slice(&nl.to_le_bytes());
+        entry.extend_from_slice(&meta.len.to_le_bytes());
+        entry.extend_from_slice(&meta.nl.to_le_bytes());
         entry.extend_from_slice(&(ids.len() as u32).to_le_bytes());
         let mut prev = 0u32;
         for (i, &(t, _)) in ids.iter().enumerate() { put_varint(&mut entry, (t - if i == 0 { 0 } else { prev + 1 }) as u64); prev = t }
         for &(_, n) in &ids { put_varint(&mut entry, n) }
-        // a single-block archive is always decoded whole: no edge lines needed
-        let (f, l) = if multi { edge_lines(&b, parser) } else { (Vec::new(), Vec::new()) };
+        let (f, l) = meta.edges;
         for x in [f, l] { entry.extend_from_slice(&(x.len() as u32).to_le_bytes()); entry.extend_from_slice(&x) }
         Coded { inc, head, code, entry }
     };
@@ -301,7 +322,7 @@ fn decode_block(h: &Header, d: &Arc<Vec<Vec<u8>>>, &(m, n, pl, crc, c): &Job) ->
         0 => decompress_seg(c, pl, h.mask, h.tbits, false)?,
         1 => {
             let p = decompress_seg_dict(c, pl, h.mask, h.tbits, true, h.dict.then(|| d.clone()))?;
-            tmpl::decode_dict(&p, d).map_err(|e| format!("corrupt template payload: {e}"))?
+            tmpl::decode_sized(&p, d, n).map_err(|e| format!("corrupt template payload: {e}"))?
         }
         _ => return Err("unknown block mode".into()),
     };
