@@ -11,6 +11,21 @@ use lzcore::tmpl::{is_word, merge_composites, word_slots, Parser, PH, WORD_GROUP
 pub struct LogParser;
 
 impl Parser for LogParser {
+    /// A long JSON line keeps its time key in the index: the start of the line, then "," and the key and value.
+    fn excerpt(&self, line: &[u8], max: usize) -> Vec<u8> {
+        let head = |n: usize| line[..line.len().min(n)].to_vec();
+        if line.len() <= max || line.trim_ascii_start().first() != Some(&b'{') { return head(max) }
+        match crate::timeparse::json_time_span(line) {
+            Some((_, r)) if r.end > max && r.len() < max / 2 => {
+                let mut x = head(max - r.len() - 1);
+                x.push(b',');
+                x.extend_from_slice(&line[r]);
+                x
+            }
+            _ => head(max),
+        }
+    }
+
     fn parse<'a>(&self, lines: &[&'a [u8]]) -> Vec<(Vec<u8>, Vec<&'a [u8]>)> {
         let tsv = tsv_fields(lines);
         let parsed = word_slots(lines, lines.iter().map(|l| parse_line(l, &tsv)).collect());

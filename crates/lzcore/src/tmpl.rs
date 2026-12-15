@@ -512,6 +512,10 @@ pub fn merge_composites<'a>(lines: &[&'a [u8]], mut parsed: Vec<(Vec<u8>, Vec<&'
 /// back into the PH bytes. `word_slots` and `merge_composites` are building blocks a parser may apply to its records.
 pub trait Parser: Sync {
     fn parse<'a>(&self, lines: &[&'a [u8]]) -> Vec<(Vec<u8>, Vec<&'a [u8]>)>;
+
+    /// What the index keeps of a block's first or last line, at most `max` bytes: by default the start of the line.
+    /// A parser may keep other parts of a long line instead, such as its time, so that a search can read it.
+    fn excerpt(&self, line: &[u8], max: usize) -> Vec<u8> { line[..line.len().min(max)].to_vec() }
 }
 
 pub fn encode(data: &[u8], parser: &dyn Parser) -> Option<Vec<u8>> { encode_sections(data, parser).map(|(p, _)| p) }

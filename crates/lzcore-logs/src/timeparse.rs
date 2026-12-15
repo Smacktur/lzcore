@@ -11,6 +11,10 @@
 //!   Mon DD HH:MM:SS in the first 64 bytes (syslog; the year comes from the query)
 //!   MM-DD HH:MM:SS at the start (Android; the year comes from the query)
 //! ```
+//!
+//! A line that starts with '{' is first searched for a time key anywhere in the line ("_time", "@timestamp",
+//! "timestamp", "time", "ts", "timeUnixNano", ...), whose value is an ISO date or epoch seconds, milliseconds,
+//! microseconds or nanoseconds (a number or a string of digits).
 
 const MONTHS: [&[u8; 3]; 12] = [b"Jan", b"Feb", b"Mar", b"Apr", b"May", b"Jun", b"Jul", b"Aug", b"Sep", b"Oct", b"Nov", b"Dec"];
 
@@ -46,7 +50,68 @@ fn hms(b: &[u8], i: usize) -> Option<(i64, i64, i64)> {
     Some((h, m, s))
 }
 
+/// JSON keys that hold the time of a record, most specific first.
+const JSON_KEYS: [&[u8]; 10] = [
+    b"\"_time\"", b"\"@timestamp\"", b"\"timestamp\"", b"\"time\"", b"\"timeUnixNano\"", b"\"observedTimeUnixNano\"",
+    b"\"ts\"", b"\"datetime\"", b"\"date\"", b"\"t\"",
+];
+
+/// YYYY-MM-DD[ T]HH:MM[:SS] at i (also with '/' or '.' in the date, and BGL's 2005-06-03-15.42.50).
+fn iso_at(b: &[u8], i: usize) -> Option<i64> {
+    let sep = *b.get(i + 4)?;
+    if !matches!(sep, b'-' | b'/' | b'.') || *b.get(i + 7)? != sep || !matches!(b.get(i + 10)?, b' ' | b'T' | b'-') { return None }
+    let (y, m, d) = (num(b, i, 4)?, num(b, i + 5, 2)?, num(b, i + 8, 2)?);
+    let (h, mi, s) = hms(b, i + 11).or_else(|| {
+        let (h, mi, s) = (num(b, i + 11, 2)?, num(b, i + 14, 2)?, num(b, i + 17, 2)?);
+        (b.get(i + 13) == Some(&b'.')).then_some((h, mi, s))
+    })?;
+    secs(y, m, d, h, mi, s)
+}
+
+/// Epoch time from the integer digits of a number: 10 digits are seconds, 13 milliseconds, 16 microseconds,
+/// 19 nanoseconds.
+fn epoch(digits: &[u8]) -> Option<i64> {
+    let v = num(digits, 0, digits.len().min(10))?;
+    (matches!(digits.len(), 10 | 13 | 16 | 19) && (900_000_000..2_100_000_000).contains(&v)).then_some(v)
+}
+
+/// The time of a JSON record: the value of the first key of `JSON_KEYS` found in the line.
+fn json_time(line: &[u8]) -> Option<i64> { json_time_span(line).map(|(v, _)| v) }
+
+/// The time of a JSON record and the bytes of its key and value in the line (from the key's opening quote to the
+/// end of the value).
+pub fn json_time_span(line: &[u8]) -> Option<(i64, std::ops::Range<usize>)> {
+    for k in JSON_KEYS {
+        let mut from = 0;
+        while let Some(p) = line[from..].windows(k.len()).position(|w| w == k) {
+            let start = from + p;
+            let mut i = from + p + k.len();
+            from = i;
+            while line.get(i).is_some_and(|c| c.is_ascii_whitespace()) { i += 1 }
+            if line.get(i) != Some(&b':') { continue }
+            i += 1;
+            while line.get(i).is_some_and(|c| c.is_ascii_whitespace()) { i += 1 }
+            let quoted = line.get(i) == Some(&b'"');
+            if quoted { i += 1 }
+            let n = line[i..].iter().take_while(|c| c.is_ascii_digit()).count();
+            let v = if quoted && n == 4 { iso_at(line, i) } else { epoch(&line[i..i + n]) };
+            if let Some(v) = v {
+                let end = if quoted {
+                    line[i..].iter().position(|&c| c == b'"').map_or(line.len(), |q| i + q + 1)
+                } else {
+                    i + line[i..].iter().take_while(|c| c.is_ascii_digit() || **c == b'.').count()
+                };
+                return Some((v, start..end));
+            }
+        }
+    }
+    None
+}
+
 pub fn line_time(line: &[u8], year: i64) -> Option<i64> {
+    if line.trim_ascii_start().first() == Some(&b'{') {
+        if let Some(v) = json_time(line) { return Some(v) }
+    }
     let head = &line[..line.len().min(64)];
     // epoch seconds as one of the first three tokens
     for t in head.split(|&c| c == b' ').take(3) {
@@ -71,17 +136,8 @@ pub fn line_time(line: &[u8], year: i64) -> Option<i64> {
     }
     // YYYY-MM-DD[ T]HH:MM[:SS]
     for i in 0..head.len().saturating_sub(15) {
-        let sep = head[i + 4];
-        if !matches!(sep, b'-' | b'/' | b'.') || head[i + 7] != sep || !matches!(head[i + 10], b' ' | b'T' | b'-') { continue }
         if i > 0 && head[i - 1].is_ascii_digit() { continue }
-        if let (Some(y), Some(m), Some(d)) = (num(head, i, 4), num(head, i + 5, 2), num(head, i + 8, 2)) {
-            let t = hms(head, i + 11).or_else(|| {
-                // BGL style 2005-06-03-15.42.50
-                let (h, mi, s) = (num(head, i + 11, 2)?, num(head, i + 14, 2)?, num(head, i + 17, 2)?);
-                (head.get(i + 13) == Some(&b'.')).then_some((h, mi, s))
-            });
-            if let Some((h, mi, s)) = t { if let Some(v) = secs(y, m, d, h, mi, s) { return Some(v) } }
-        }
+        if let Some(v) = iso_at(head, i) { return Some(v) }
     }
     // [DD/Mon/YYYY:HH:MM:SS
     if let Some(i) = head.iter().position(|&c| c == b'[') {
@@ -131,6 +187,16 @@ mod tests {
         assert_eq!(t("Jun  9 06:06:20 combo syslogd"), query_time("2005-06-09 06:06:20").map(|x| x.0));
         assert_eq!(t("12-17 19:31:36.263  1795  1825 I PowerManager"), query_time("2005-12-17 19:31:36").map(|x| x.0));
         assert_eq!(t("no time here"), None);
+        // JSON: a time key anywhere in the line, ISO or epoch in s, ms, us or ns
+        let iso = query_time("2026-12-14 10:00:05").unwrap().0;
+        let long = format!("{{\"_msg\":\"{}\",\"_stream\":\"{{}}\",\"_time\":\"2026-12-14T10:00:05.123456789Z\"}}", "x".repeat(500));
+        assert_eq!(t(&long), Some(iso));
+        assert_eq!(t("{\"log\":\"started 2001-01-01 00:00:00\",\"stream\":\"stdout\",\"time\":\"2026-12-14T10:00:05Z\"}"), Some(iso));
+        assert_eq!(t("{\"msg\":\"a\", \"timestamp\" : 1797242405123}"), Some(iso));
+        assert_eq!(t("{\"timeUnixNano\":\"1797242405000000000\",\"body\":\"b\"}"), Some(iso));
+        assert_eq!(t("{\"level\":\"info\",\"ts\":1797242405.25}"), Some(iso));
+        assert_eq!(t("{\"time\":\"later\",\"ts\":1797242405}"), Some(iso));
+        assert_eq!(t("{\"msg\":\"time\",\"n\":12}"), None);
         assert_eq!(query_time("1970-01-02").unwrap().0, 86_400);
     }
 }
